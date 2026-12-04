@@ -389,7 +389,7 @@
       {
         "kind": "documented",
         "title": "The 1881 Liberators' Monument",
-        "text": "In 1881, only three years after the liberation of Plovdiv, a monument to the Russian soldiers who fell in the 1877–1878 Russo-Turkish War was raised on the hill — giving Bunardzhika its second name, the Hill of the Liberators. Decades later, in the 1950s, the old monument was removed to make way for the Alyosha Monument."
+        "text": "In 1881, only three years after the liberation of Plovdiv, a monument to the Russian soldiers who fell in the 1877–1878 Russo-Turkish War was raised on the hill — giving Bunardzhika its second name, the Hill of the Liberators. The 1881 monument and the Alyosha Monument stand at separate locations on the hill."
       },
       {
         "kind": "documented",
@@ -480,6 +480,12 @@
     "text": "Bunardzhika Hill (Хълм „Бунарджика“), also called the Hill of Liberators, is one of Plovdiv's historic hills. The park and the Alyosha Monument are maintained by Plovdiv Municipality as a public recreational and cultural site."
   },
   "bunardzhika": {
+    "parkName": "Bunardzhika Hill",
+    "parkAddress": "Bunardzhika Park, off Ruski Boulevard, Plovdiv",
+    "parkManager": "Municipality of Plovdiv",
+    "parkHours": "Public park paths. Daylight is best for the climb.",
+    "parkFee": "Free access.",
+    "parkRating": "4.7 (4,130 park ratings) · Google Maps · October 2026",
     "metaTitle": "Bunardzhika Hill Plovdiv – Alyosha Monument & Viewpoint",
     "metaDescription": "Bunardzhika Hill in Plovdiv, Bulgaria: home of the Alyosha Monument, the 1881 Liberators' Monument and the best sunset viewpoint over the city. History, walking routes, how to get there and photography tips.",
     "heroTitle": "Bunardzhika Hill Plovdiv",
@@ -496,7 +502,7 @@
       "items": [
         {
           "heading": "The 1881 Liberators' Monument",
-          "text": "In 1881, only three years after the Liberation of Bulgaria, a monument to the Russian soldiers who fell in the 1877–1878 Russo-Turkish War was raised on the hill — giving Bunardzhika its second name, the Hill of the Liberators. Decades later, in the 1950s, the old monument was removed to make way for the Alyosha Monument."
+          "text": "In 1881, only three years after the Liberation of Bulgaria, a monument to the Russian soldiers who fell in the 1877–1878 Russo-Turkish War was raised on the hill — giving Bunardzhika its second name, the Hill of the Liberators. The 1881 monument and the Alyosha Monument stand at separate locations on the hill."
         },
         {
           "heading": "The Alyosha Monument",

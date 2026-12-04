@@ -1,0 +1,147 @@
+import { notFound } from 'next/navigation';
+import { setRequestLocale } from 'next-intl/server';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import { places, nearbyAlternates, nearbyCopy, placeMap, siteUrl } from '@/lib/nearby';
+import type { Locale } from '@/i18n/routing';
+
+type Props = { params: Promise<{ locale: Locale; slug: string }> };
+
+export function generateStaticParams() {
+  return places.map(({ slug }) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: Props) {
+  const { locale, slug } = await params;
+  const place = places.find((entry) => entry.slug === slug);
+  if (!place) notFound();
+  const { name, intro } = place[locale];
+  const path = `/nearby/${slug}`;
+  return {
+    title: `${name} | ${nearbyCopy[locale].nearby}`,
+    description: intro,
+    alternates: nearbyAlternates(locale, path),
+    openGraph: { title: name, description: intro, url: `/${locale}${path}`, images: [{ url: place.image, alt: name }] },
+  };
+}
+
+export default async function AttractionPage({ params }: Props) {
+  const { locale, slug } = await params;
+  const place = places.find((entry) => entry.slug === slug);
+  if (!place) notFound();
+  setRequestLocale(locale);
+  const copy = nearbyCopy[locale];
+  const content = place[locale];
+  const maps = placeMap(place.bg.name);
+  const url = `${siteUrl}/${locale}/nearby/${slug}`;
+  const nearby = places.filter((entry) => entry.slug !== slug)
+    .map((entry) => ({
+      entry,
+      distance: Math.hypot(entry.latitude - place.latitude, (entry.longitude - place.longitude) * 0.74),
+    }))
+    .sort((first, second) => first.distance - second.distance)
+    .slice(0, 3)
+    .map(({ entry }) => entry);
+  const info = [
+    [copy.address, content.address],
+    [copy.operator, content.operator],
+    [copy.hours, content.hours || copy.hoursPrompt],
+    [copy.admission, content.fee || copy.feePrompt],
+  ].filter(([, value]) => value);
+  const answers = [content.access, content.hours || copy.hoursPrompt, content.fee || copy.feePrompt, content.tip, copy.ratingPrompt];
+  const schema = {
+    '@context': 'https://schema.org', '@type': 'TouristAttraction', name: content.name,
+    description: content.intro, url, image: place.image, hasMap: maps,
+    geo: { '@type': 'GeoCoordinates', latitude: place.latitude, longitude: place.longitude },
+    address: { '@type': 'PostalAddress', addressLocality: 'Plovdiv', addressCountry: 'BG', streetAddress: content.address },
+  };
+  return (
+    <>
+      <Header />
+      <main>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
+        <section className="relative isolate flex min-h-[55vh] items-end overflow-hidden text-white">
+          <img className="absolute inset-0 -z-20 h-full w-full object-cover" src={place.image} alt={content.name} />
+          <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black via-black/50 to-transparent" />
+          <div className="mx-auto w-full max-w-5xl px-4 py-10">
+            <a className="underline" href={`/${locale}/nearby`}>{copy.nearby} →</a>
+            <h1 className="font-display mt-3 text-4xl font-bold sm:text-5xl">{content.name}</h1>
+            <p className="my-4 max-w-2xl">{content.intro}</p>
+            {place.votes > 0 && <p className="mb-3">★ {place.rating.toLocaleString(locale)} / 5 · {place.votes.toLocaleString(locale)} {copy.votes} · {copy.source}</p>}
+            {content.hours && <p className="mb-3">{content.hours}</p>}
+            <a className="inline-block rounded-md bg-white px-4 py-2 font-semibold text-black" href={maps}>{copy.map}</a>
+          </div>
+        </section>
+        <article className="mx-auto max-w-5xl space-y-9 px-4 py-8">
+          <p className="text-sm">{copy.photo} · <a className="underline" href={place.source}>{copy.source}</a></p>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{copy.info}</h2>
+            <dl className="divide-y rounded-xl" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
+              {info.map(([label, value]) => (
+                <div key={label} className="grid gap-1 px-4 py-3 sm:grid-cols-[12rem_1fr]">
+                  <dt className="font-medium">{label}</dt>
+                  <dd>{value}{label === copy.admission && place.ticketUrl && (
+                    <> <a className="underline" href={place.ticketUrl}>{copy.tickets}</a></>
+                  )}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{copy.visit}</h2>
+            <p>{content.tip}</p>
+          </section>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{copy.route}</h2>
+            <ol className="list-decimal space-y-2 pl-6">
+              <li>{content.access}</li>
+              <li><strong>{content.name}</strong> · {content.address}. {content.tip}</li>
+              <li>{copy.more} · <a className="underline" href={`/${locale}/nearby/${nearby[0].slug}`}>{nearby[0][locale].name}</a></li>
+            </ol>
+          </section>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{copy.access}</h2>
+            <p className="mb-3">{content.address}</p>
+            <a className="underline" href={maps}>{copy.map}</a>
+            <iframe className="mt-4 h-72 w-full rounded-xl" loading="lazy" title={content.name}
+              src={`https://maps.google.com/maps?q=${place.latitude},${place.longitude}&z=17&output=embed`}
+              referrerPolicy="strict-origin-when-cross-origin" />
+          </section>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{copy.reviews}</h2>
+            {place.votes > 0 && (
+              <p className="mb-2">{place.rating.toLocaleString(locale)} / 5 · {place.votes.toLocaleString(locale)} {copy.votes} · {copy.source} · {copy.ratingDate}</p>
+            )}
+            <a className="underline" href={maps}>{copy.ratingPrompt}</a>
+          </section>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{copy.faq}</h2>
+            {copy.q.map((question, index) => (
+              <details key={question} className="border-b py-3" style={{ borderColor: 'var(--border-color)' }}>
+                <summary className="cursor-pointer font-medium">{question}</summary>
+                <p className="mt-2">{answers[index]} {index === 1 && <a className="underline" href={place.source}>{copy.source}</a>}
+                  {index === 2 && place.ticketUrl && <a className="underline" href={place.ticketUrl}>{copy.tickets}</a>}</p>
+              </details>
+            ))}
+          </section>
+          <nav aria-label={copy.more}>
+            <h2 className="mb-3 text-2xl font-bold">{copy.more}</h2>
+            <ul className="mb-5 grid gap-2 sm:grid-cols-3">
+              {nearby.map((entry) => (
+                <li key={entry.slug}>
+                  <a className="underline" href={`/${locale}/nearby/${entry.slug}`}>{entry[locale].name}</a>
+                </li>
+              ))}
+            </ul>
+            <div className="flex flex-wrap gap-5">
+            <a className="underline" href={`/${locale}/nearby`}>{copy.nearby}</a>
+            <a className="underline" href={`/${locale}`}>{copy.home}</a>
+            <a className="underline" href={place.source}>{copy.source}</a>
+            </div>
+          </nav>
+        </article>
+      </main>
+      <Footer />
+    </>
+  );
+}

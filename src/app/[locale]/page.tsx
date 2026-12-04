@@ -1,3 +1,5 @@
+import NearbyLink from '@/components/NearbyLink';
+import type { Locale } from '@/i18n/routing';
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
@@ -22,7 +24,7 @@ import Footer from '@/components/Footer';
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ locale: string }>;
+  params: Promise<{ locale: Locale }>;
 }): Promise<Metadata> {
   const { locale } = await params;
   const baseUrl = 'https://www.alyoshamonument.com';
@@ -42,7 +44,7 @@ export async function generateMetadata({
 export default async function HomePage({
   params,
 }: {
-  params: Promise<{ locale: string }>;
+  params: Promise<{ locale: Locale }>;
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -65,6 +67,7 @@ export default async function HomePage({
         <Gallery />
         <Reviews />
         <FAQSection />
+        <NearbyLink locale={locale} />
         <SourcesSection />
         <MapEmbed />
       </main>

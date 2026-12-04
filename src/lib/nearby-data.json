@@ -1,0 +1,1322 @@
+[
+  {
+    "slug": "natural-history-museum",
+    "source": "https://www.visitplovdiv.com/en/node/842",
+    "image": "https://www.visitplovdiv.com/sites/default/files/IMG_1220_0.JPG",
+    "latitude": 42.149038,
+    "longitude": 24.742729,
+    "rating": 4.2,
+    "votes": 13,
+    "ticketUrl": "https://plovdiv.urboapp.com/en/all",
+    "en": {
+      "name": "Regional Natural History Museum",
+      "intro": "Start with the aquarium downstairs, then head upstairs for geology and the animal halls.",
+      "tip": "Families can give the aquarium its own stop so there is time to watch the fish before moving on.",
+      "address": "34, Hristo G. Danov Str.",
+      "access": "From Ruski Boulevard, walk east toward the centre. Use the listed address for the final approach.",
+      "operator": "Regional Natural History Museum",
+      "hours": "Weekdays 08:30–17:00. Weekends and public holidays 09:00–17:00.",
+      "fee": ""
+    },
+    "zh": {
+      "name": "地区自然历史博物馆",
+      "intro": "先看楼下的水族展区，再上楼看地质和动物展厅。",
+      "tip": "带孩子可以给水族展区单留一段时间，先看鱼再继续逛。",
+      "address": "赫里斯托·达诺夫街 34 号",
+      "access": "从鲁斯基大道往东步行进市中心，最后按门牌找入口。",
+      "operator": "地区自然历史博物馆",
+      "hours": "周一至周五 08:30–17:00，周末及公众假日 09:00–17:00。",
+      "fee": ""
+    },
+    "bg": {
+      "name": "Регионален природонаучен музей",
+      "intro": "Започнете от аквариума долу, после се качете в залите за геология и животни.",
+      "tip": "С деца отделете време за наблюдение на рибите, преди да продължите към другите зали.",
+      "address": "ул. „Христо Г. Данов“ 34",
+      "access": "От бул. „Руски“ тръгнете на изток към центъра. За последната отсечка използвайте посочения адрес.",
+      "operator": "Регионален природонаучен музей",
+      "hours": "Делници 08:30–17:00. Почивни и празнични дни 09:00–17:00.",
+      "fee": ""
+    }
+  },
+  {
+    "slug": "archaeological-museum",
+    "source": "https://www.visitplovdiv.com/en/node/840",
+    "image": "https://www.visitplovdiv.com/sites/default/files/02-2014-1.jpg",
+    "latitude": 42.15149,
+    "longitude": 24.745002,
+    "rating": 3.7,
+    "votes": 21,
+    "ticketUrl": "https://plovdiv.urboapp.com/en/all",
+    "en": {
+      "name": "Regional Archaeological Museum",
+      "intro": "See objects recovered in Plovdiv and the surrounding Thracian region at the museum on Unification Square.",
+      "tip": "Visit here after the stadium to see the smaller artefacts that help put the city's monumental ruins in context.",
+      "address": "1, Saedinenie Sq.",
+      "access": "From Ruski Boulevard, walk east toward the centre. Use the listed address for the final approach.",
+      "operator": "Regional Archaeological Museum",
+      "hours": "Summer 10:00–18:00, closed Monday. Winter 09:30–17:00, closed Sunday and Monday.",
+      "fee": ""
+    },
+    "zh": {
+      "name": "地区考古博物馆",
+      "intro": "在统一广场旁的博物馆，看普罗夫迪夫与色雷斯周边出土的文物。",
+      "tip": "看完体育场再来逛，展柜中的小件文物能补足遗址现场的历史背景。",
+      "address": "统一广场 1 号",
+      "access": "从鲁斯基大道往东步行进市中心，最后按门牌找入口。",
+      "operator": "地区考古博物馆",
+      "hours": "夏季 10:00–18:00，周一休馆。冬季 09:30–17:00，周日和周一休馆。",
+      "fee": ""
+    },
+    "bg": {
+      "name": "Регионален археологически музей",
+      "intro": "В музея на площад „Съединение“ ще видите находки от Пловдив и тракийските земи.",
+      "tip": "Посетете музея след стадиона, за да свържете градските руини с по-малките находки в залите.",
+      "address": "пл. „Съединение“ 1",
+      "access": "От бул. „Руски“ тръгнете на изток към центъра. За последната отсечка използвайте посочения адрес.",
+      "operator": "Регионален археологически музей",
+      "hours": "Лято 10:00–18:00, почивен ден понеделник. Зима 09:30–17:00, почивни дни неделя и понеделник.",
+      "fee": ""
+    }
+  },
+  {
+    "slug": "sahat-tepe-clock-tower",
+    "source": "https://www.visitplovdiv.com/en/node/828",
+    "image": "https://www.visitplovdiv.com/sites/default/files/2014-2.jpg",
+    "latitude": 42.145859,
+    "longitude": 24.747008,
+    "rating": 3.6,
+    "votes": 5,
+    "ticketUrl": "",
+    "en": {
+      "name": "Sahat Tepe Clock Tower",
+      "intro": "The clock tower stands on Danov Hill, also called Sahat Tepe, above the pedestrian centre.",
+      "tip": "Walk up from Roman Stadium Square and frame the tower against the skyline from the hilltop paths.",
+      "address": "Danov Hill (Sahat Tepe)",
+      "access": "From Ruski Boulevard, walk east toward the centre. Use the listed address for the final approach.",
+      "operator": "Municipality of Plovdiv",
+      "hours": "Daylight is best for viewing the exterior from public paths.",
+      "fee": "Free to view from the public street or path."
+    },
+    "zh": {
+      "name": "萨哈特山钟楼",
+      "intro": "钟楼立在步行区上方的达诺夫山，也就是萨哈特山。",
+      "tip": "从罗马体育场广场上坡，到山顶步道用天际线衬托钟楼。",
+      "address": "达诺夫山（萨哈特山）",
+      "access": "从鲁斯基大道往东步行进市中心，最后按门牌找入口。",
+      "operator": "普罗夫迪夫市政府",
+      "hours": "建议白天从公共步道看外观。",
+      "fee": "可从公共街道或步道免费看外观。"
+    },
+    "bg": {
+      "name": "Часовникова кула на Сахат тепе",
+      "intro": "Часовниковата кула се издига над пешеходния център на Дановия хълм, познат и като Сахат тепе.",
+      "tip": "Качете се от площада на Римския стадион и снимайте кулата на фона на небето от алеите на хълма.",
+      "address": "Данов хълм (Сахат тепе)",
+      "access": "От бул. „Руски“ тръгнете на изток към центъра. За последната отсечка използвайте посочения адрес.",
+      "operator": "Община Пловдив",
+      "hours": "Външният оглед от обществените алеи е най-подходящ по светло.",
+      "fee": "Свободен оглед от обществената улица или алея."
+    }
+  },
+  {
+    "slug": "main-pedestrian-street",
+    "source": "https://www.visitplovdiv.com/en/node/723",
+    "image": "https://www.visitplovdiv.com/sites/default/files/freetime/DSC_9798.JPG",
+    "latitude": 42.145605,
+    "longitude": 24.749064,
+    "rating": 3.4,
+    "votes": 354,
+    "ticketUrl": "",
+    "en": {
+      "name": "Knyaz Aleksandar I Street",
+      "intro": "This pedestrian street connects Central Square, the municipality building and the Roman Stadium.",
+      "tip": "Start at the Central Post Office, pass Stefan Stambolov Square and turn toward Kapana once you reach the stadium.",
+      "address": "Knyaz Aleksandar I Street, from Central Square",
+      "access": "Follow the pedestrian street from Central Square and use the map pin for your stop.",
+      "operator": "Municipality of Plovdiv",
+      "hours": "Public pedestrian route.",
+      "fee": "Free pedestrian access."
+    },
+    "zh": {
+      "name": "亚历山大一世步行街",
+      "intro": "这条步行街串起中央广场、市政厅和罗马体育场。",
+      "tip": "从中央邮局出发，经过斯特凡·斯坦博洛夫广场，到体育场后转去卡帕纳街区。",
+      "address": "亚历山大一世街，中央广场起",
+      "access": "从中央广场沿主步行街走，再按本页地图定位找入口。",
+      "operator": "普罗夫迪夫市政府",
+      "hours": "公共步行通道。",
+      "fee": "步行免费。"
+    },
+    "bg": {
+      "name": "Главна улица „Княз Александър I“",
+      "intro": "Пешеходната улица свързва Централния площад, сградата на общината и Римския стадион.",
+      "tip": "Тръгнете от Централната поща, минете през площад „Стефан Стамболов“ и при стадиона завийте към Капана.",
+      "address": "ул. „Княз Александър I“, откъм пл. „Централен“",
+      "access": "От площад „Централен“ следвайте Главната и използвайте точката в картата за спирката си.",
+      "operator": "Община Пловдив",
+      "hours": "Обществен пешеходен маршрут.",
+      "fee": "Свободен пешеходен достъп."
+    }
+  },
+  {
+    "slug": "roman-stadium",
+    "source": "https://www.visitplovdiv.com/en/node/523",
+    "image": "https://www.visitplovdiv.com/sites/default/files/stadion01.jpg",
+    "latitude": 42.147536,
+    "longitude": 24.748075,
+    "rating": 3.3,
+    "votes": 652,
+    "ticketUrl": "https://oldplovdiv.bg/en/tickets",
+    "en": {
+      "name": "Roman Stadium of Philippopolis",
+      "intro": "At the north end of the main pedestrian street, a section of the Roman stadium opens below today's pavement.",
+      "tip": "Look down from the square to understand the curve of the seats, then follow the signs for the visitor area below.",
+      "address": "Roman Stadium Sq.",
+      "access": "Follow the pedestrian street from Central Square and use the map pin for your stop.",
+      "operator": "Municipal Institute Ancient Plovdiv",
+      "hours": "Summer 09:30–18:00, winter 09:00–17:30. Break 12:30–13:00.",
+      "fee": "Free access to the curved seating section. Adult ticket for the 3D screening €3.68."
+    },
+    "zh": {
+      "name": "菲利波波利斯罗马体育场",
+      "intro": "走到主步行街北端，现代路面下露出一段古罗马体育场。",
+      "tip": "先在广场俯看弧形看台，再沿导览牌走向下层参观区。",
+      "address": "罗马体育场广场",
+      "access": "从中央广场沿主步行街走，再按本页地图定位找入口。",
+      "operator": "普罗夫迪夫古城管理机构",
+      "hours": "夏季 09:30–18:00，冬季 09:00–17:30。12:30–13:00 午休。",
+      "fee": "弧形看台区域免费，3D 影片成人票 €3.68。"
+    },
+    "bg": {
+      "name": "Римски стадион на Филипопол",
+      "intro": "В северния край на Главната част от римския стадион се разкрива под съвременното улично ниво.",
+      "tip": "Погледнете от площада извивката на седалките, след което проследете табелите към посетителската зона долу.",
+      "address": "пл. „Римски стадион“",
+      "access": "От площад „Централен“ следвайте Главната и използвайте точката в картата за спирката си.",
+      "operator": "Общински институт „Старинен Пловдив“",
+      "hours": "Лято 09:30–18:00, зима 09:00–17:30. Почивка 12:30–13:00.",
+      "fee": "Свободен вход за сфендоната. Билет за 3D прожекция за възрастен 3,68 евро."
+    }
+  },
+  {
+    "slug": "dzhumaya-mosque",
+    "source": "https://www.visitplovdiv.com/en/node/598",
+    "image": "https://www.visitplovdiv.com/sites/default/files/dj_2014_31.JPG",
+    "latitude": 42.148091,
+    "longitude": 24.748208,
+    "rating": 3.3,
+    "votes": 13,
+    "ticketUrl": "",
+    "en": {
+      "name": "Dzhumaya Mosque",
+      "intro": "The mosque's brick exterior overlooks the square above the Roman Stadium.",
+      "tip": "From the square, take in the minaret and alternating courses of brick and stone. Leave the entrance clear around prayer time.",
+      "address": "2 Zhelezarska Street, Dzhumaya Square",
+      "access": "Follow the pedestrian street from Central Square and use the map pin for your stop.",
+      "operator": "",
+      "hours": "Plan an exterior stop and check access around services or prayers.",
+      "fee": "Free to view from the public street or path."
+    },
+    "zh": {
+      "name": "朱马亚清真寺",
+      "intro": "砖墙清真寺面向罗马体育场上方的广场。",
+      "tip": "在广场上看宣礼塔与砖石交错的墙面，礼拜时给入口留出通道。",
+      "address": "热莱扎尔斯卡街 2 号，朱马亚广场",
+      "access": "从中央广场沿主步行街走，再按本页地图定位找入口。",
+      "operator": "",
+      "hours": "可先看外观，入内前留意礼拜时段。",
+      "fee": "可从公共街道或步道免费看外观。"
+    },
+    "bg": {
+      "name": "Джумая джамия",
+      "intro": "Тухлената фасада на джамията гледа към площада над Римския стадион.",
+      "tip": "От площада разгледайте минарето и редуващите се тухлени и каменни пояси. Оставете входа свободен около молитва.",
+      "address": "ул. „Железарска“ 2, пл. „Джумаята“",
+      "access": "От площад „Централен“ следвайте Главната и използвайте точката в картата за спирката си.",
+      "operator": "",
+      "hours": "Разгледайте отвън и съобразете влизането с богослуженията или молитвите.",
+      "fee": "Свободен оглед от обществената улица или алея."
+    }
+  },
+  {
+    "slug": "roman-forum",
+    "source": "https://www.visitplovdiv.com/en/node/524",
+    "image": "https://www.visitplovdiv.com/sites/default/files/forum_1000.jpg",
+    "latitude": 42.14349,
+    "longitude": 24.750311,
+    "rating": 3.4,
+    "votes": 1049,
+    "ticketUrl": "",
+    "en": {
+      "name": "Roman Forum of Philippopolis",
+      "intro": "Plovdiv's Central Square borders the remains of the ancient city's administrative and commercial centre.",
+      "tip": "Use the square's edge to see how the excavated stonework sits below the modern street level.",
+      "address": "Central Square, by the Central Post Office",
+      "access": "Begin at Central Square near the post office and continue on foot to the marked entrance or viewing area.",
+      "operator": "",
+      "hours": "Daylight is best for viewing the exterior from public paths.",
+      "fee": "Free to view from the public street or path."
+    },
+    "zh": {
+      "name": "菲利波波利斯罗马广场",
+      "intro": "普罗夫迪夫中央广场旁，保留着古城行政与商业中心的遗迹。",
+      "tip": "沿中央广场边缘走，看看发掘出来的石构遗迹与现代街面的高差。",
+      "address": "中央广场，中央邮局旁",
+      "access": "从中央邮局旁的中央广场出发，按地图步行到入口或观览点。",
+      "operator": "",
+      "hours": "建议白天从公共步道看外观。",
+      "fee": "可从公共街道或步道免费看外观。"
+    },
+    "bg": {
+      "name": "Античен форум на Филипопол",
+      "intro": "До площад „Централен“ са останките от административното и търговско средище на античния град.",
+      "tip": "От ръба на площада вижте как разкритите зидове лежат под нивото на съвременния град.",
+      "address": "пл. „Централен“, до Централната поща",
+      "access": "Започнете от площад „Централен“ до пощата и продължете пеша до отбелязания вход или място за оглед.",
+      "operator": "",
+      "hours": "Външният оглед от обществените алеи е най-подходящ по светло.",
+      "fee": "Свободен оглед от обществената улица или алея."
+    }
+  },
+  {
+    "slug": "bishops-basilica",
+    "source": "https://www.visitplovdiv.com/en/node/9437",
+    "image": "https://www.visitplovdiv.com/sites/default/files/%D0%95%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%BF%D1%81%D0%BA%D0%B0-%D0%B1%D0%B0%D0%B7%D0%B8%D0%BB%D0%B8%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%A4%D0%B8%D0%BB%D0%B8%D0%BF%D0%BE%D0%BF%D0%BE%D0%BB-2-_0.jpg",
+    "latitude": 42.144179,
+    "longitude": 24.752955,
+    "rating": 3.6,
+    "votes": 18,
+    "ticketUrl": "https://oldplovdiv.bg/en/tickets",
+    "en": {
+      "name": "Bishop’s Basilica of Philippopolis",
+      "intro": "Inside the basilica's protective building, patterned mosaics preserve the floors of a large early Christian church.",
+      "tip": "Follow the viewing paths and look for different birds in the floor panels. Pair the galleries with a stop at the Forum.",
+      "address": "2 Knyaginya Maria Luiza Blvd.",
+      "access": "Begin at Central Square near the post office and continue on foot to the marked entrance or viewing area.",
+      "operator": "Municipal Institute Ancient Plovdiv",
+      "hours": "09:00–18:00.",
+      "fee": "Adult admission €7.57. A separate mosaic sites pass includes the Small Basilica and Irene Building."
+    },
+    "zh": {
+      "name": "菲利波波利斯主教大教堂遗址",
+      "intro": "走进保护展馆，早期基督教大教堂的马赛克地面仍保留着丰富纹样。",
+      "tip": "沿观览步道找找地面拼图里不同的鸟，再去附近的罗马广场。",
+      "address": "玛丽亚·路易莎公主大道 2 号",
+      "access": "从中央邮局旁的中央广场出发，按地图步行到入口或观览点。",
+      "operator": "普罗夫迪夫古城管理机构",
+      "hours": "09:00–18:00。",
+      "fee": "成人单票 €7.57。马赛克景点联票也包括小教堂和伊雷内古宅。"
+    },
+    "bg": {
+      "name": "Епископска базилика на Филипопол",
+      "intro": "В защитната сграда на базиликата мозайките пазят подовете на голяма раннохристиянска църква.",
+      "tip": "Следвайте посетителските пътеки и потърсете различните птици в подовите пана. Съчетайте с посещение на форума.",
+      "address": "бул. „Княгиня Мария Луиза“ 2",
+      "access": "Започнете от площад „Централен“ до пощата и продължете пеша до отбелязания вход или място за оглед.",
+      "operator": "Общински институт „Старинен Пловдив“",
+      "hours": "09:00–18:00.",
+      "fee": "Вход за възрастен 7,57 евро. Комбинираният билет за мозайките включва и Малката базилика и сграда „Ейрене“."
+    }
+  },
+  {
+    "slug": "ancient-theatre",
+    "source": "https://www.visitplovdiv.com/en/node/522",
+    "image": "https://www.visitplovdiv.com/sites/default/files/anfit-03.jpg",
+    "latitude": 42.147021,
+    "longitude": 24.751162,
+    "rating": 3.5,
+    "votes": 202,
+    "ticketUrl": "https://oldplovdiv.bg/en/tickets",
+    "en": {
+      "name": "Ancient Theatre of Philippopolis",
+      "intro": "Marble seating curves around the stage of this Roman theatre between two Old Town hills.",
+      "tip": "For a wide view, look down from the upper seating area. Check the events calendar if you want to see the venue in use.",
+      "address": "4, Tsar Ivaylo Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Municipal Institute Ancient Plovdiv",
+      "hours": "Summer 09:30–18:00, winter 09:00–17:30. Break 12:30–13:00.",
+      "fee": "Adult admission €3.58. A combined Old Town ticket is also available."
+    },
+    "zh": {
+      "name": "菲利波波利斯古剧场",
+      "intro": "老城两座山之间，罗马剧场的大理石座席沿舞台围成弧形。",
+      "tip": "想看全景就从上层座席往下看。想现场听演出，可以先查剧场节目单。",
+      "address": "沙皇伊瓦伊洛街 4 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫古城管理机构",
+      "hours": "夏季 09:30–18:00，冬季 09:00–17:30。12:30–13:00 午休。",
+      "fee": "成人单票 €3.58，也可买老城联票。"
+    },
+    "bg": {
+      "name": "Античен театър на Филипопол",
+      "intro": "Мраморните седалки на римския театър обгръщат сцената между два хълма на Стария град.",
+      "tip": "За широка гледка погледнете от горните редове. Проверете събитията, ако искате да видите театъра по време на представление.",
+      "address": "ул. „Цар Ивайло“ 4",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Общински институт „Старинен Пловдив“",
+      "hours": "Лято 09:30–18:00, зима 09:00–17:30. Почивка 12:30–13:00.",
+      "fee": "Вход за възрастен 3,58 евро. Предлага се и комбиниран билет за Стария град."
+    }
+  },
+  {
+    "slug": "irene-mosaics",
+    "source": "https://www.visitplovdiv.com/en/node/526",
+    "image": "https://www.visitplovdiv.com/sites/default/files/DSC_6300.JPG",
+    "latitude": 42.145188,
+    "longitude": 24.751741,
+    "rating": 3.3,
+    "votes": 519,
+    "ticketUrl": "https://oldplovdiv.bg/en/tickets",
+    "en": {
+      "name": "Irene Building and Trakart Mosaics",
+      "intro": "An underpass preserves the mosaic floors of a late Roman residence in the centre of Plovdiv.",
+      "tip": "Use the Archaeological Underpass and look for the museum entrance at passage level. Compare the residential mosaics with the basilica floors nearby.",
+      "address": "89 Tsar Boris III Obedinitel Boulevard, Archaeological Underpass",
+      "access": "Begin at Central Square near the post office and continue on foot to the marked entrance or viewing area.",
+      "operator": "Trakart Cultural Centre",
+      "hours": "Check the session times with Trakart before heading to the underpass.",
+      "fee": ""
+    },
+    "zh": {
+      "name": "伊雷内古宅与特拉卡特马赛克",
+      "intro": "市中心的地下通道保留了一座晚期罗马住宅的马赛克地面。",
+      "tip": "走考古地下通道，在通道内找展馆入口。看完住宅拼花，可去主教大教堂对比。",
+      "address": "沙皇鲍里斯三世大道 89 号，考古地下通道",
+      "access": "从中央邮局旁的中央广场出发，按地图步行到入口或观览点。",
+      "operator": "特拉卡特文化中心",
+      "hours": "走地下通道过去前，可先向特拉卡特文化中心查询当天的开放时段。",
+      "fee": ""
+    },
+    "bg": {
+      "name": "Късноантична сграда „Ейрене“ и мозайки „Тракарт“",
+      "intro": "В подлеза в центъра на Пловдив са запазени подови мозайки от късноантична резиденция.",
+      "tip": "Влезте в Археологическия подлез и потърсете входа на нивото на прохода. Сравнете жилищните мозайки с тези в близката базилика.",
+      "address": "бул. „Цар Борис III Обединител“ 89, Археологически подлез",
+      "access": "Започнете от площад „Централен“ до пощата и продължете пеша до отбелязания вход или място за оглед.",
+      "operator": "Културен център „Тракарт“",
+      "hours": "Проверете часовете при „Тракарт“, преди да тръгнете към подлеза.",
+      "fee": ""
+    }
+  },
+  {
+    "slug": "eastern-gate",
+    "source": "https://www.visitplovdiv.com/en/node/527",
+    "image": "https://www.visitplovdiv.com/sites/default/files/east_visitplovdiv.jpg",
+    "latitude": 42.148707,
+    "longitude": 24.755816,
+    "rating": 3.8,
+    "votes": 21,
+    "ticketUrl": "",
+    "en": {
+      "name": "Eastern Gate of Philippopolis",
+      "intro": "The ruins at the foot of the Three Hills retain part of a broad Roman road that once led through the city gate.",
+      "tip": "Read the layout from street level first. Look for the line of the sidewalks along the ancient roadbed.",
+      "address": "39–41 Metropolitan Panaret Street",
+      "access": "Approach from Stoycho Mushanov Street at the foot of the Old Town rather than from the hilltop.",
+      "operator": "Municipal Institute Ancient Plovdiv",
+      "hours": "Open daily. Go in daylight to see the stonework.",
+      "fee": "Free to view from the public street or path."
+    },
+    "zh": {
+      "name": "菲利波波利斯东门遗址",
+      "intro": "三山脚下的遗址留着一段宽阔的罗马道路，当年从城门穿过。",
+      "tip": "先在街面看遗址布局，留意古道路基两侧的人行道走向。",
+      "address": "都主教帕纳雷特街 39–41 号",
+      "access": "从老城山脚的斯托伊乔·穆沙诺夫街接近遗址。",
+      "operator": "普罗夫迪夫古城管理机构",
+      "hours": "每天开放，建议白天去看石构遗迹。",
+      "fee": "可从公共街道或步道免费看外观。"
+    },
+    "bg": {
+      "name": "Източна порта на Филипопол",
+      "intro": "В подножието на Трихълмието са останали части от широкия римски път, водел през градската порта.",
+      "tip": "Огледайте плана от нивото на улицата и проследете линията на тротоарите от двете страни на античния път.",
+      "address": "ул. „Митрополит Панарет“ 39–41",
+      "access": "Приближете по ул. „Стойчо Мушанов“ в подножието на Стария град.",
+      "operator": "Общински институт „Старинен Пловдив“",
+      "hours": "Отворено всеки ден. По светло зидовете се виждат най-добре.",
+      "fee": "Свободен оглед от обществената улица или алея."
+    }
+  },
+  {
+    "slug": "nebet-tepe",
+    "source": "https://www.visitplovdiv.com/en/node/521",
+    "image": "https://www.visitplovdiv.com/sites/default/files/Nebet%20tepe_1080.jpg",
+    "latitude": 42.151402,
+    "longitude": 24.752235,
+    "rating": 3.6,
+    "votes": 53,
+    "ticketUrl": "",
+    "en": {
+      "name": "Nebet Tepe Archaeological Complex",
+      "intro": "Old defensive walls share this hilltop with views over the lower city and the Maritsa valley.",
+      "tip": "Follow the uphill streets through Old Town and take the signed paths across the ruins. Wear shoes with grip for the cobbles.",
+      "address": "Above the north end of the Old Town, via Dr Stoyan Chomakov Street",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Municipal Institute Ancient Plovdiv",
+      "hours": "Outdoor site. Visit in daylight for the views and uneven paths.",
+      "fee": "Free outdoor visit."
+    },
+    "zh": {
+      "name": "内贝特山考古区",
+      "intro": "山顶既有防御墙遗迹，也能俯瞰低处城区与马里查河谷。",
+      "tip": "沿老城街巷上坡，走遗址标示的步道。石板路较滑，穿鞋底抓地的鞋。",
+      "address": "老城北端高处，经斯托扬·乔马科夫医生街",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫古城管理机构",
+      "hours": "露天遗址。建议白天看景，山顶有不平路段。",
+      "fee": "露天遗址免费参观。"
+    },
+    "bg": {
+      "name": "Археологически комплекс „Небет тепе“",
+      "intro": "От върха с останки от крепостни стени се виждат ниската част на града и долината на Марица.",
+      "tip": "Качете се по улиците на Стария град и следвайте обозначените пътеки през обекта. За калдъръма са подходящи обувки с грайфер.",
+      "address": "над северния край на Стария град, по ул. „Д-р Стоян Чомаков“",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Общински институт „Старинен Пловдив“",
+      "hours": "Обект на открито. Посетете по светло заради гледките и неравните пътеки.",
+      "fee": "Свободен достъп до обекта на открито."
+    }
+  },
+  {
+    "slug": "hisar-kapia",
+    "source": "https://www.visitplovdiv.com/en/node/518",
+    "image": "https://www.visitplovdiv.com/sites/default/files/his-kapia-2.jpg",
+    "latitude": 42.149461,
+    "longitude": 24.754538,
+    "rating": 3.7,
+    "votes": 14,
+    "ticketUrl": "",
+    "en": {
+      "name": "Hisar Kapia Gate",
+      "intro": "The stone arch stands where the lanes beside the Ethnographic Museum meet the lower streets of Old Town.",
+      "tip": "Walk through the arch in both directions. From below you can see how the historic houses sit against the old wall.",
+      "address": "By the Ethnographic Museum, at the corner of Tsanko Lavrenov Street",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "",
+      "hours": "Public pedestrian route.",
+      "fee": "Free pedestrian access."
+    },
+    "zh": {
+      "name": "希萨尔卡皮亚城门",
+      "intro": "石拱门位于民族志博物馆旁，连接老城上方的小巷和坡下街道。",
+      "tip": "穿过拱门后回身看看。从坡下能看出老房子如何沿旧城墙排布。",
+      "address": "民族志博物馆旁，灿科·拉夫雷诺夫街转角",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "",
+      "hours": "公共步行通道。",
+      "fee": "步行免费。"
+    },
+    "bg": {
+      "name": "Хисар капия",
+      "intro": "Каменната арка свързва улиците до Етнографския музей с по-ниската част на Стария град.",
+      "tip": "Минете през арката в двете посоки. Отдолу се вижда как старите къщи се допират до стената.",
+      "address": "до Етнографския музей, при ул. „Цанко Лавренов“",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "",
+      "hours": "Обществен пешеходен маршрут.",
+      "fee": "Свободен пешеходен достъп."
+    }
+  },
+  {
+    "slug": "balabanov-house",
+    "source": "https://www.visitplovdiv.com/en/node/529",
+    "image": "https://www.visitplovdiv.com/sites/default/files/DSC_8422.JPG",
+    "latitude": 42.149973,
+    "longitude": 24.751794,
+    "rating": 3.3,
+    "votes": 29,
+    "ticketUrl": "https://oldplovdiv.bg/en/tickets",
+    "en": {
+      "name": "Balabanov House",
+      "intro": "The house shows the symmetrical plan and elaborate woodwork typical of Plovdiv's wealthiest Revival-era homes.",
+      "tip": "Stand in the central hall and compare the room openings on either side before looking up at the ceiling.",
+      "address": "57, Konstantin Stoilov Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Municipal Institute Ancient Plovdiv",
+      "hours": "Summer 09:30–18:00, winter 09:00–17:30. Break 13:00–13:30. Closed Monday.",
+      "fee": "Adult admission €3.58. A combined Old Town ticket is also available."
+    },
+    "zh": {
+      "name": "巴拉巴诺夫故居",
+      "intro": "这座宅邸用对称格局和细密木雕展现普罗夫迪夫富裕人家的复兴时期建筑。",
+      "tip": "在中央大厅先比较两侧的房门布局，再抬头看天花板。",
+      "address": "君士坦丁·斯托伊洛夫街 57 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫古城管理机构",
+      "hours": "夏季 09:30–18:00，冬季 09:00–17:30。13:00–13:30 午休。周一休馆。",
+      "fee": "成人单票 €3.58，也可买老城联票。"
+    },
+    "bg": {
+      "name": "Балабанова къща",
+      "intro": "Къщата представя симетричния план и богатата дърворезба на заможните пловдивски домове от Възраждането.",
+      "tip": "Застанете в централния салон и сравнете вратите от двете страни, после погледнете нагоре към тавана.",
+      "address": "ул. „Константин Стоилов“ 57",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Общински институт „Старинен Пловдив“",
+      "hours": "Лято 09:30–18:00, зима 09:00–17:30. Почивка 13:00–13:30. Почивен ден понеделник.",
+      "fee": "Вход за възрастен 3,58 евро. Предлага се и комбиниран билет за Стария град."
+    }
+  },
+  {
+    "slug": "hindliyan-house",
+    "source": "https://www.visitplovdiv.com/en/node/530",
+    "image": "https://www.visitplovdiv.com/sites/default/files/DSC_6958.jpg",
+    "latitude": 42.149956,
+    "longitude": 24.751263,
+    "rating": 3.7,
+    "votes": 27,
+    "ticketUrl": "https://oldplovdiv.bg/en/tickets",
+    "en": {
+      "name": "Hindliyan House",
+      "intro": "The 1830s merchant's house pairs a symmetrical floor plan with painted rooms.",
+      "tip": "Look for the painted views in the rooms and compare the interiors with nearby Balabanov House.",
+      "address": "4, Artin Gidikov Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Municipal Institute Ancient Plovdiv",
+      "hours": "Summer 09:30–18:00, winter 09:00–17:30. Break 12:30–13:00. Closed Monday.",
+      "fee": "Adult admission €3.58. A combined Old Town ticket is also available."
+    },
+    "zh": {
+      "name": "欣德利扬故居",
+      "intro": "这座建于 1830 年代的商人宅邸，以对称平面和墙绘房间见长。",
+      "tip": "留意房间墙绘里的风景，再与旁边巴拉巴诺夫故居的内饰比较。",
+      "address": "阿尔廷·吉迪科夫街 4 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫古城管理机构",
+      "hours": "夏季 09:30–18:00，冬季 09:00–17:30。12:30–13:00 午休。周一休馆。",
+      "fee": "成人单票 €3.58，也可买老城联票。"
+    },
+    "bg": {
+      "name": "Къща „Хиндлиян“",
+      "intro": "Търговският дом от 1830-те съчетава симетрично разпределение с изписани стаи.",
+      "tip": "Потърсете изписаните пейзажи в стаите и сравнете интериора със съседната Балабанова къща.",
+      "address": "ул. „Артин Гидиков“ 4",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Общински институт „Старинен Пловдив“",
+      "hours": "Лято 09:30–18:00, зима 09:00–17:30. Почивка 12:30–13:00. Почивен ден понеделник.",
+      "fee": "Вход за възрастен 3,58 евро. Предлага се и комбиниран билет за Стария град."
+    }
+  },
+  {
+    "slug": "nedkovich-house",
+    "source": "https://www.visitplovdiv.com/en/node/531",
+    "image": "https://www.visitplovdiv.com/sites/default/files/ned-huse-2013-12-19-1.JPG",
+    "latitude": 42.149792,
+    "longitude": 24.753617,
+    "rating": 3.4,
+    "votes": 25,
+    "ticketUrl": "https://oldplovdiv.bg/en/tickets",
+    "en": {
+      "name": "Nedkovich House",
+      "intro": "A four-column portico fronts this 1863 home built for merchant Nikola Nedkovich.",
+      "tip": "Pause in the courtyard for the facade, then compare how the upper and lower rooms are decorated.",
+      "address": "3, Tsanko Lavrenov Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Municipal Institute Ancient Plovdiv",
+      "hours": "Summer 09:30–18:00, winter 09:00–17:30. Break 12:30–13:00. Closed Sunday.",
+      "fee": "Adult admission €3.58. A combined Old Town ticket is also available."
+    },
+    "zh": {
+      "name": "内德科维奇故居",
+      "intro": "带四根柱子的门廊，是商人尼古拉·内德科维奇 1863 年宅邸的正面标志。",
+      "tip": "先在院里看完整立面，入内再对比不同楼层房间的装饰。",
+      "address": "灿科·拉夫雷诺夫街 3 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫古城管理机构",
+      "hours": "夏季 09:30–18:00，冬季 09:00–17:30。12:30–13:00 午休。周日休馆。",
+      "fee": "成人单票 €3.58，也可买老城联票。"
+    },
+    "bg": {
+      "name": "Къща „Недкович“",
+      "intro": "Портик с четири колони оформя фасадата на дома, построен през 1863 г. за търговеца Никола Недкович.",
+      "tip": "Спрете в двора за поглед към фасадата, а вътре сравнете украсата на двата етажа.",
+      "address": "ул. „Цанко Лавренов“ 3",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Общински институт „Старинен Пловдив“",
+      "hours": "Лято 09:30–18:00, зима 09:00–17:30. Почивка 12:30–13:00. Почивен ден неделя.",
+      "fee": "Вход за възрастен 3,58 евро. Предлага се и комбиниран билет за Стария град."
+    }
+  },
+  {
+    "slug": "zlatyu-boyadzhiev-gallery",
+    "source": "https://www.visitplovdiv.com/en/node/532",
+    "image": "https://www.visitplovdiv.com/sites/default/files/gallery-2013-12-19-1.jpg",
+    "latitude": 42.149185,
+    "longitude": 24.752634,
+    "rating": 3.6,
+    "votes": 24,
+    "ticketUrl": "https://oldplovdiv.bg/en/tickets",
+    "en": {
+      "name": "Zlatyu Boyadzhiev Gallery",
+      "intro": "The former home of Dr Stoyan Chomakov houses a collection of paintings by Zlatyu Boyadzhiev.",
+      "tip": "Give yourself time to compare the figures and village scenes across rooms, then continue along Saborna Street.",
+      "address": "18, Saborna Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Municipal Institute Ancient Plovdiv",
+      "hours": "Summer 09:30–18:00, winter 09:00–17:30. Break 13:00–13:30. Closed Monday.",
+      "fee": "Adult admission €3.58. A combined Old Town ticket is also available."
+    },
+    "zh": {
+      "name": "兹拉秋·博亚季耶夫美术馆",
+      "intro": "斯托扬·乔马科夫医生的故居，现展出画家兹拉秋·博亚季耶夫的作品。",
+      "tip": "留一点时间对比不同展厅的人物和乡村场景，再沿萨博尔纳街继续走。",
+      "address": "萨博尔纳街 18 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫古城管理机构",
+      "hours": "夏季 09:30–18:00，冬季 09:00–17:30。13:00–13:30 午休。周一休馆。",
+      "fee": "成人单票 €3.58，也可买老城联票。"
+    },
+    "bg": {
+      "name": "Галерия „Златю Бояджиев“",
+      "intro": "Бившият дом на д-р Стоян Чомаков приютява колекция от творби на Златю Бояджиев.",
+      "tip": "Отделете време да сравните фигурите и селските сцени в залите, после продължете по „Съборна“.",
+      "address": "ул. „Съборна“ 18",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Общински институт „Старинен Пловдив“",
+      "hours": "Лято 09:30–18:00, зима 09:00–17:30. Почивка 13:00–13:30. Почивен ден понеделник.",
+      "fee": "Вход за възрастен 3,58 евро. Предлага се и комбиниран билет за Стария град."
+    }
+  },
+  {
+    "slug": "hippocrates-pharmacy-museum",
+    "source": "https://www.visitplovdiv.com/en/node/533",
+    "image": "https://www.visitplovdiv.com/sites/default/files/DSC_6101.JPG",
+    "latitude": 42.148947,
+    "longitude": 24.752306,
+    "rating": 3.3,
+    "votes": 12,
+    "ticketUrl": "https://oldplovdiv.bg/en/tickets",
+    "en": {
+      "name": "Hippocrates Pharmacy Museum",
+      "intro": "An old working pharmacy now displays the tools and containers used to prepare and store medicines.",
+      "tip": "Start at the counter and look at the labels before moving on to the preparation equipment.",
+      "address": "16, Saborna Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Municipal Institute Ancient Plovdiv",
+      "hours": "Summer 09:30–18:00, winter 09:00–17:30. Break 12:30–13:00. Closed Monday.",
+      "fee": "Adult admission €3.58. A combined Old Town ticket is also available."
+    },
+    "zh": {
+      "name": "希波克拉底药房博物馆",
+      "intro": "昔日药房保留了配药和储藏药品用的器具与容器。",
+      "tip": "先从柜台看药瓶标签，再细看制药器具。",
+      "address": "萨博尔纳街 16 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫古城管理机构",
+      "hours": "夏季 09:30–18:00，冬季 09:00–17:30。12:30–13:00 午休。周一休馆。",
+      "fee": "成人单票 €3.58，也可买老城联票。"
+    },
+    "bg": {
+      "name": "Аптека музей „Хипократ“",
+      "intro": "Бившата действаща аптека показва инструменти и съдове за приготвяне и съхранение на лекарства.",
+      "tip": "Започнете от тезгяха и етикетите, после разгледайте съдовете и уредите за приготвяне на лекарства.",
+      "address": "ул. „Съборна“ 16",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Общински институт „Старинен Пловдив“",
+      "hours": "Лято 09:30–18:00, зима 09:00–17:30. Почивка 12:30–13:00. Почивен ден понеделник.",
+      "fee": "Вход за възрастен 3,58 евро. Предлага се и комбиниран билет за Стария град."
+    }
+  },
+  {
+    "slug": "ethnographic-museum",
+    "source": "https://www.visitplovdiv.com/en/node/844",
+    "image": "https://www.visitplovdiv.com/sites/default/files/DSC_7389_0.JPG",
+    "latitude": 42.150028,
+    "longitude": 24.753203,
+    "rating": 4.0,
+    "votes": 34,
+    "ticketUrl": "https://plovdiv.urboapp.com/en/all",
+    "en": {
+      "name": "Regional Ethnographic Museum",
+      "intro": "The 1847 Kuyumdzhioglu House near Hisar Kapia displays folk costumes, crafts and household objects.",
+      "tip": "See the painted facade from the courtyard, then look for differences in costume and material across the exhibits.",
+      "address": "2, Dr. Stoyan Chomakov Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Regional Ethnographic Museum",
+      "hours": "Summer 09:00–18:00, winter 09:00–17:00. Closed Monday.",
+      "fee": ""
+    },
+    "zh": {
+      "name": "地区民族志博物馆",
+      "intro": "希萨尔卡皮亚城门旁，1847 年落成的库尤姆季奥卢宅邸展出服饰、工艺与日用器物。",
+      "tip": "先在院子里看彩绘立面，进馆后再比较各地服饰和用料。",
+      "address": "斯托扬·乔马科夫医生街 2 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "地区民族志博物馆",
+      "hours": "夏季 09:00–18:00，冬季 09:00–17:00，周一休馆。",
+      "fee": ""
+    },
+    "bg": {
+      "name": "Регионален етнографски музей",
+      "intro": "Куюмджиевата къща от 1847 г. до Хисар капия показва носии, занаяти и предмети от бита.",
+      "tip": "Погледнете изписаната фасада от двора и сравнете носиите и материите в експозицията.",
+      "address": "ул. „Д-р Стоян Чомаков“ 2",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Регионален етнографски музей",
+      "hours": "Лято 09:00–18:00, зима 09:00–17:00. Почивен ден понеделник.",
+      "fee": ""
+    }
+  },
+  {
+    "slug": "contemporary-history-museum",
+    "source": "https://www.visitplovdiv.com/en/node/846",
+    "image": "https://www.visitplovdiv.com/sites/default/files/DSC_8389_0.JPG",
+    "latitude": 42.146347,
+    "longitude": 24.747559,
+    "rating": 4.1,
+    "votes": 8,
+    "ticketUrl": "https://plovdiv.urboapp.com/en/all",
+    "en": {
+      "name": "Museum Centre for Contemporary History",
+      "intro": "A former officers' club on the slopes of Sahat Tepe houses a permanent exhibition of Japanese dolls.",
+      "tip": "Look closely at the dolls' costumes and poses, and pair the visit with the nearby Clock Tower.",
+      "address": "14, Angel Bukoreshtliev Str.",
+      "access": "From Ruski Boulevard, walk east toward the centre. Use the listed address for the final approach.",
+      "operator": "Regional History Museum – Plovdiv",
+      "hours": "Summer 09:30–18:00, winter 09:00–17:00. Closed Sunday.",
+      "fee": ""
+    },
+    "zh": {
+      "name": "当代历史博物馆展览中心",
+      "intro": "萨哈特山坡上的旧军官俱乐部设有日本人偶常设展。",
+      "tip": "细看人偶的服装与姿态，看完可以顺路上钟楼。",
+      "address": "安格尔·布科雷什特利耶夫街 14 号",
+      "access": "从鲁斯基大道往东步行进市中心，最后按门牌找入口。",
+      "operator": "普罗夫迪夫地区历史博物馆",
+      "hours": "夏季 09:30–18:00，冬季 09:00–17:00，周日休馆。",
+      "fee": ""
+    },
+    "bg": {
+      "name": "Музеен център за съвременна история",
+      "intro": "Бившият офицерски клуб по склона на Сахат тепе приютява постоянната изложба на японски кукли.",
+      "tip": "Разгледайте отблизо дрехите и позите на куклите, след което се качете до Часовниковата кула.",
+      "address": "ул. „Ангел Букорещлиев“ 14",
+      "access": "От бул. „Руски“ тръгнете на изток към центъра. За последната отсечка използвайте посочения адрес.",
+      "operator": "Регионален исторически музей – Пловдив",
+      "hours": "Лято 09:30–18:00, зима 09:00–17:00. Почивен ден неделя.",
+      "fee": ""
+    }
+  },
+  {
+    "slug": "danov-house-printing-museum",
+    "source": "https://www.visitplovdiv.com/en/node/848",
+    "image": "https://www.visitplovdiv.com/sites/default/files/DSC_8099_0.JPG",
+    "latitude": 42.147754,
+    "longitude": 24.749601,
+    "rating": 3.6,
+    "votes": 8,
+    "ticketUrl": "https://plovdiv.urboapp.com/en/all",
+    "en": {
+      "name": "Hristo G. Danov House and Publishing Museum",
+      "intro": "The publisher's former home tells the story of bookmaking and publishing in Plovdiv during the 19th and 20th centuries.",
+      "tip": "Look for printing tools and sample editions, then continue up toward Saborna Street.",
+      "address": "2, Mitropolit Paisiy Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Regional History Museum – Plovdiv",
+      "hours": "Summer 09:30–18:00, winter 09:00–17:00. Closed Sunday.",
+      "fee": ""
+    },
+    "zh": {
+      "name": "赫里斯托·达诺夫故居与出版博物馆",
+      "intro": "出版家达诺夫的故居，讲述 19 至 20 世纪普罗夫迪夫印制与出版书籍的历史。",
+      "tip": "看完印刷工具和书籍样本，可以接着往萨博尔纳街上坡。",
+      "address": "都主教派西街 2 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫地区历史博物馆",
+      "hours": "夏季 09:30–18:00，冬季 09:00–17:00，周日休馆。",
+      "fee": ""
+    },
+    "bg": {
+      "name": "Къща музей „Христо Г. Данов“",
+      "intro": "Бившият дом на издателя разказва историята на книгопечатането и книгоиздаването в Пловдив през XIX и XX век.",
+      "tip": "Потърсете печатарските инструменти и образците на издания, после продължете нагоре към „Съборна“.",
+      "address": "ул. „Митрополит Паисий“ 2",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Регионален исторически музей – Пловдив",
+      "hours": "Лято 09:30–18:00, зима 09:00–17:00. Почивен ден неделя.",
+      "fee": ""
+    }
+  },
+  {
+    "slug": "bulgarian-national-revival-museum",
+    "source": "https://www.visitplovdiv.com/en/node/850",
+    "image": "https://www.visitplovdiv.com/sites/default/files/DSC_6193_0.JPG",
+    "latitude": 42.149833,
+    "longitude": 24.753407,
+    "rating": 3.8,
+    "votes": 21,
+    "ticketUrl": "https://plovdiv.urboapp.com/en/all",
+    "en": {
+      "name": "Bulgarian National Revival Exhibition",
+      "intro": "The Georgiadi House near Hisar Kapia traces Plovdiv's history through objects, documents and photographs.",
+      "tip": "Take the rooms in order for the chronology. Save a look at the merchant house's facade for the walk back to the gate.",
+      "address": "1, Tsanko Lavrenov Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Regional History Museum – Plovdiv",
+      "hours": "Summer daily 09:30–18:00. Winter 09:00–17:00, closed Sunday.",
+      "fee": ""
+    },
+    "zh": {
+      "name": "保加利亚民族复兴展馆",
+      "intro": "城门旁的格奥尔基阿迪宅邸，用器物、文献和照片串起普罗夫迪夫的城市历史。",
+      "tip": "按展厅顺序看，更容易理清年代。回城门时再停下来看看商人宅邸的立面。",
+      "address": "灿科·拉夫雷诺夫街 1 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫地区历史博物馆",
+      "hours": "夏季每天 09:30–18:00。冬季 09:00–17:00，周日休馆。",
+      "fee": ""
+    },
+    "bg": {
+      "name": "Експозиция „Българско възраждане“",
+      "intro": "Георгиадиевата къща до Хисар капия проследява историята на Пловдив чрез предмети, документи и снимки.",
+      "tip": "Следвайте реда на залите за хронологията. На връщане към портата огледайте фасадата на търговския дом.",
+      "address": "ул. „Цанко Лавренов“ 1",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Регионален исторически музей – Пловдив",
+      "hours": "Лято всеки ден 09:30–18:00. Зима 09:00–17:00, почивен ден неделя.",
+      "fee": ""
+    }
+  },
+  {
+    "slug": "stambolyan-house",
+    "source": "https://www.visitplovdiv.com/en/node/852",
+    "image": "https://www.visitplovdiv.com/sites/default/files/stambolyan.jpg",
+    "latitude": 42.148846,
+    "longitude": 24.753411,
+    "rating": 3.9,
+    "votes": 11,
+    "ticketUrl": "https://oldplovdiv.bg/en/tickets",
+    "en": {
+      "name": "Stambolyan House and Dimitar Kirov Gallery",
+      "intro": "A symmetrical two-storey house on the east slope of Dzhambaz Tepe displays works by Dimitar Kirov.",
+      "tip": "Look at how the pictures use colour across rooms, then take a moment in the courtyard before heading downhill.",
+      "address": "15, Kiril Nektariev Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Municipal Institute Ancient Plovdiv",
+      "hours": "Summer 09:30–18:00, winter 09:00–17:30. Break 13:00–13:30. Closed Sunday.",
+      "fee": "Adult admission €3.58. A combined Old Town ticket is also available."
+    },
+    "zh": {
+      "name": "斯坦博良故居与迪米塔尔·基罗夫展馆",
+      "intro": "詹巴兹山东坡的对称双层宅邸，展出迪米塔尔·基罗夫作品。",
+      "tip": "看完各展厅画作的用色，可以在院子里歇一下再下坡。",
+      "address": "基里尔·内克塔里耶夫街 15 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫古城管理机构",
+      "hours": "夏季 09:30–18:00，冬季 09:00–17:30。13:00–13:30 午休。周日休馆。",
+      "fee": "成人单票 €3.58，也可买老城联票。"
+    },
+    "bg": {
+      "name": "Къща „Стамболян“ и изложба „Димитър Киров“",
+      "intro": "Симетричната двуетажна къща на източния склон на Джамбаз тепе показва творби на Димитър Киров.",
+      "tip": "Сравнете цветовете в картините от различните стаи и спрете за момент в двора, преди да слезете надолу.",
+      "address": "ул. „Кирил Нектариев“ 15",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Общински институт „Старинен Пловдив“",
+      "hours": "Лято 09:30–18:00, зима 09:00–17:30. Почивка 13:00–13:30. Почивен ден неделя.",
+      "fee": "Вход за възрастен 3,58 евро. Предлага се и комбиниран билет за Стария град."
+    }
+  },
+  {
+    "slug": "encho-pironkov-gallery",
+    "source": "https://www.visitplovdiv.com/en/node/830",
+    "image": "https://www.visitplovdiv.com/sites/default/files/en_0.JPG",
+    "latitude": 42.148884,
+    "longitude": 24.751081,
+    "rating": 3.8,
+    "votes": 6,
+    "ticketUrl": "https://plovdiv.urboapp.com/en/all",
+    "en": {
+      "name": "Encho Pironkov Gallery",
+      "intro": "This compact Old Town gallery follows Encho Pironkov's work through 45 pieces donated by the artist.",
+      "tip": "Use the labels to compare pieces from different periods and notice where his figures become more abstract.",
+      "address": "1, Vasil Kanchev Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Plovdiv City Art Gallery",
+      "hours": "Mon–Fri 09:30–18:00, Sat 10:00–18:00. Closed Sunday.",
+      "fee": ""
+    },
+    "zh": {
+      "name": "恩乔·皮龙科夫美术馆",
+      "intro": "这间老城小展馆以艺术家捐赠的 45 件作品，呈现恩乔·皮龙科夫的创作历程。",
+      "tip": "对照展签看不同时期的作品，留意人物造型何时变得更抽象。",
+      "address": "瓦西尔·坎切夫街 1 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫市立美术馆",
+      "hours": "周一至周五 09:30–18:00，周六 10:00–18:00，周日休馆。",
+      "fee": ""
+    },
+    "bg": {
+      "name": "Експозиция „Енчо Пиронков“",
+      "intro": "В малката галерия в Стария град 45 дарени от художника творби проследяват работата на Енчо Пиронков.",
+      "tip": "Сравнете творби от различни периоди по етикетите и вижте кога фигурите стават по-абстрактни.",
+      "address": "ул. „Васил Кънчев“ 1",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Градска художествена галерия – Пловдив",
+      "hours": "Пон.–пет. 09:30–18:00, съб. 10:00–18:00. Почивен ден неделя.",
+      "fee": ""
+    }
+  },
+  {
+    "slug": "city-gallery-temporary-exhibitions",
+    "source": "https://www.visitplovdiv.com/en/node/832",
+    "image": "https://www.visitplovdiv.com/sites/default/files/temp1_0.JPG",
+    "latitude": 42.146249,
+    "longitude": 24.748775,
+    "rating": 5.0,
+    "votes": 1,
+    "ticketUrl": "https://plovdiv.urboapp.com/en/all",
+    "en": {
+      "name": "City Art Gallery Temporary Exhibition Halls",
+      "intro": "Two floors of rotating exhibitions occupy an early 20th-century building on the pedestrian street.",
+      "tip": "Check the exhibition calendar for your dates. Use the main pedestrian entrance at number 15.",
+      "address": "15, Knyaz Aleksandar I Str.",
+      "access": "Follow the pedestrian street from Central Square and use the map pin for your stop.",
+      "operator": "Plovdiv City Art Gallery",
+      "hours": "Tue–Fri 09:30–18:00, Sat–Sun 10:00–18:00. Closed Monday.",
+      "fee": ""
+    },
+    "zh": {
+      "name": "市立美术馆临展厅",
+      "intro": "步行街上一栋 20 世纪初的建筑内，两层展厅轮换举办展览。",
+      "tip": "先按出行日期查看展期，从步行街 15 号进馆。",
+      "address": "亚历山大一世街 15 号",
+      "access": "从中央广场沿主步行街走，再按本页地图定位找入口。",
+      "operator": "普罗夫迪夫市立美术馆",
+      "hours": "周二至周五 09:30–18:00，周六和周日 10:00–18:00，周一休馆。",
+      "fee": ""
+    },
+    "bg": {
+      "name": "Зали за временни изложби на Градската художествена галерия",
+      "intro": "Два етажа с временни изложби заемат сграда от началото на XX век на Главната.",
+      "tip": "Проверете изложбената програма за датите си. Входът е откъм Главната на номер 15.",
+      "address": "ул. „Княз Александър I“ 15",
+      "access": "От площад „Централен“ следвайте Главната и използвайте точката в картата за спирката си.",
+      "operator": "Градска художествена галерия – Пловдив",
+      "hours": "Вт.–пет. 09:30–18:00, съб.–нед. 10:00–18:00. Почивен ден понеделник.",
+      "fee": ""
+    }
+  },
+  {
+    "slug": "tsanko-lavrenov-gallery",
+    "source": "https://www.visitplovdiv.com/en/node/834",
+    "image": "https://www.visitplovdiv.com/sites/default/files/cl1.JPG",
+    "latitude": 42.150366,
+    "longitude": 24.75088,
+    "rating": 5.0,
+    "votes": 2,
+    "ticketUrl": "https://plovdiv.urboapp.com/en/all",
+    "en": {
+      "name": "Tsanko Lavrenov and Mexican Art Gallery",
+      "intro": "One address houses both paintings by Tsanko Lavrenov and an exhibition of Mexican art.",
+      "tip": "Start with Lavrenov's cityscapes and look for the way he stacks rooftops and walls on the hillside.",
+      "address": "11, Artin Gidikov Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Plovdiv City Art Gallery",
+      "hours": "Mon–Fri 09:30–18:00, Sat 10:00–18:00. Closed Sunday.",
+      "fee": ""
+    },
+    "zh": {
+      "name": "灿科·拉夫雷诺夫与墨西哥艺术展馆",
+      "intro": "同一栋展馆里，可以看灿科·拉夫雷诺夫的画作和墨西哥艺术展。",
+      "tip": "先看拉夫雷诺夫的城市风景，留意他如何在山坡上层层铺开屋顶和墙面。",
+      "address": "阿尔廷·吉迪科夫街 11 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫市立美术馆",
+      "hours": "周一至周五 09:30–18:00，周六 10:00–18:00，周日休馆。",
+      "fee": ""
+    },
+    "bg": {
+      "name": "Галерия „Цанко Лавренов“ и мексиканско изкуство",
+      "intro": "На един адрес са събрани картини на Цанко Лавренов и изложба на мексиканско изкуство.",
+      "tip": "Започнете с градските пейзажи на Лавренов и вижте как покривите и стените се редят по склоновете.",
+      "address": "ул. „Артин Гидиков“ 11",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Градска художествена галерия – Пловдив",
+      "hours": "Пон.–пет. 09:30–18:00, съб. 10:00–18:00. Почивен ден неделя.",
+      "fee": ""
+    }
+  },
+  {
+    "slug": "icon-gallery",
+    "source": "https://www.visitplovdiv.com/en/node/836",
+    "image": "https://www.visitplovdiv.com/sites/default/files/ik1.JPG",
+    "latitude": 42.149608,
+    "longitude": 24.752715,
+    "rating": 3.7,
+    "votes": 20,
+    "ticketUrl": "https://plovdiv.urboapp.com/en/all",
+    "en": {
+      "name": "Plovdiv Icon Gallery",
+      "intro": "The City Art Gallery's icon collection sits near the Church of Saints Constantine and Helena.",
+      "tip": "Compare painted icons in the gallery with the church architecture outside, leaving time for both stops.",
+      "address": "22, Saborna Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Plovdiv City Art Gallery",
+      "hours": "Tue–Fri 09:30–18:00, Sat–Sun 10:00–18:00. Closed Monday.",
+      "fee": ""
+    },
+    "zh": {
+      "name": "普罗夫迪夫圣像美术馆",
+      "intro": "市立美术馆的圣像展厅，位于圣君士坦丁与海伦娜教堂旁。",
+      "tip": "安排两站一起看，先看展厅内的手绘圣像，再细看旁边教堂的建筑。",
+      "address": "萨博尔纳街 22 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫市立美术馆",
+      "hours": "周二至周五 09:30–18:00，周六和周日 10:00–18:00，周一休馆。",
+      "fee": ""
+    },
+    "bg": {
+      "name": "Постоянна експозиция „Икони“",
+      "intro": "Сбирката с икони на Градската галерия е до църквата „Св. св. Константин и Елена“.",
+      "tip": "Сравнете иконите в експозицията с архитектурата на съседната църква и отделете време и за двете места.",
+      "address": "ул. „Съборна“ 22",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Градска художествена галерия – Пловдив",
+      "hours": "Вт.–пет. 09:30–18:00, съб.–нед. 10:00–18:00. Почивен ден понеделник.",
+      "fee": ""
+    }
+  },
+  {
+    "slug": "bulgarian-art-gallery",
+    "source": "https://www.visitplovdiv.com/en/node/838",
+    "image": "https://www.visitplovdiv.com/sites/default/files/DSCF3107_1.JPG",
+    "latitude": 42.148199,
+    "longitude": 24.752121,
+    "rating": 3.8,
+    "votes": 11,
+    "ticketUrl": "https://plovdiv.urboapp.com/en/all",
+    "en": {
+      "name": "City Art Gallery Bulgarian Art Collection",
+      "intro": "The former girls' high school now displays Bulgarian art across an extensive permanent collection.",
+      "tip": "Plan this stop when you have time for several rooms and use the labels to follow the works by period.",
+      "address": "14А, Saborna Str.",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "Plovdiv City Art Gallery",
+      "hours": "Tue–Fri 09:30–18:00, Sat–Sun 10:00–18:00. Closed Monday.",
+      "fee": ""
+    },
+    "zh": {
+      "name": "市立美术馆保加利亚艺术常设展",
+      "intro": "昔日女子高中改作美术馆，展出规模可观的保加利亚艺术常设收藏。",
+      "tip": "这里适合留出时间走完几个展厅，按展签的年代顺序看。",
+      "address": "萨博尔纳街 14А 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "普罗夫迪夫市立美术馆",
+      "hours": "周二至周五 09:30–18:00，周六和周日 10:00–18:00，周一休馆。",
+      "fee": ""
+    },
+    "bg": {
+      "name": "Постоянна експозиция „Българско изкуство“",
+      "intro": "Бившата девическа гимназия днес показва българско изкуство в обширна постоянна експозиция.",
+      "tip": "Планирайте време за няколко зали и проследете творбите по периодите, посочени на етикетите.",
+      "address": "ул. „Съборна“ 14А",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "Градска художествена галерия – Пловдив",
+      "hours": "Вт.–пет. 09:30–18:00, съб.–нед. 10:00–18:00. Почивен ден понеделник.",
+      "fee": ""
+    }
+  },
+  {
+    "slug": "saint-marina-church",
+    "source": "https://www.visitplovdiv.com/en/node/573",
+    "image": "https://www.visitplovdiv.com/sites/default/files/IMG_2587.JPG",
+    "latitude": 42.14618,
+    "longitude": 24.750529,
+    "rating": 3.9,
+    "votes": 12,
+    "ticketUrl": "",
+    "en": {
+      "name": "Saint Marina Metropolitan Church",
+      "intro": "The Orthodox church and its tall wooden bell tower occupy a courtyard below the Ancient Theatre.",
+      "tip": "View the bell tower from the courtyard. During services, leave space for worshippers and keep the visit quiet.",
+      "address": "7 Dr. Valkovich Street",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "",
+      "hours": "Plan an exterior stop and check access around services or prayers.",
+      "fee": "Free to view from the public street or path."
+    },
+    "zh": {
+      "name": "圣玛丽娜都主教堂",
+      "intro": "古剧场下坡处的院子里，是东正教圣玛丽娜堂和高耸的木钟楼。",
+      "tip": "从院子抬头看钟楼。举行礼拜时，把通道留给信众，放轻脚步。",
+      "address": "瓦尔科维奇医生街 7 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "",
+      "hours": "可先看外观，入内前留意礼拜时段。",
+      "fee": "可从公共街道或步道免费看外观。"
+    },
+    "bg": {
+      "name": "Митрополитски храм „Света Марина“",
+      "intro": "Православният храм с висока дървена камбанария е в двор под Античния театър.",
+      "tip": "Погледнете камбанарията от двора. По време на служба пазете тишина и оставете проход за богомолците.",
+      "address": "ул. „Д-р Вълкович“ 7",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "",
+      "hours": "Разгледайте отвън и съобразете влизането с богослуженията или молитвите.",
+      "fee": "Свободен оглед от обществената улица или алея."
+    }
+  },
+  {
+    "slug": "constantine-and-helena-church",
+    "source": "https://www.visitplovdiv.com/en/node/576",
+    "image": "https://www.visitplovdiv.com/sites/default/files/IMG_2338.JPG",
+    "latitude": 42.149749,
+    "longitude": 24.75294,
+    "rating": 3.2,
+    "votes": 96,
+    "ticketUrl": "",
+    "en": {
+      "name": "Church of Saints Constantine and Helena",
+      "intro": "The Revival-era church stands beside an old section of the Acropolis wall near Hisar Kapia.",
+      "tip": "Pause at the courtyard entrance for the relationship between the church, the bell tower and the passage to the old gate.",
+      "address": "24 Saborna Street",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "",
+      "hours": "Plan an exterior stop and check access around services or prayers.",
+      "fee": "Free to view from the public street or path."
+    },
+    "zh": {
+      "name": "圣君士坦丁与海伦娜教堂",
+      "intro": "复兴时期的教堂立在老卫城墙边，离希萨尔卡皮亚城门很近。",
+      "tip": "在院门停一下，看看教堂、钟楼与通往古城门的小巷怎样相接。",
+      "address": "萨博尔纳街 24 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "",
+      "hours": "可先看外观，入内前留意礼拜时段。",
+      "fee": "可从公共街道或步道免费看外观。"
+    },
+    "bg": {
+      "name": "Църква „Св. св. Константин и Елена“",
+      "intro": "Възрожденската църква е до старата стена на Акропола и близо до Хисар капия.",
+      "tip": "Спрете при входа на двора, за да видите църквата, камбанарията и прохода към старата порта.",
+      "address": "ул. „Съборна“ 24",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "",
+      "hours": "Разгледайте отвън и съобразете влизането с богослуженията или молитвите.",
+      "fee": "Свободен оглед от обществената улица или алея."
+    }
+  },
+  {
+    "slug": "holy-assumption-cathedral",
+    "source": "https://www.visitplovdiv.com/en/node/580",
+    "image": "https://www.visitplovdiv.com/sites/default/files/usp_2014_1.jpg",
+    "latitude": 42.147749,
+    "longitude": 24.750405,
+    "rating": 3.0,
+    "votes": 22,
+    "ticketUrl": "",
+    "en": {
+      "name": "Holy Assumption Cathedral",
+      "intro": "The Orthodox cathedral rises above the lower Old Town near the start of Saborna Street.",
+      "tip": "Approach from the Roman Stadium side to see the church above the uphill street, then continue toward the theatre.",
+      "address": "6, Saborna Street",
+      "access": "Walk uphill from the Roman Stadium into the Old Town. The last stretch uses cobbled streets.",
+      "operator": "",
+      "hours": "Plan an exterior stop and check access around services or prayers.",
+      "fee": "Free to view from the public street or path."
+    },
+    "zh": {
+      "name": "圣母安息主教座堂",
+      "intro": "东正教主教座堂坐落在老城下段上方，靠近萨博尔纳街起点。",
+      "tip": "从罗马体育场方向上坡，先看街道上方的教堂，再往古剧场走。",
+      "address": "萨博尔纳街 6 号",
+      "access": "从罗马体育场一带上坡进入老城，最后一段要走石板路。",
+      "operator": "",
+      "hours": "可先看外观，入内前留意礼拜时段。",
+      "fee": "可从公共街道或步道免费看外观。"
+    },
+    "bg": {
+      "name": "Катедрален храм „Успение Богородично“",
+      "intro": "Православната катедрала се издига над ниската част на Стария град, близо до началото на „Съборна“.",
+      "tip": "Приближете откъм Римския стадион, за да видите храма над възходящата улица, и продължете към театъра.",
+      "address": "ул. „Съборна“ 6",
+      "access": "От Римския стадион се качете пеша към Стария град. Последната отсечка е по калдъръм.",
+      "operator": "",
+      "hours": "Разгледайте отвън и съобразете влизането с богослуженията или молитвите.",
+      "fee": "Свободен оглед от обществената улица или алея."
+    }
+  },
+  {
+    "slug": "saint-louis-cathedral",
+    "source": "https://www.visitplovdiv.com/en/node/588",
+    "image": "https://www.visitplovdiv.com/sites/default/files/_MG_9263.jpg",
+    "latitude": 42.144512,
+    "longitude": 24.752905,
+    "rating": 3.7,
+    "votes": 19,
+    "ticketUrl": "",
+    "en": {
+      "name": "Saint Louis Catholic Cathedral",
+      "intro": "The cathedral dedicated to Louis IX sits close to the Bishop's Basilica near the south edge of the centre.",
+      "tip": "Pair the cathedral with the neighbouring basilica to see two very different periods of religious architecture on one walk.",
+      "address": "3 Knyaginya Maria Luiza Boulevard",
+      "access": "Begin at Central Square near the post office and continue on foot to the marked entrance or viewing area.",
+      "operator": "",
+      "hours": "Plan an exterior stop and check access around services or prayers.",
+      "fee": "Free to view from the public street or path."
+    },
+    "zh": {
+      "name": "圣路易天主教主教座堂",
+      "intro": "这座奉路易九世为主保的主教座堂位于中心区南侧，靠近主教大教堂遗址。",
+      "tip": "把主教座堂与旁边的早期基督教遗址串成一站，步行就能比较两个时期的宗教建筑。",
+      "address": "玛丽亚·路易莎公主大道 3 号",
+      "access": "从中央邮局旁的中央广场出发，按地图步行到入口或观览点。",
+      "operator": "",
+      "hours": "可先看外观，入内前留意礼拜时段。",
+      "fee": "可从公共街道或步道免费看外观。"
+    },
+    "bg": {
+      "name": "Католическа катедрала „Свети Лудвиг“",
+      "intro": "Катедралата, посветена на Луи IX, е до Епископската базилика в южната част на центъра.",
+      "tip": "Съчетайте катедралата с близката базилика и разгледайте две епохи на сакралната архитектура в една разходка.",
+      "address": "бул. „Княгиня Мария Луиза“ 3",
+      "access": "Започнете от площад „Централен“ до пощата и продължете пеша до отбелязания вход или място за оглед.",
+      "operator": "",
+      "hours": "Разгледайте отвън и съобразете влизането с богослуженията или молитвите.",
+      "fee": "Свободен оглед от обществената улица или алея."
+    }
+  },
+  {
+    "slug": "imaret-mosque",
+    "source": "https://www.visitplovdiv.com/en/node/595",
+    "image": "https://www.visitplovdiv.com/sites/default/files/dj03_01_2014_21.jpg",
+    "latitude": 42.152423,
+    "longitude": 24.74667,
+    "rating": 3.5,
+    "votes": 119,
+    "ticketUrl": "",
+    "en": {
+      "name": "Imaret Mosque",
+      "intro": "This 15th-century mosque sits near the pedestrian crossing over the Maritsa River.",
+      "tip": "Look at the unplastered brickwork from the street before walking toward the riverbank. Allow space at the door around prayers.",
+      "address": "2 Visla Street, near the covered Maritsa pedestrian bridge",
+      "access": "Walk north through the centre toward the covered pedestrian bridge and turn toward the mosque before crossing the Maritsa.",
+      "operator": "",
+      "hours": "Plan an exterior stop and check access around services or prayers.",
+      "fee": "Free to view from the public street or path."
+    },
+    "zh": {
+      "name": "伊马雷特清真寺",
+      "intro": "这座 15 世纪的清真寺靠近马里查河的人行桥。",
+      "tip": "去河边之前，先从街上看外墙裸露的砖砌纹理。遇到礼拜时给门口留出空间。",
+      "address": "维斯拉街 2 号，马里查河有顶人行桥附近",
+      "access": "从市中心向北走到有顶人行桥，过马里查河之前转去清真寺。",
+      "operator": "",
+      "hours": "可先看外观，入内前留意礼拜时段。",
+      "fee": "可从公共街道或步道免费看外观。"
+    },
+    "bg": {
+      "name": "Имарет джамия",
+      "intro": "Джамията от XV век е близо до пешеходния мост над Марица.",
+      "tip": "От улицата разгледайте неизмазаната тухлена зидария, преди да продължите към реката. Оставете входа свободен около молитва.",
+      "address": "ул. „Висла“ 2, до покрития пешеходен мост над Марица",
+      "access": "Тръгнете на север към покрития пешеходен мост и завийте към джамията, преди да пресечете Марица.",
+      "operator": "",
+      "hours": "Разгледайте отвън и съобразете влизането с богослуженията или молитвите.",
+      "fee": "Свободен оглед от обществената улица или алея."
+    }
+  }
+]

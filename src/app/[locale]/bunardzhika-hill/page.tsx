@@ -1,3 +1,6 @@
+import { nearbyCopy, placeMap } from '@/lib/nearby';
+import NearbyLink from '@/components/NearbyLink';
+import type { Locale } from '@/i18n/routing';
 import { setRequestLocale, getMessages } from 'next-intl/server';
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
@@ -10,7 +13,7 @@ import SourcesSection from '@/components/SourcesSection';
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ locale: string }>;
+  params: Promise<{ locale: Locale }>;
 }): Promise<Metadata> {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -37,7 +40,7 @@ export async function generateMetadata({
 export default async function BunardzhikaHillPage({
   params,
 }: {
-  params: Promise<{ locale: string }>;
+  params: Promise<{ locale: Locale }>;
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -48,6 +51,8 @@ export default async function BunardzhikaHillPage({
   const viewpoints = b.viewpoints || { title: '', paragraphs: [] };
   const route = b.route || { title: '', steps: [] };
   const faq = b.faq || { title: '', items: [] };
+  const copy = nearbyCopy[locale];
+  const hillMap = placeMap('Хълм Бунарджика');
   const homeHref = `/${locale}`;
   const mapsLink = messages?.hero?.mapsLink || 'https://maps.app.goo.gl/vqoPaMATs3mQh3EL6';
   const baseUrl = 'https://www.alyoshamonument.com';
@@ -76,6 +81,7 @@ export default async function BunardzhikaHillPage({
       latitude: 42.143766,
       longitude: 24.737763,
     },
+    hasMap: hillMap,
     containsPlace: { '@type': 'TouristAttraction', '@id': `${baseUrl}/#attraction` },
     sameAs: [
       'https://www.visitplovdiv.com/en/node/697',
@@ -111,7 +117,11 @@ export default async function BunardzhikaHillPage({
               <p className="text-lg sm:text-xl text-white/80 mb-8 font-light">
                 {b.heroSubtitle}
               </p>
+              <p className="mb-3 text-white">★ {b.parkRating}</p>
               <div className="flex flex-wrap gap-3">
+                <a href={hillMap} className="rounded-full bg-white px-5 py-2.5 text-sm font-medium text-black">
+                  {b.parkName} · {copy.map}
+                </a>
                 <a
                   href={mapsLink}
                   target="_blank"
@@ -119,7 +129,7 @@ export default async function BunardzhikaHillPage({
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium text-white transition-colors"
                   style={{ background: 'var(--accent)' }}
                 >
-                  {messages?.hero?.openMaps || 'View on Google Maps'}
+                  {copy.home} · {copy.map}
                 </a>
                 <a
                   href={homeHref}
@@ -142,6 +152,14 @@ export default async function BunardzhikaHillPage({
               {overview.title}
             </h2>
             <div className="w-12 h-0.5 mb-8" style={{ background: 'var(--accent)' }} />
+            <dl className="mb-8 divide-y rounded-xl" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
+              {[[copy.operator, b.parkManager], [copy.address, b.parkAddress], [copy.hours, b.parkHours],
+                [copy.admission, b.parkFee], [copy.reviews, b.parkRating]].map(([label, value]) => (
+                <div className="grid gap-1 px-4 py-3 sm:grid-cols-[12rem_1fr]" key={label}>
+                  <dt className="font-medium">{label}</dt><dd>{value}</dd>
+                </div>
+              ))}
+            </dl>
             {overview.paragraphs?.map((p: string, i: number) => (
               <p
                 key={i}
@@ -312,6 +330,7 @@ export default async function BunardzhikaHillPage({
         <MapEmbed />
 
         {/* Sources */}
+        <NearbyLink locale={locale} />
         <SourcesSection />
       </main>
       <Footer />
