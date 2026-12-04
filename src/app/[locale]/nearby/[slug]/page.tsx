@@ -4,6 +4,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { places, nearbyAlternates, nearbyCopy, placeMap, siteUrl, walkingMap } from '@/lib/nearby';
 import { nearbyRoutes, routeCopy, routeLeg, routePath } from '@/lib/nearby-routes';
+import { visitCopy, visitNotes } from '@/lib/nearby-visit';
 import type { Locale } from '@/i18n/routing';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -33,10 +34,18 @@ export default async function AttractionPage({ params }: Props) {
   setRequestLocale(locale);
   const copy = nearbyCopy[locale];
   const content = place[locale];
+  const labels = visitCopy[locale];
+  const guide = visitNotes[slug];
+  const note = guide[locale];
+  const hours = content.hours || copy.hoursPrompt;
+  const fee = content.fee || copy.feePrompt;
+  const visitorUrl = place.visitorUrl || place.source;
+  const feeUrl = place.feeUrl || place.ticketUrl;
   const streetAddress = /^(ул|бул|пл)\./.test(place.bg.address) ? place.bg.address.split(',')[0] : undefined;
   const maps = placeMap(place.bg.name, streetAddress);
   const destination = `${place.latitude},${place.longitude}`;
   const directions = walkingMap('Паметник „Альоша“, Пловдив', destination);
+  const transit = `https://www.google.com/maps/dir/?${new URLSearchParams({ api: '1', destination, travelmode: 'transit' })}`;
   const url = `${siteUrl}/${locale}/nearby/${slug}`;
   const nearby = places.filter((entry) => entry.slug !== slug)
     .map((entry) => ({
@@ -46,15 +55,19 @@ export default async function AttractionPage({ params }: Props) {
     .sort((first, second) => first.distance - second.distance)
     .slice(0, 3)
     .map(({ entry }) => entry);
-  const nextStop = nearby[0];
+  const themed = nearbyRoutes.find((route) => route.stops.some((stop) => stop.slug === slug));
+  const themedIndex = themed?.stops.findIndex((stop) => stop.slug === slug) ?? -1;
+  const routeNext = themed?.stops[themedIndex + 1];
+  const nextStop = routeNext || nearby[0];
   const nextDirections = walkingMap(destination, `${nextStop.latitude},${nextStop.longitude}`);
   const info = [
     [copy.address, content.address],
+    [labels.kind, labels.types[guide.terrain]],
     [copy.operator, content.operator],
-    [copy.hours, content.hours || copy.hoursPrompt],
-    [copy.admission, content.fee || copy.feePrompt],
+    [copy.hours, hours],
+    [copy.admission, fee],
   ].filter(([, value]) => value);
-  const answers = [content.access, content.hours || copy.hoursPrompt, content.fee || copy.feePrompt, content.tip, copy.ratingPrompt];
+  const answers = [content.access, hours, fee, content.tip, copy.ratingPrompt];
   const schema = {
     '@context': 'https://schema.org', '@type': 'TouristAttraction', name: content.name,
     description: content.intro, url, image: place.image, hasMap: maps,
@@ -72,17 +85,78 @@ export default async function AttractionPage({ params }: Props) {
           <div className="mx-auto w-full max-w-5xl px-4 py-10">
             <a className="underline" href={`/${locale}/nearby`}>{copy.nearby} →</a>
             <h1 className="font-display mt-3 text-4xl font-bold sm:text-5xl">{content.name}</h1>
-            <p className="my-4 max-w-2xl">{content.intro}</p>
+            <p className="my-4 max-w-2xl">{labels.types[guide.terrain]} · {content.address}</p>
             {place.votes > 0 && <p className="mb-3">★ {place.rating.toLocaleString(locale)} / 5 · {place.votes.toLocaleString(locale)} {copy.votes} · {copy.source}</p>}
             {content.hours && <p className="mb-3">{content.hours}</p>}
             <a className="inline-block rounded-md bg-white px-4 py-2 font-semibold text-black" href={maps}>{copy.map}</a>
           </div>
         </section>
         <article className="mx-auto max-w-5xl space-y-9 px-4 py-8">
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{labels.explore}</h2>
+            <p>{content.intro}</p>
+          </section>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{copy.visit}</h2>
+            <p>{content.tip}</p>
+          </section>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{labels.highlights}</h2>
+            <p>{note.highlight}</p>
+          </section>
           <section className="rounded-xl p-5 sm:p-7" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
             <h2 className="font-display mb-3 text-2xl font-bold">{copy.about}{locale === 'bg' ? ' · ' : ' '}{content.name}</h2>
-            {content.operator && <p className="mb-3"><strong>{copy.operator}</strong> · {content.operator}</p>}
+            <p><strong>{copy.operator}</strong> · {content.operator}</p>
+          </section>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{copy.info}</h2>
+            <table className="w-full border-collapse text-left">
+              <tbody>
+                {info.map(([label, value]) => (
+                  <tr key={label} className="border-b" style={{ borderColor: 'var(--border-color)' }}>
+                    <th scope="row" className="w-1/3 px-3 py-3 align-top font-medium sm:w-1/4">{label}</th>
+                    <td className="px-3 py-3">{value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </section>
+          <div className="grid gap-5 sm:grid-cols-2">
+            <section>
+              <h2 className="mb-3 text-2xl font-bold">{copy.hours}</h2>
+              <p>{hours}</p>
+              <a className="mt-2 inline-block underline" href={visitorUrl}>{labels.visitorLink}</a>
+            </section>
+            <section>
+              <h2 className="mb-3 text-2xl font-bold">{copy.admission}</h2>
+              <p>{fee}</p>
+              {feeUrl && <a className="mt-2 inline-block underline" href={feeUrl}>{labels.ticketDetails}</a>}
+              {place.ticketUrl && place.ticketUrl !== feeUrl && <a className="mt-2 block underline" href={place.ticketUrl}>{copy.tickets}</a>}
+            </section>
+          </div>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{labels.transport}</h2>
+            <p>{content.access}</p>
+            <div className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+              <a className="underline" href={directions}>{copy.fromMonument}</a>
+              <a className="underline" href={transit}>{labels.transit}</a>
+            </div>
+          </section>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{labels.discover}</h2>
             <p>{content.history}</p>
+          </section>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{copy.route}</h2>
+            <ol className="list-decimal space-y-2 pl-6">
+              <li>{content.access}</li>
+              <li><strong>{content.name}</strong> · {content.address}. {note.answer}</li>
+              {routeNext && themed && <li>{themed.legs[themedIndex][1][locale]}</li>}
+              <li>
+                {copy.more} · <a className="underline" href={`/${locale}/nearby/${nextStop.slug}`}>{nextStop[locale].name}</a>
+                {' · '}<a className="underline" href={nextDirections}>{copy.onFoot}</a>
+              </li>
+            </ol>
           </section>
           {nearbyRoutes.map((route) => {
             const index = route.stops.findIndex((stop) => stop.slug === slug);
@@ -101,46 +175,31 @@ export default async function AttractionPage({ params }: Props) {
               </nav>
             );
           })}
-          <p className="text-sm">{copy.photo} · <a className="underline" href={place.source}>{copy.source}</a></p>
           <section>
-            <h2 className="mb-3 text-2xl font-bold">{copy.info}</h2>
-            <dl className="divide-y rounded-xl" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
-              {info.map(([label, value]) => (
-                <div key={label} className="grid gap-1 px-4 py-3 sm:grid-cols-[12rem_1fr]">
-                  <dt className="font-medium">{label}</dt>
-                  <dd>{value}{label === copy.admission && place.ticketUrl && (
-                    <> <a className="underline" href={place.ticketUrl}>{copy.tickets}</a></>
-                  )}</dd>
-                </div>
-              ))}
-            </dl>
-          </section>
-          <section>
-            <h2 className="mb-3 text-2xl font-bold">{copy.visit}</h2>
-            <p>{content.tip}</p>
-            <p className="mt-3">{content.hours || copy.hoursPrompt}</p>
-            <p className="mt-1">{content.fee || copy.feePrompt} {place.ticketUrl && <a className="underline" href={place.ticketUrl}>{copy.tickets}</a>}</p>
-          </section>
-          <section>
-            <h2 className="mb-3 text-2xl font-bold">{copy.route}</h2>
-            <ol className="list-decimal space-y-2 pl-6">
-              <li>{content.access}</li>
-              <li><strong>{content.name}</strong> · {content.address}. {content.tip}</li>
-              <li>
-                {copy.more} · <a className="underline" href={`/${locale}/nearby/${nextStop.slug}`}>{nextStop[locale].name}</a>
-                {' · '}<a className="underline" href={nextDirections}>{copy.onFoot}</a>
-              </li>
-            </ol>
+            <h2 className="mb-3 text-2xl font-bold">{labels.rules}</h2>
+            <p>{labels.rulesByTerrain[guide.terrain]}</p>
           </section>
           <section>
             <h2 className="mb-3 text-2xl font-bold">{copy.photoSpots}</h2>
             <p>{content.photoSpot}</p>
+            <p className="mt-2 text-sm">{copy.photo} · <a className="underline" href={place.source}>{copy.source}</a></p>
             {place.extraImages.map((src) => (
               <figure key={src} className="mt-4">
                 <img className="max-h-[32rem] w-full rounded-xl object-contain" src={src} loading="lazy" alt={content.name} />
                 <figcaption className="mt-2 text-sm">{content.name} · <a className="underline" href={place.source}>{copy.source}</a></figcaption>
               </figure>
             ))}
+          </section>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{labels.stay}</h2>
+            <p>{labels.stayByArea[guide.area]}</p>
+          </section>
+          <section>
+            <h2 className="mb-3 text-2xl font-bold">{copy.reviews}</h2>
+            {place.votes > 0 && (
+              <p className="mb-2">{place.rating.toLocaleString(locale)} / 5 · {place.votes.toLocaleString(locale)} {copy.votes} · {copy.source} · {copy.ratingDate}</p>
+            )}
+            <a className="underline" href={maps}>{copy.ratingPrompt}</a>
           </section>
           <section>
             <h2 className="mb-3 text-2xl font-bold">{copy.access}</h2>
@@ -155,19 +214,16 @@ export default async function AttractionPage({ params }: Props) {
               referrerPolicy="strict-origin-when-cross-origin" />
           </section>
           <section>
-            <h2 className="mb-3 text-2xl font-bold">{copy.reviews}</h2>
-            {place.votes > 0 && (
-              <p className="mb-2">{place.rating.toLocaleString(locale)} / 5 · {place.votes.toLocaleString(locale)} {copy.votes} · {copy.source} · {copy.ratingDate}</p>
-            )}
-            <a className="underline" href={maps}>{copy.ratingPrompt}</a>
-          </section>
-          <section>
             <h2 className="mb-3 text-2xl font-bold">{copy.faq}</h2>
+            <details className="border-b py-3" style={{ borderColor: 'var(--border-color)' }}>
+              <summary className="cursor-pointer font-medium">{note.question}</summary>
+              <p className="mt-2">{note.answer}</p>
+            </details>
             {copy.q.map((question, index) => (
               <details key={question} className="border-b py-3" style={{ borderColor: 'var(--border-color)' }}>
                 <summary className="cursor-pointer font-medium">{question}</summary>
-                <p className="mt-2">{answers[index]} {index === 1 && <a className="underline" href={place.source}>{copy.source}</a>}
-                  {index === 2 && place.ticketUrl && <a className="underline" href={place.ticketUrl}>{copy.tickets}</a>}</p>
+                <p className="mt-2">{answers[index]} {index === 1 && <a className="underline" href={visitorUrl}>{labels.visitorLink}</a>}
+                  {index === 2 && feeUrl && <a className="underline" href={feeUrl}>{labels.ticketDetails}</a>}</p>
               </details>
             ))}
             <details className="border-b py-3" style={{ borderColor: 'var(--border-color)' }}>

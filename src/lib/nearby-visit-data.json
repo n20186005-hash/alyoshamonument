@@ -1,0 +1,629 @@
+{
+  "natural-history-museum": {
+    "terrain": "museum",
+    "area": "west",
+    "zh": {
+      "highlight": "把本地动植物标本、水族展区和热带蝴蝶放在一次参观里，适合带孩子比较不同生境。",
+      "question": "天文馆和主展厅怎样安排？",
+      "answer": "先选定天文馆场次，再把水族展区和标本展厅排在场次前后。热带厅和天文馆各有票种。"
+    },
+    "en": {
+      "highlight": "Compare native wildlife displays, aquariums and tropical butterflies in one visit.",
+      "question": "How should I combine the planetarium and the main exhibition?",
+      "answer": "Choose a planetarium session first and fit the aquariums and specimen galleries around it. The Tropical Hall and planetarium each have their own tickets."
+    },
+    "bg": {
+      "highlight": "Сравнете местната фауна, аквариумите и тропическите пеперуди в едно посещение.",
+      "question": "Как да съчетая планетариума и основната експозиция?",
+      "answer": "Изберете първо прожекция в планетариума и подредете аквариумите и залите с експонати около нея. Зала „Тропик“ и планетариумът имат отделни билети."
+    }
+  },
+  "archaeological-museum": {
+    "terrain": "museum",
+    "area": "west",
+    "zh": {
+      "highlight": "从钱币、小型器物一路看到色雷斯与罗马遗存，适合在看过市中心遗址后补上历史脉络。",
+      "question": "和罗马遗址同一天，先看哪边？",
+      "answer": "想先理解展品年代，就从统一广场的博物馆开始，再步行到罗马体育场看原址。"
+    },
+    "en": {
+      "highlight": "Coins and small objects put the Thracian and Roman remains in context after a walk through the city’s ruins.",
+      "question": "What should I see first on a day that includes the Roman ruins?",
+      "answer": "Start at the museum on Unification Square for the chronology, then walk to the Roman Stadium to see remains in place."
+    },
+    "bg": {
+      "highlight": "Монетите и малките находки допълват тракийските и римските руини, които виждате из града.",
+      "question": "Откъде да започна, ако съчетая музея с римските руини?",
+      "answer": "Започнете от музея на площад „Съединение“ за хронологията, после отидете пеша до Римския стадион, за да видите останките на място."
+    }
+  },
+  "sahat-tepe-clock-tower": {
+    "terrain": "hill",
+    "area": "center",
+    "zh": {
+      "highlight": "从步行街拐上萨哈特山，视线逐渐越过屋顶，石塔、钟面与树冠形成三个不同高度。",
+      "question": "只想拍钟楼，要把上山安排在什么时候？",
+      "answer": "把上山段放在白天。想拍全塔，就从较宽的步道转弯处退开，用树枝框景。"
+    },
+    "en": {
+      "highlight": "The climb from the pedestrian district puts the stone shaft, clock and treetops at distinct heights above the roofs.",
+      "question": "When should I go if I mainly want to photograph the tower?",
+      "answer": "Make the climb in daylight. For the whole tower, step back at a wider bend in the path and use the trees to frame it."
+    },
+    "bg": {
+      "highlight": "По изкачването от пешеходната зона каменната кула, циферблатът и короните на дърветата се открояват над покривите.",
+      "question": "Кога да отида, ако искам основно да снимам кулата?",
+      "answer": "Качете се по светло. За цялата кула отстъпете на по-широк завой и използвайте дърветата като рамка."
+    }
+  },
+  "main-pedestrian-street": {
+    "terrain": "outdoor",
+    "area": "center",
+    "zh": {
+      "highlight": "沿街从中央广场走到朱马亚广场，可以连续看市政厅、街道立面与现代路面下的罗马遗迹。",
+      "question": "只走一段，选哪两个端点？",
+      "answer": "从中央邮局旁的中央广场走到罗马体育场广场，中间经过市政厅；到北端可接老城或卡帕纳。"
+    },
+    "en": {
+      "highlight": "From Central Square to Dzhumaya Square, the walk links the town hall, urban façades and Roman remains beneath the modern street.",
+      "question": "Which endpoints work for a short walk?",
+      "answer": "Walk from Central Square by the Central Post Office to the Roman Stadium square, past the municipality building. Continue to the Old Town or Kapana at the north end."
+    },
+    "bg": {
+      "highlight": "От площад „Централен“ до Джумаята маршрутът свързва общината, градските фасади и римските останки под Главната.",
+      "question": "Между кои точки да вървя за кратка разходка?",
+      "answer": "От площад „Централен“ при пощата вървете до Римския стадион покрай общината. В северния край продължете към Стария град или Капана."
+    }
+  },
+  "roman-stadium": {
+    "terrain": "outdoor",
+    "area": "center",
+    "zh": {
+      "highlight": "广场护栏上方就能俯瞰露出的北端弧形看台，现代步行街仍顺着古体育场长轴延伸。",
+      "question": "只看遗迹，要买 3D 影片票吗？",
+      "answer": "先从广场俯看弧形看台。遗迹区域可免费参观，3D 影片使用单独票种。"
+    },
+    "en": {
+      "highlight": "From the square railing, look down on the exposed curve of seats and trace the stadium’s long axis along the modern pedestrian street.",
+      "question": "Do I need a screening ticket to see the remains?",
+      "answer": "Start with the view from the square. The exposed remains are free to see, while the 3D screening has a separate ticket."
+    },
+    "bg": {
+      "highlight": "От парапета се вижда откритата извивка на седалките, а Главната следва дългата ос на стадиона.",
+      "question": "Трябва ли билет за 3D филма, за да видя останките?",
+      "answer": "Започнете с гледката от площада. Откритите останки се разглеждат безплатно, а 3D прожекцията е с отделен билет."
+    }
+  },
+  "dzhumaya-mosque": {
+    "terrain": "worship",
+    "area": "center",
+    "zh": {
+      "highlight": "低矮圆顶、砖石立面和宣礼塔围着朱马亚广场，与下方罗马体育场遗迹相邻。",
+      "question": "遇到礼拜时，可以从哪里看建筑？",
+      "answer": "留在朱马亚广场靠体育场的一侧，从开阔位置看圆顶和宣礼塔，并把门前通道留给礼拜者。"
+    },
+    "en": {
+      "highlight": "Low domes, masonry and a minaret frame Dzhumaya Square beside the excavated stadium.",
+      "question": "Where can I see the building during prayers?",
+      "answer": "Stay on the stadium side of Dzhumaya Square for the domes and minaret, leaving the entrance clear for worshippers."
+    },
+    "bg": {
+      "highlight": "Ниските куполи, зидарията и минарето оформят Джумаята до разкрития стадион.",
+      "question": "Откъде да разгледам сградата по време на молитва?",
+      "answer": "Останете откъм стадиона на площад „Джумаята“ за гледка към куполите и минарето и оставете входа свободен."
+    }
+  },
+  "roman-forum": {
+    "terrain": "outdoor",
+    "area": "south",
+    "zh": {
+      "highlight": "中央邮局旁的可见石墙保留了古广场布局，站在现有路面能读出新旧地坪之间的高差。",
+      "question": "中央广场和古罗马广场是同一个入口吗？",
+      "answer": "从中央邮局旁的公共观览边缘开始，顺石墙看遗迹轮廓。接着去沙皇鲍里斯三世大道方向找考古地下通道。"
+    },
+    "en": {
+      "highlight": "Visible masonry by the Central Post Office traces the old forum below the level of the modern square.",
+      "question": "Where do I start looking for the Roman Forum from Central Square?",
+      "answer": "Begin at the public viewing edge beside the post office, tracing the masonry. Then head toward Tsar Boris III Obedinitel Boulevard for the Archaeological Underpass."
+    },
+    "bg": {
+      "highlight": "Зидовете до Централната поща очертават стария форум под нивото на днешния площад.",
+      "question": "Откъде на площад „Централен“ да започна огледа на форума?",
+      "answer": "Започнете от обществения край до пощата и проследете зидовете. После се насочете към бул. „Цар Борис III Обединител“ за Археологическия подлез."
+    }
+  },
+  "bishops-basilica": {
+    "terrain": "museum",
+    "area": "south",
+    "zh": {
+      "highlight": "三廊式教堂遗址的两期马赛克保留了几何图案、鸟和植物，沿展廊可以从高处看整片铺排。",
+      "question": "只安排一处马赛克景点，从哪里开始？",
+      "answer": "先看主教大教堂的大幅地坪；对室内住宅马赛克也有兴趣，再把伊雷内古宅排在同一趟。"
+    },
+    "en": {
+      "highlight": "Two generations of mosaic floors feature geometry, birds and plants. The viewing gallery helps you see how the panels fit together.",
+      "question": "If I have time for one mosaic site, where should I start?",
+      "answer": "Start with the large floor panels here. Add the Irene House on the same outing for a domestic mosaic comparison."
+    },
+    "bg": {
+      "highlight": "Двата пласта мозайки съчетават геометрия, птици и растения. От галерията се вижда как отделните пана се свързват.",
+      "question": "Кой обект с мозайки да избера, ако имам време само за един?",
+      "answer": "Започнете с големите подови пана тук. За сравнение с жилищни мозайки добавете сградата „Ейрене“."
+    }
+  },
+  "ancient-theatre": {
+    "terrain": "hill",
+    "area": "old",
+    "zh": {
+      "highlight": "同心弧形大理石看台顺山势排开，站在较高座席能同时看清舞台背墙和剧场的整体尺度。",
+      "question": "想同时拍到看台和舞台，从哪里取景？",
+      "answer": "进入开放的上层座席区后再取全景，让前景的石座弧线引向舞台。"
+    },
+    "en": {
+      "highlight": "Concentric marble seating follows the slope. The upper rows give a view of both the stage architecture and the scale of the theatre.",
+      "question": "Where can I frame the seats and stage together?",
+      "answer": "Use the accessible upper seating area, letting the curve of the stone seats lead toward the stage."
+    },
+    "bg": {
+      "highlight": "Концентричните мраморни редове следват склона. От горните места се виждат сцената и мащабът на театъра.",
+      "question": "Откъде да включа седалките и сцената в един кадър?",
+      "answer": "Снимайте от достъпните горни редове, така че извивката на каменните седалки да води към сцената."
+    }
+  },
+  "irene-mosaics": {
+    "terrain": "museum",
+    "area": "south",
+    "zh": {
+      "highlight": "古宅马赛克和考古地下通道在同一层，适合和主教大教堂的纪念性地坪对照。",
+      "question": "到了大道上，怎样找到展厅？",
+      "answer": "先找「考古」地下通道，走到通道层再找展区入口。看完可接玛丽亚·路易莎公主大道上的主教大教堂。"
+    },
+    "en": {
+      "highlight": "The domestic mosaics share a level with the Archaeological Underpass, a contrast to the monumental floors at the Bishop’s Basilica.",
+      "question": "How do I find the exhibition from the boulevard?",
+      "answer": "Find the Archaeological Underpass and look for the exhibition at passage level. Continue to the Bishop’s Basilica on Knyaginya Maria Luiza Boulevard."
+    },
+    "bg": {
+      "highlight": "Жилищните мозайки са на нивото на Археологическия подлез и се допълват с монументалните подове в Епископската базилика.",
+      "question": "Как да намеря експозицията откъм булеварда?",
+      "answer": "Намерете Археологическия подлез и потърсете входа на нивото на прохода. После продължете към базиликата на бул. „Княгиня Мария Луиза“."
+    }
+  },
+  "eastern-gate": {
+    "terrain": "outdoor",
+    "area": "old",
+    "zh": {
+      "highlight": "沿街边就能辨出铺石街道、中间宽通道和两侧较窄的行人入口。",
+      "question": "东门和希萨尔卡皮亚城门怎么区分？",
+      "answer": "东门看山脚的罗马古道与考古遗迹；希萨尔卡皮亚是老城里能步行穿过的石拱。两处使用各自的地图入口。"
+    },
+    "en": {
+      "highlight": "From the street edge, follow the paved approach toward the wide central passage and narrower side openings.",
+      "question": "How do I distinguish the Eastern Gate from Hisar Kapia?",
+      "answer": "The Eastern Gate is the excavated Roman approach at the foot of the hill. Hisar Kapia is the stone arch you can walk through inside the Old Town."
+    },
+    "bg": {
+      "highlight": "От улицата проследете настилката, широкия централен проход и по-тесните странични входове.",
+      "question": "Как да различа Източната порта от Хисар капия?",
+      "answer": "Източната порта е античният път в подножието. Хисар капия е каменната арка, през която се минава в Стария град."
+    }
+  },
+  "nebet-tepe": {
+    "terrain": "hill",
+    "area": "old",
+    "zh": {
+      "highlight": "城墙残段贴着天然岩面，沿步道看得出古代防御结构与山形的关系。",
+      "question": "想看全景，需要走到墙上吗？",
+      "answer": "沿标示步道找开阔位置，就能让遗迹和城区同框。把上山段安排在白天，雨后放慢脚步。"
+    },
+    "en": {
+      "highlight": "Surviving walls meet the natural rock, showing how the settlement used the hill for defence.",
+      "question": "Do I need to climb onto the walls for the view?",
+      "answer": "Use an opening on the marked path for both ruins and rooftops. Make the climb in daylight and slow down after rain."
+    },
+    "bg": {
+      "highlight": "Запазените зидове прилягат към скалата и показват как хълмът е използван за защита.",
+      "question": "Трябва ли да се качвам по зидовете за гледката?",
+      "answer": "От открито място на маркираната пътека се виждат руините и градът. Качете се по светло и вървете по-бавно след дъжд."
+    }
+  },
+  "hisar-kapia": {
+    "terrain": "outdoor",
+    "area": "old",
+    "zh": {
+      "highlight": "石拱、石板街和彩绘宅邸集中在一个街角，穿门回望时，街景正好落在拱洞里。",
+      "question": "可以只走过城门，再决定进不进博物馆吗？",
+      "answer": "城门是免费步行通道。穿过后，可按自己的时间选民族志博物馆或民族复兴展馆，各馆单独安排入场。"
+    },
+    "en": {
+      "highlight": "The arch, cobbles and painted houses share one corner. Look back through the gate for a framed street view.",
+      "question": "Can I walk through the gate before deciding on a museum visit?",
+      "answer": "The gate is a free pedestrian passage. Afterwards, choose the Ethnographic Museum or National Revival exhibition according to your time and their admission hours."
+    },
+    "bg": {
+      "highlight": "Арката, калдъръмът и изписаните къщи се срещат на един ъгъл. Погледнете назад през отвора към улицата.",
+      "question": "Мога ли да мина през портата, преди да реша дали да вляза в музей?",
+      "answer": "Портата е свободен пешеходен проход. След нея изберете Етнографския музей или експозицията за Възраждането според времето и работния им график."
+    }
+  },
+  "balabanov-house": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "先在院里看主立面的对称和挑出的上层，进屋再沿中央厅看两侧房间怎样展开。",
+      "question": "和欣德利扬故居怎样连走？",
+      "answer": "先从君士坦丁·斯托伊洛夫街 57 号参观巴拉巴诺夫故居，接着转到阿尔廷·吉迪科夫街 4 号。留意两馆午休各有时段。"
+    },
+    "en": {
+      "highlight": "Read the symmetry and projecting upper floor from the courtyard, then compare the central hall with the rooms to either side.",
+      "question": "How should I pair this with Hindliyan House?",
+      "answer": "Visit number 57 Konstantin Stoilov Street first, then turn onto Artin Gidikov Street for number 4. Check the two separate midday breaks."
+    },
+    "bg": {
+      "highlight": "От двора вижте симетрията и издадения горен етаж. Вътре сравнете централния салон със страничните стаи.",
+      "question": "Как да съчетая посещението с къща „Хиндлиян“?",
+      "answer": "Започнете от „Константин Стоилов“ 57, после завийте към „Артин Гидиков“ 4. Съобразете различните обедни почивки."
+    }
+  },
+  "hindliyan-house": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "彩绘墙面和天花展示商人宅邸的审美，浴室地面加热构造则提供另一条观察线索。",
+      "question": "时间有限，室内优先看哪两处？",
+      "answer": "先找有彩绘的房间，再看浴室的地面加热构造，刚好能比较装饰性空间和生活设施。"
+    },
+    "en": {
+      "highlight": "Painted walls and ceilings show the merchant’s taste, while the heated-floor bath reveals how the house worked.",
+      "question": "Which two interior details should I see first?",
+      "answer": "See the painted rooms first, then the bath’s heated-floor design to compare decoration with domestic use."
+    },
+    "bg": {
+      "highlight": "Изписаните стени и тавани показват вкуса на търговеца, а отопляваната баня – всекидневната страна на къщата.",
+      "question": "Кои два детайла вътре да видя първо?",
+      "answer": "Вижте първо изписаните стаи, а после подовото отопление в банята – така ще сравните украсата и бита."
+    }
+  },
+  "nedkovich-house": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "四柱门廊、会客厅的对称布局和保加利亚地毯把建筑与家庭陈设串在一起。",
+      "question": "进院后怎样看懂宅邸的对称布局？",
+      "answer": "先正对四柱门廊，再进中央厅比较两侧房间。室内可以顺便看不同织毯的纹样。"
+    },
+    "en": {
+      "highlight": "A four-column porch, symmetrical reception hall and Bulgarian carpets link the architecture with domestic life.",
+      "question": "Where can I see the house’s symmetry clearly?",
+      "answer": "Face the four-column porch first, then compare both sides from the central hall. Look for the different carpet patterns indoors."
+    },
+    "bg": {
+      "highlight": "Четириколонният портик, симетричният салон и българските килими свързват архитектурата с домашния бит.",
+      "question": "Откъде се вижда най-ясно симетрията на къщата?",
+      "answer": "Застанете срещу четириколонния портик, после сравнете двете страни от централния салон. Обърнете внимание на мотивите на килимите."
+    }
+  },
+  "zlatyu-boyadzhiev-gallery": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "新古典宅邸内集中了画家的两个创作阶段，最适合对比人物姿态和构图密度。",
+      "question": "画廊和旧药房能连续参观吗？",
+      "answer": "两处在萨博尔纳街 18 号和 16 号。午间走这段前先看各自的暂停入场时段，再定顺序。"
+    },
+    "en": {
+      "highlight": "The neoclassical house presents two periods of the artist’s work. Compare the figures and the density of the compositions.",
+      "question": "Can I visit the gallery and the old pharmacy back to back?",
+      "answer": "They are at 18 and 16 Saborna Street. If you come around noon, use the separate midday breaks to choose your order."
+    },
+    "bg": {
+      "highlight": "Неокласическата къща представя два периода на художника. Сравнете позите на фигурите и плътността на композициите.",
+      "question": "Мога ли да посетя поред галерията и старата аптека?",
+      "answer": "Двата обекта са на „Съборна“ 18 и 16. Около обяд проверете различните почивки, за да подредите посещенията."
+    }
+  },
+  "hippocrates-pharmacy-museum": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "在旧药房柜台与陈列之间，可以用药瓶、容器和调配器具想象过去一剂药怎么做出来。",
+      "question": "带孩子参观，先看什么容易理解？",
+      "answer": "先找盛药材的容器，再找计量和调配工具，让孩子顺着「存放、称量、调制」去认展品。"
+    },
+    "en": {
+      "highlight": "Historic bottles and preparation tools show how a dose was stored, measured and mixed behind the pharmacy counter.",
+      "question": "What is a good first stop inside with children?",
+      "answer": "Find the storage containers first, then the measuring and mixing tools. Follow the sequence of storing, weighing and preparing a dose."
+    },
+    "bg": {
+      "highlight": "Съдовете и инструментите показват как лекарството се е съхранявало, измервало и приготвяло зад аптечния тезгях.",
+      "question": "Какво да разгледаме първо с деца?",
+      "answer": "Намерете първо съдовете, после уредите за мерене и смесване. Проследете стъпките съхранение, претегляне и приготвяне."
+    }
+  },
+  "ethnographic-museum": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "彩绘宅邸与室内陈设值得分开看，馆内还有服饰、织物和地区手工艺。",
+      "question": "想同时拍外观和看展，怎样安排顺序？",
+      "answer": "从乔马科夫医生街 2 号进院，先拍彩绘立面，再进馆看服饰、器物和屋内陈设。"
+    },
+    "en": {
+      "highlight": "The painted house and its furnished rooms are worth separate looks, with clothing, textiles and regional craft displays inside.",
+      "question": "How should I combine the façade and the galleries?",
+      "answer": "Enter the courtyard at 2 Dr Stoyan Chomakov Street. Photograph the painted façade before seeing the costumes, objects and furnished rooms."
+    },
+    "bg": {
+      "highlight": "Изписаната къща и интериорите заслужават отделен поглед. Вътре има носии, тъкани и регионални занаяти.",
+      "question": "Как да съчетая фасадата и експозицията?",
+      "answer": "Влезте в двора от „Д-р Стоян Чомаков“ 2. Снимайте изписаната фасада, после разгледайте носиите, предметите и интериорите."
+    }
+  },
+  "contemporary-history-museum": {
+    "terrain": "closed",
+    "area": "center",
+    "zh": {
+      "highlight": "1895 年落成的前军官俱乐部还曾容纳剧团、乐队和夜校，临街立面是这站的观察重点。",
+      "question": "整修期间，附近还有哪处历史展可参观？",
+      "answer": "从街边看完外观，可改走民族复兴展馆，了解老城的教育、教会与社会史。"
+    },
+    "en": {
+      "highlight": "The former officers’ club, built in 1895, later housed theatre, music and evening classes. Its street façade is the focus of this stop.",
+      "question": "Which history exhibition can I visit during the renovation?",
+      "answer": "After viewing the exterior from the street, head to the Bulgarian National Revival exhibition for the Old Town’s educational, religious and social history."
+    },
+    "bg": {
+      "highlight": "Бившият офицерски клуб от 1895 г. по-късно приютява театър, музика и вечерно училище. Фасадата е основната спирка тук.",
+      "question": "Коя историческа експозиция да посетя по време на ремонта?",
+      "answer": "След огледа отвън продължете към експозицията „Българско възраждане“ за просветната, църковната и обществената история."
+    }
+  },
+  "danov-house-printing-museum": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "老地图、课本和教学用品让达诺夫的出版工作有了具体轮廓，宅邸保留了生活与工作相邻的尺度。",
+      "question": "这里和民族复兴展馆有什么区别？",
+      "answer": "达诺夫故居集中讲课本、地图和出版；民族复兴展馆则把教育放进教会与独立运动的更大背景里。"
+    },
+    "en": {
+      "highlight": "Old maps, textbooks and teaching aids make Danov’s publishing work tangible in the scale of his former home.",
+      "question": "How does this differ from the National Revival exhibition?",
+      "answer": "Danov’s house focuses on textbooks, maps and publishing. The Revival exhibition puts education alongside church autonomy and the movement for independence."
+    },
+    "bg": {
+      "highlight": "Стари карти, учебници и помагала дават конкретен поглед към издателската дейност на Данов в бившия му дом.",
+      "question": "С какво се различава от експозицията за Възраждането?",
+      "answer": "Къщата на Данов е за учебници, карти и книгоиздаване. Експозицията за Възраждането представя просветата заедно с църковната самостоятелност и независимостта."
+    }
+  },
+  "bulgarian-national-revival-museum": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "1848 年的商人宅邸里，教育、教会自治和政治独立三条线可以顺着文献与照片一起读。",
+      "question": "能和达诺夫故居用联票吗？",
+      "answer": "两处同属地区历史博物馆。当天都去时，可选两馆票，并把两馆最后售票时间都留在行程里。"
+    },
+    "en": {
+      "highlight": "Documents and photographs in the 1848 merchant house connect education, church autonomy and political independence.",
+      "question": "Can I combine this stop with Danov House on one ticket?",
+      "answer": "Both belong to the Regional History Museum. Choose the two-site ticket if visiting both, and plan around the last ticket sale at each."
+    },
+    "bg": {
+      "highlight": "Документи и снимки в търговската къща от 1848 г. свързват просветата, църковната самостоятелност и политическата независимост.",
+      "question": "Мога ли да съчетая обекта с къщата на Данов с общ билет?",
+      "answer": "И двата обекта са на Регионалния исторически музей. За двете посещения изберете билет за два обекта и съобразете последната продажба."
+    }
+  },
+  "stambolyan-house": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "江巴兹山东坡的双层宅邸保留住宅尺度，从一间房走到下一间房，观看基罗夫画作的距离也在变。",
+      "question": "先看画还是先看宅邸外观？",
+      "answer": "先在基里尔·涅克塔里耶夫街看房子与山坡的关系，再进馆看基罗夫绘画。"
+    },
+    "en": {
+      "highlight": "The two-storey house on the slope keeps its domestic scale. Kirov’s work comes into view at different distances as you move between rooms.",
+      "question": "Should I begin with the paintings or the exterior?",
+      "answer": "Start on Kiril Nektariev Street to see how the house sits on the slope, then go inside for Kirov’s paintings."
+    },
+    "bg": {
+      "highlight": "Двуетажната къща по склона запазва жилищния си мащаб. Творбите на Киров се виждат от различна дистанция при прехода между стаите.",
+      "question": "Да започна ли с картините или с фасадата?",
+      "answer": "Започнете от „Кирил Нектариев“, за да видите къщата по склона, после влезте за картините на Киров."
+    }
+  },
+  "encho-pironkov-gallery": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "画家捐赠的作品形成一条集中观展线索，可以比较大色块的边缘、笔触和人物轮廓。",
+      "question": "只有短时间，怎样看这组画？",
+      "answer": "先从展厅中段读几幅画的整体色块，再走近比较它们的边线与笔触。"
+    },
+    "en": {
+      "highlight": "Works donated by the artist provide a focused visit. Compare the edges of large colour fields, brushmarks and outlines.",
+      "question": "How should I look at the paintings on a short visit?",
+      "answer": "First read the broad colour fields from the middle of the room, then go closer to compare edges and brushmarks."
+    },
+    "bg": {
+      "highlight": "Дарените от художника творби дават ясна линия за оглед. Сравнете границите на цветните полета, мазките и контурите.",
+      "question": "Как да разгледам картините при кратко посещение?",
+      "answer": "Вижте първо големите цветни полета от средата на залата, после се доближете за линиите и мазките."
+    }
+  },
+  "city-gallery-temporary-exhibitions": {
+    "terrain": "museum",
+    "area": "center",
+    "zh": {
+      "highlight": "两层展厅设在主步行街的城市建筑内，展期变化让这里适合作为顺路加访点。",
+      "question": "怎样避免走到市立美术馆的其他分馆？",
+      "answer": "按门牌找主步行街 15 号，并在展览日程中核对展厅名称。常设的保加利亚艺术展在萨博尔纳街 14A 号。"
+    },
+    "en": {
+      "highlight": "Two floors in a pedestrian-street building host a changing programme, making this an easy stop to add to a central walk.",
+      "question": "How do I make sure I go to the right City Art Gallery building?",
+      "answer": "Use number 15 on the main pedestrian street and check the venue name in the programme. The permanent Bulgarian Art collection is at 14A Saborna Street."
+    },
+    "bg": {
+      "highlight": "Два етажа в сграда на Главната приютяват сменяща се програма и са удобна спирка по централния маршрут.",
+      "question": "Как да стигна до правилната сграда на Градската галерия?",
+      "answer": "Потърсете номер 15 на Главната и проверете името на залата в програмата. Постоянната експозиция „Българско изкуство“ е на „Съборна“ 14А."
+    }
+  },
+  "tsanko-lavrenov-gallery": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "同址可看拉夫列诺夫层叠的城镇绘画与墨西哥版画，题材和视觉节奏鲜明对照。",
+      "question": "两组展品需要去不同门牌吗？",
+      "answer": "两组展品在阿尔廷·吉迪科夫街 11 号，给每一组单独留点时间，再比较城镇画与版画的线条。"
+    },
+    "en": {
+      "highlight": "Lavrenov’s layered townscapes and Mexican prints share one address and make for a clear visual comparison.",
+      "question": "Do the two collections use different addresses?",
+      "answer": "Both are at 11 Artin Gidikov Street. Give each collection time, then compare the handling of line in the townscapes and prints."
+    },
+    "bg": {
+      "highlight": "Градските пейзажи на Лавренов и мексиканската графика са на един адрес и дават ясен визуален контраст.",
+      "question": "На различни адреси ли са двете експозиции?",
+      "answer": "И двете са на „Артин Гидиков“ 11. Отделете време за всяка и сравнете линията в пейзажите и графиките."
+    }
+  },
+  "icon-gallery": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "展馆坐落在老城防御塔遗址上，室内圣像里可以对比衣褶、表情和金色背景。",
+      "question": "圣像画廊和旁边教堂是同一处入口吗？",
+      "answer": "圣像画廊在萨博尔纳街 22 号，教堂在 24 号。分别走各自入口，参加礼拜的人可优先通行。"
+    },
+    "en": {
+      "highlight": "The gallery stands above an old defensive tower. Inside, compare the robes, faces and gilded backgrounds of the icons.",
+      "question": "Do the icon gallery and the adjacent church share an entrance?",
+      "answer": "The icon gallery is at 22 Saborna Street and the church at 24. Use the separate entrances and keep the church approach clear."
+    },
+    "bg": {
+      "highlight": "Галерията е над стара отбранителна кула. Вътре сравнете одеждите, лицата и позлатените фонове на иконите.",
+      "question": "Иконната галерия и съседната църква имат ли общ вход?",
+      "answer": "Галерията е на „Съборна“ 22, а църквата – на 24. Използвайте отделните входове и оставете подхода към храма свободен."
+    }
+  },
+  "bulgarian-art-gallery": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "1881 年建成的女子中学校舍如今陈列保加利亚艺术，沿展厅可看出题材和尺幅的变化。",
+      "question": "看完常设展，可以从哪里接上宅邸路线？",
+      "answer": "从萨博尔纳街 14A 号出门后沿同一条街上坡，16 号旧药房就是下一站。"
+    },
+    "en": {
+      "highlight": "The 1881 former girls’ school now shows Bulgarian art. Follow the rooms to compare changes in subject and scale.",
+      "question": "Where do I join the house route after the permanent collection?",
+      "answer": "Leave 14A Saborna Street and walk uphill on the same street. The old pharmacy at 16 is next."
+    },
+    "bg": {
+      "highlight": "Бившата девическа гимназия от 1881 г. показва българско изкуство. Проследете как се менят темите и форматите между залите.",
+      "question": "Откъде да продължа по маршрута на къщите след постоянната експозиция?",
+      "answer": "Излезте от „Съборна“ 14А и продължете нагоре по същата улица. Старата аптека на номер 16 е следващата спирка."
+    }
+  },
+  "saint-marina-church": {
+    "terrain": "worship",
+    "area": "old",
+    "zh": {
+      "highlight": "横向的教堂和独立高钟楼构成鲜明对照，从古剧场下方的街巷走来就能看出。",
+      "question": "怎样把钟楼和古剧场排在一起？",
+      "answer": "先在瓦尔科维奇医生街看钟楼，再按古剧场的专属地图走到售票入口，给上坡路留出时间。"
+    },
+    "en": {
+      "highlight": "The long church and tall detached bell tower stand in contrast on the approach from the lanes below the theatre.",
+      "question": "How can I pair the bell tower with the Ancient Theatre?",
+      "answer": "View the tower from Dr Valkovich Street first, then use the theatre’s map to reach its ticket entrance. Leave time for the climb."
+    },
+    "bg": {
+      "highlight": "Продълговатата църква и отделната висока камбанария се открояват от улиците под театъра.",
+      "question": "Как да съчетая камбанарията с Античния театър?",
+      "answer": "Погледнете кулата от „Д-р Вълкович“, после използвайте картата на театъра до входа за билети. Предвидете време за изкачването."
+    }
+  },
+  "constantine-and-helena-church": {
+    "terrain": "worship",
+    "area": "old",
+    "zh": {
+      "highlight": "围合庭院、彩绘木构和旁边的钟楼挨得很近，站在萨博尔纳街可以一并辨认。",
+      "question": "礼拜时，附近哪里适合接着参观？",
+      "answer": "沿同街到 22 号看圣像画廊，或继续步行穿过希萨尔卡皮亚城门。"
+    },
+    "en": {
+      "highlight": "The enclosed yard, painted woodwork and bell tower sit close together and are easy to compare from Saborna Street.",
+      "question": "Where can I go next during a service?",
+      "answer": "Continue to the icon gallery at number 22 on the same street, or walk through Hisar Kapia."
+    },
+    "bg": {
+      "highlight": "Ограденият двор, изписаното дърво и камбанарията са близо един до друг и се виждат от „Съборна“.",
+      "question": "Къде да продължа по време на богослужение?",
+      "answer": "Продължете към иконната галерия на номер 22 по същата улица или минете през Хисар капия."
+    }
+  },
+  "holy-assumption-cathedral": {
+    "terrain": "worship",
+    "area": "old",
+    "zh": {
+      "highlight": "从坡下看三廊式石砌教堂和入口台阶，最能体会建筑如何占据萨博尔纳街的坡面。",
+      "question": "不走台阶能先看哪些部分？",
+      "answer": "在坡下公共通道即可看入口、台阶和塔楼。要继续去萨博尔纳街上段，预留上坡时间。"
+    },
+    "en": {
+      "highlight": "From below, the broad stone basilica and its entrance steps show how the church sits on the slope of Saborna Street.",
+      "question": "What can I see before climbing the steps?",
+      "answer": "The entrance, steps and tower are visible from the lower public approach. Allow for the climb if continuing up Saborna Street."
+    },
+    "bg": {
+      "highlight": "Отдолу каменната трикорабна базилика и стъпалата показват как храмът заема склона на „Съборна“.",
+      "question": "Какво мога да видя, преди да изкача стъпалата?",
+      "answer": "Входът, стъпалата и кулата се виждат от долния обществен подход. Предвидете изкачването, ако продължавате нагоре по „Съборна“."
+    }
+  },
+  "saint-louis-cathedral": {
+    "terrain": "worship",
+    "area": "south",
+    "zh": {
+      "highlight": "新古典立面和钟楼适合从大道斜看，与附近早期基督教遗址构成两个时期的对照。",
+      "question": "和主教大教堂马赛克展馆是同一个地方吗？",
+      "answer": "圣路易是玛丽亚·路易莎公主大道 3 号的在用教堂；2 号是主教大教堂考古展馆，可分两站看。"
+    },
+    "en": {
+      "highlight": "The neoclassical façade and bell tower are clear from an angle on the boulevard and contrast with the nearby early Christian site.",
+      "question": "Is this the same place as the Bishop’s Basilica mosaic exhibition?",
+      "answer": "Saint Louis is the active church at number 3. The archaeological exhibition at the Bishop’s Basilica is at number 2. Plan them as separate stops."
+    },
+    "bg": {
+      "highlight": "Неокласическата фасада и камбанарията се виждат добре под ъгъл от булеварда и контрастират с близкия раннохристиянски обект.",
+      "question": "Това същото място ли е като Епископската базилика с мозайките?",
+      "answer": "„Свети Лудвик“ е действащият храм на номер 3. Археологическата експозиция на Епископската базилика е на номер 2."
+    }
+  },
+  "imaret-mosque": {
+    "terrain": "worship",
+    "area": "west",
+    "zh": {
+      "highlight": "维斯拉街一侧可看裸露红砖、连续尖拱和圆顶厅体量，向河边走还能接马里查河一带。",
+      "question": "只看外观，从哪里走最顺？",
+      "answer": "从维斯拉街的公共通道看红砖与尖拱，避开礼拜入口，再往马里查河方向走。"
+    },
+    "en": {
+      "highlight": "From Visla Street, look for exposed brick, pointed arches and the domed hall before continuing toward the Maritsa.",
+      "question": "What is the simplest approach for an exterior visit?",
+      "answer": "Use the public approach on Visla Street for the brickwork and arches, leaving the prayer entrance clear before continuing toward the Maritsa."
+    },
+    "bg": {
+      "highlight": "От „Висла“ се виждат откритата тухла, островърхите арки и куполната зала. Оттам може да продължите към Марица.",
+      "question": "Откъде е най-удобно да разгледам отвън?",
+      "answer": "От обществения подход на „Висла“ разгледайте тухлите и арките, оставете входа свободен и продължете към Марица."
+    }
+  }
+}
