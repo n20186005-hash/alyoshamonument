@@ -6,6 +6,7 @@ export const siteUrl = 'https://www.alyoshamonument.com';
 
 export const nearbyCopy = {
   en: {
+    about: 'About', photoSpots: 'Where to take photos', onFoot: 'Walking directions', onward: 'Where can I walk next?', photoQuestion: 'Where can I take a photo?', fromMonument: 'Walk from Alyosha Monument',
     route: 'Walking route', tickets: 'View ticket options', nearby: 'Nearby attractions', home: 'Alyosha Monument', map: 'Open in Google Maps', address: 'Location',
     operator: 'Management', hours: 'Hours', admission: 'Admission', visit: 'Plan your visit', info: 'Visitor information',
     access: 'Getting there', reviews: 'Visitor ratings', votes: 'votes', source: 'Visit Plovdiv', photo: 'Photo',
@@ -16,6 +17,7 @@ export const nearbyCopy = {
     q: ['Where is the entrance?', 'When should I go?', 'How do tickets work?', 'What should I look for?', 'Where can I read visitor reviews?'],
   },
   zh: {
+    about: '关于', photoSpots: '拍照机位', onFoot: '步行导航', onward: '下一站可以步行去哪里？', photoQuestion: '从哪里拍照合适？', fromMonument: '从阿廖沙纪念碑步行前往',
     route: '步行路线', tickets: '查看票种', nearby: '周边景点', home: '阿廖沙纪念碑', map: '在 Google 地图中打开', address: '地点',
     operator: '管理主体', hours: '开放时间', admission: '门票', visit: '游览建议', info: '基础信息',
     access: '交通指南', reviews: '游客评价', votes: '票', source: '普罗夫迪夫旅游局', photo: '照片',
@@ -26,6 +28,7 @@ export const nearbyCopy = {
     q: ['入口在哪里？', '什么时候去合适？', '门票怎么买？', '有哪些值得留意的细节？', '在哪里看游客评价？'],
   },
   bg: {
+    about: 'За обекта', photoSpots: 'Места за снимки', onFoot: 'Маршрут пеша', onward: 'Къде да продължа пеша?', photoQuestion: 'Откъде да снимам?', fromMonument: 'Пеша от паметника „Альоша“',
     route: 'Пешеходен маршрут', tickets: 'Вижте билетите', nearby: 'Забележителности наблизо', home: 'Паметник „Альоша“', map: 'Отвори в Google Карти', address: 'Местоположение',
     operator: 'Стопанисване', hours: 'Работно време', admission: 'Вход', visit: 'Съвети за посещение', info: 'Информация за посетители',
     access: 'Как да стигнете', reviews: 'Оценки на посетители', votes: 'гласа', source: 'Visit Plovdiv', photo: 'Снимка',
@@ -47,6 +50,11 @@ export function nearbyAlternates(locale: Locale, path: string) {
   };
 }
 
-export function placeMap(query: string) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query + ', Пловдив')}`;
+export function placeMap(query: string, address?: string) {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([query, address, 'Пловдив'].filter(Boolean).join(', '))}`;
+}
+
+export function walkingMap(origin: string, destination: string) {
+  const params = new URLSearchParams({ api: '1', origin, destination, travelmode: 'walking' });
+  return `https://www.google.com/maps/dir/?${params}`;
 }

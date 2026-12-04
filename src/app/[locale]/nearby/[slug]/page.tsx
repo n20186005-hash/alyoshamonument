@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { places, nearbyAlternates, nearbyCopy, placeMap, siteUrl } from '@/lib/nearby';
+import { places, nearbyAlternates, nearbyCopy, placeMap, siteUrl, walkingMap } from '@/lib/nearby';
 import type { Locale } from '@/i18n/routing';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -32,7 +32,10 @@ export default async function AttractionPage({ params }: Props) {
   setRequestLocale(locale);
   const copy = nearbyCopy[locale];
   const content = place[locale];
-  const maps = placeMap(place.bg.name);
+  const streetAddress = /^(ул|бул|пл)\./.test(place.bg.address) ? place.bg.address.split(',')[0] : undefined;
+  const maps = placeMap(place.bg.name, streetAddress);
+  const destination = `${place.latitude},${place.longitude}`;
+  const directions = walkingMap('Паметник „Альоша“, Пловдив', destination);
   const url = `${siteUrl}/${locale}/nearby/${slug}`;
   const nearby = places.filter((entry) => entry.slug !== slug)
     .map((entry) => ({
@@ -42,6 +45,8 @@ export default async function AttractionPage({ params }: Props) {
     .sort((first, second) => first.distance - second.distance)
     .slice(0, 3)
     .map(({ entry }) => entry);
+  const nextStop = nearby[0];
+  const nextDirections = walkingMap(destination, `${nextStop.latitude},${nextStop.longitude}`);
   const info = [
     [copy.address, content.address],
     [copy.operator, content.operator],
@@ -73,6 +78,11 @@ export default async function AttractionPage({ params }: Props) {
           </div>
         </section>
         <article className="mx-auto max-w-5xl space-y-9 px-4 py-8">
+          <section className="rounded-xl p-5 sm:p-7" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
+            <h2 className="font-display mb-3 text-2xl font-bold">{copy.about}{locale === 'bg' ? ' · ' : ' '}{content.name}</h2>
+            {content.operator && <p className="mb-3"><strong>{copy.operator}</strong> · {content.operator}</p>}
+            <p>{content.history}</p>
+          </section>
           <p className="text-sm">{copy.photo} · <a className="underline" href={place.source}>{copy.source}</a></p>
           <section>
             <h2 className="mb-3 text-2xl font-bold">{copy.info}</h2>
@@ -90,19 +100,38 @@ export default async function AttractionPage({ params }: Props) {
           <section>
             <h2 className="mb-3 text-2xl font-bold">{copy.visit}</h2>
             <p>{content.tip}</p>
+            <p className="mt-3">{content.hours || copy.hoursPrompt}</p>
+            <p className="mt-1">{content.fee || copy.feePrompt} {place.ticketUrl && <a className="underline" href={place.ticketUrl}>{copy.tickets}</a>}</p>
           </section>
           <section>
             <h2 className="mb-3 text-2xl font-bold">{copy.route}</h2>
             <ol className="list-decimal space-y-2 pl-6">
               <li>{content.access}</li>
               <li><strong>{content.name}</strong> · {content.address}. {content.tip}</li>
-              <li>{copy.more} · <a className="underline" href={`/${locale}/nearby/${nearby[0].slug}`}>{nearby[0][locale].name}</a></li>
+              <li>
+                {copy.more} · <a className="underline" href={`/${locale}/nearby/${nextStop.slug}`}>{nextStop[locale].name}</a>
+                {' · '}<a className="underline" href={nextDirections}>{copy.onFoot}</a>
+              </li>
             </ol>
           </section>
           <section>
+            <h2 className="mb-3 text-2xl font-bold">{copy.photoSpots}</h2>
+            <p>{content.photoSpot}</p>
+            {place.extraImages.map((src) => (
+              <figure key={src} className="mt-4">
+                <img className="max-h-[32rem] w-full rounded-xl object-contain" src={src} loading="lazy" alt={content.name} />
+                <figcaption className="mt-2 text-sm">{content.name} · <a className="underline" href={place.source}>{copy.source}</a></figcaption>
+              </figure>
+            ))}
+          </section>
+          <section>
             <h2 className="mb-3 text-2xl font-bold">{copy.access}</h2>
+            <p className="mb-2">{content.access}</p>
             <p className="mb-3">{content.address}</p>
-            <a className="underline" href={maps}>{copy.map}</a>
+            <div className="flex flex-wrap gap-x-5 gap-y-2">
+              <a className="underline" href={maps}>{copy.map}</a>
+              <a className="underline" href={directions}>{copy.fromMonument}</a>
+            </div>
             <iframe className="mt-4 h-72 w-full rounded-xl" loading="lazy" title={content.name}
               src={`https://maps.google.com/maps?q=${place.latitude},${place.longitude}&z=17&output=embed`}
               referrerPolicy="strict-origin-when-cross-origin" />
@@ -123,6 +152,18 @@ export default async function AttractionPage({ params }: Props) {
                   {index === 2 && place.ticketUrl && <a className="underline" href={place.ticketUrl}>{copy.tickets}</a>}</p>
               </details>
             ))}
+            <details className="border-b py-3" style={{ borderColor: 'var(--border-color)' }}>
+              <summary className="cursor-pointer font-medium">{copy.photoQuestion}</summary>
+              <p className="mt-2">{content.photoSpot}</p>
+            </details>
+            <details className="border-b py-3" style={{ borderColor: 'var(--border-color)' }}>
+              <summary className="cursor-pointer font-medium">{copy.onward}</summary>
+              <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-2">
+                {nearby.map((entry) => (
+                  <li key={entry.slug}><a className="underline" href={`/${locale}/nearby/${entry.slug}`}>{entry[locale].name}</a></li>
+                ))}
+              </ul>
+            </details>
           </section>
           <nav aria-label={copy.more}>
             <h2 className="mb-3 text-2xl font-bold">{copy.more}</h2>

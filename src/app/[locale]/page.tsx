@@ -55,6 +55,7 @@ export default async function HomePage({
       <main>
         <Hero />
         <Intro />
+        <NearbyLink locale={locale} featured />
         <BasicInfo />
         <HoursSection />
         <TicketsSection />
@@ -67,7 +68,6 @@ export default async function HomePage({
         <Gallery />
         <Reviews />
         <FAQSection />
-        <NearbyLink locale={locale} />
         <SourcesSection />
         <MapEmbed />
       </main>
