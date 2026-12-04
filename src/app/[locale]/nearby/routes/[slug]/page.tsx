@@ -7,7 +7,6 @@ import { nearbyRoutes, routeCopy, routeLeg, routePath } from '@/lib/nearby-route
 import type { Locale } from '@/i18n/routing';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
-export const dynamicParams = false;
 
 export function generateStaticParams() {
   return nearbyRoutes.map(({ slug }) => ({ slug }));
