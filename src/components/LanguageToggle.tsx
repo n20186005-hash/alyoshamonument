@@ -61,9 +61,9 @@ export default function LanguageToggle() {
               key={loc}
               onClick={() => {
                 setOpen(false);
-                if (pathname === '/nearby/[slug]' && slug) {
-                  router.replace({ pathname, params: { slug } }, { locale: loc });
-                } else if (pathname !== '/nearby/[slug]') {
+                if (pathname === '/nearby/[slug]' || pathname === '/nearby/routes/[slug]') {
+                  if (slug) router.replace({ pathname, params: { slug } }, { locale: loc });
+                } else {
                   router.replace(pathname, { locale: loc });
                 }
               }}

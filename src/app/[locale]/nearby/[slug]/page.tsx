@@ -3,6 +3,7 @@ import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { places, nearbyAlternates, nearbyCopy, placeMap, siteUrl, walkingMap } from '@/lib/nearby';
+import { nearbyRoutes, routeCopy, routeLeg, routePath } from '@/lib/nearby-routes';
 import type { Locale } from '@/i18n/routing';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -83,6 +84,23 @@ export default async function AttractionPage({ params }: Props) {
             {content.operator && <p className="mb-3"><strong>{copy.operator}</strong> · {content.operator}</p>}
             <p>{content.history}</p>
           </section>
+          {nearbyRoutes.map((route) => {
+            const index = route.stops.findIndex((stop) => stop.slug === slug);
+            if (index < 0) return null;
+            const labels = routeCopy[locale];
+            const next = route.stops[index + 1];
+            return (
+              <nav key={route.slug} aria-label={route.title[locale]} className="rounded-xl border p-4" style={{ borderColor: 'var(--border-color)' }}>
+                <h2 className="text-xl font-semibold"><a className="underline" href={`/${locale}${routePath(route.slug)}`}>{route.title[locale]}</a> · {index + 1}/{route.stops.length}</h2>
+                <div className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+                  {[{ stop: route.stops[index - 1], label: labels.back }, { stop: next, label: labels.next }].map(({ stop, label }) => (
+                    stop && <a key={stop.slug} className="underline" href={`/${locale}/nearby/${stop.slug}`}>{label} · {stop[locale].name}</a>
+                  ))}
+                  {next && <a className="underline" href={routeLeg(place, next)}>{labels.map}</a>}
+                </div>
+              </nav>
+            );
+          })}
           <p className="text-sm">{copy.photo} · <a className="underline" href={place.source}>{copy.source}</a></p>
           <section>
             <h2 className="mb-3 text-2xl font-bold">{copy.info}</h2>

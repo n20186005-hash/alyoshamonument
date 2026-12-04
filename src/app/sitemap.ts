@@ -1,3 +1,4 @@
+import { nearbyRoutes, routePath } from '@/lib/nearby-routes';
 import { places } from '@/lib/nearby';
 import { MetadataRoute } from 'next';
 import { routing } from '@/i18n/routing';
@@ -15,7 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   };
 
   // Only indexable pages. Legal/system pages are noindex and excluded.
-  const mainPages = ['', '/bunardzhika-hill', '/nearby', ...places.map(({ slug }) => `/nearby/${slug}`)];
+  const mainPages = ['', '/bunardzhika-hill', '/nearby', ...nearbyRoutes.map(({ slug }) => routePath(slug)), ...places.map(({ slug }) => `/nearby/${slug}`)];
 
   for (const page of mainPages) {
     for (const locale of routing.locales) {

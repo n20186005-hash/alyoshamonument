@@ -10,6 +10,7 @@ export const routing = defineRouting({
   pathnames: {
     '/': '/',
     '/nearby': '/nearby',
+    '/nearby/routes/[slug]': '/nearby/routes/[slug]',
     '/nearby/[slug]': '/nearby/[slug]',
     '/bunardzhika-hill': '/bunardzhika-hill',
     '/privacy-policy': '/privacy-policy',
