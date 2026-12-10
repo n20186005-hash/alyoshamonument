@@ -6,6 +6,38 @@ type Route = { slug: string; title: Localized; intro: Localized; legs: [string, 
 
 const routes: Route[] = [
   {
+    "slug": "small-basilica-to-youth-hill",
+    "title": {
+      "en": "Small Basilica to Youth Hill",
+      "zh": "小巴西利卡至青年山",
+      "bg": "От Малката базилика до Младежкия хълм"
+    },
+    "intro": {
+      "en": "See the mosaics first, cross the garden, then allow daylight for the hill climb.",
+      "zh": "先看马赛克，再穿过花园，把上山一段留在白天。",
+      "bg": "Вижте първо мозайките, прекосете градината и оставете изкачването за светлата част на деня."
+    },
+    "legs": [
+      [
+        "small-basilica",
+        {
+          "en": "Follow Maria Luiza Boulevard west toward Central Square and enter the garden by the post office.",
+          "zh": "沿玛丽亚·路易莎公主大道向西到中央广场，从邮局旁入园。",
+          "bg": "Тръгнете на запад по булеварда до площад „Централен“ и влезте в градината край пощата."
+        }
+      ],
+      [
+        "tsar-simeon-garden",
+        {
+          "en": "Leave the garden on the west side and use the walking directions toward Lyuben Karavelov Street and the foot of Youth Hill.",
+          "zh": "从花园西侧出去，按步行导航经柳本科·卡拉韦洛夫街走到青年山山脚。",
+          "bg": "Излезте от западната страна на градината и следвайте маршрута към ул. „Любен Каравелов“ и подножието на хълма."
+        }
+      ]
+    ],
+    "last": "youth-hill"
+  },
+  {
     slug: 'roman-ruins-walk',
     title: { zh: '罗马遗址步行线', en: 'Roman Ruins Walk', bg: 'Пешеходен маршрут по римските руини' },
     intro: {
