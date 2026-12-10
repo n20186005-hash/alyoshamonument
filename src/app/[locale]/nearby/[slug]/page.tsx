@@ -42,7 +42,7 @@ export default async function AttractionPage({ params }: Props) {
   const visitorUrl = place.visitorUrl || place.source;
   const feeUrl = place.feeUrl || place.ticketUrl;
   const streetAddress = /^(ул|бул|пл)\./.test(place.bg.address) ? place.bg.address.split(',')[0] : undefined;
-  const maps = placeMap(place.bg.name, streetAddress);
+  const maps = placeMap(place.bg.name, streetAddress || place.bg.address);
   const destination = `${place.latitude},${place.longitude}`;
   const directions = walkingMap('Паметник „Альоша“, Пловдив', destination);
   const transit = `https://www.google.com/maps/dir/?${new URLSearchParams({ api: '1', destination, travelmode: 'transit' })}`;
@@ -98,6 +98,11 @@ export default async function AttractionPage({ params }: Props) {
           </div>
         </section>
         <article className="mx-auto max-w-5xl space-y-9 px-4 py-8">
+          <section className="rounded-xl p-5 sm:p-7" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
+            <h2 className="font-display mb-3 text-2xl font-bold">{copy.about}{locale === 'bg' ? ' · ' : ' '}{content.name}</h2>
+            <p><strong>{copy.operator}</strong> · {place.managementUrl ? <a className="underline" href={place.managementUrl}>{content.operator}</a> : content.operator}</p>
+            {content.management && <p className="mt-3">{content.management}</p>}
+          </section>
           <section>
             <h2 className="mb-3 text-2xl font-bold">{labels.explore}</h2>
             <p>{content.intro}</p>
@@ -109,10 +114,6 @@ export default async function AttractionPage({ params }: Props) {
           <section>
             <h2 className="mb-3 text-2xl font-bold">{labels.highlights}</h2>
             <p>{note.highlight}</p>
-          </section>
-          <section className="rounded-xl p-5 sm:p-7" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
-            <h2 className="font-display mb-3 text-2xl font-bold">{copy.about}{locale === 'bg' ? ' · ' : ' '}{content.name}</h2>
-            <p><strong>{copy.operator}</strong> · {content.operator}</p>
           </section>
           <section>
             <h2 className="mb-3 text-2xl font-bold">{copy.info}</h2>
@@ -150,7 +151,8 @@ export default async function AttractionPage({ params }: Props) {
           </section>
           <section>
             <h2 className="mb-3 text-2xl font-bold">{labels.discover}</h2>
-            <p>{content.history}</p>
+            <p>{content.management && content.history === content.management ? content.observation : content.history}</p>
+            {content.observation && content.history !== content.management && <p className="mt-3">{content.observation}</p>}
           </section>
           <section>
             <h2 className="mb-3 text-2xl font-bold">{copy.route}</h2>
@@ -192,7 +194,7 @@ export default async function AttractionPage({ params }: Props) {
             {place.extraImages.map((src) => (
               <figure key={src} className="mt-4">
                 <img className="max-h-[32rem] w-full rounded-xl object-contain" src={src} loading="lazy" alt={content.name} />
-                <figcaption className="mt-2 text-sm">{content.name} · <a className="underline" href={place.photoSource || place.source}>{place.photoSource ? copy.photo : copy.source}</a></figcaption>
+                <figcaption className="mt-2 text-sm">{content.name} · <a className="underline" href={place.additionalPhotoSource || place.photoSource || place.source}>{place.additionalPhotoSource || place.photoSource ? copy.photo : copy.source}</a></figcaption>
               </figure>
             ))}
           </section>
