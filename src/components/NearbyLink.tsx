@@ -1,7 +1,7 @@
 import { nearbyCopy, places } from '@/lib/nearby';
 import type { Locale } from '@/i18n/routing';
 
-const featuredSlugs = ['roman-stadium', 'bishops-basilica', 'ethnographic-museum'];
+const featuredSlugs = ['roman-stadium', 'bishops-basilica', 'ethnographic-museum', 'klianti-house', 'small-basilica', 'tsar-simeon-garden', 'youth-hill'];
 const featuredPlaces = featuredSlugs.flatMap((slug) => places.filter((place) => place.slug === slug));
 
 export default function NearbyLink({ locale, featured = false }: { locale: Locale; featured?: boolean }) {
