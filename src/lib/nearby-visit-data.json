@@ -625,5 +625,24 @@
       "question": "Откъде е най-удобно да разгледам отвън?",
       "answer": "От обществения подход на „Висла“ разгледайте тухлите и арките, оставете входа свободен и продължете към Марица."
     }
+  },
+  "klianti-house": {
+    "terrain": "museum",
+    "area": "old",
+    "en": {
+      "highlight": "The painted niches and carved wooden ceilings reward a slow look upstairs.",
+      "question": "Can I pair the house with the Ancient Theatre?",
+      "answer": "Yes. Start with the theatre and continue to Todor Samodumov Street, timing the museum visit around its 13:00 lunch break."
+    },
+    "zh": {
+      "highlight": "上楼细看墙上彩绘壁龛与木雕天花，两者同框时尤其容易看清装饰细节。",
+      "question": "宅邸和古剧场可以一起逛吗？",
+      "answer": "可以。先看古剧场，再沿托多尔·萨莫杜莫夫街到宅邸，避开 13:00 开始的午休。"
+    },
+    "bg": {
+      "highlight": "На горния етаж разгледайте отблизо изписаните ниши и резбованите дървени тавани.",
+      "question": "Мога ли да съчетая къщата с Античния театър?",
+      "answer": "Да. Започнете от театъра и продължете по ул. „Тодор Самодумов“, като съобразите посещението с обедната почивка от 13:00."
+    }
   }
 }
