@@ -1638,8 +1638,8 @@
     "extraImages": [],
     "latitude": 42.14752,
     "longitude": 24.75235,
-    "rating": 0,
-    "votes": 0,
+    "rating": 3.3,
+    "votes": 390,
     "en": {
       "name": "Klianti House",
       "intro": "Look up at painted ceilings and step into the asymmetrical rooms of an early Bulgarian National Revival home.",
@@ -1652,7 +1652,24 @@
       "history": "The house dates to the mid-18th century and reopened as a museum in 2017 following restoration. In the upstairs rooms look for decorative wall niches and painted views of Vienna and Constantinople.",
       "photoSpot": "From the lane, frame the projecting upper floor. Inside, ask the staff before photographing the painted ceilings.",
       "management": "The Ancient Plovdiv Municipal Institute operates this house museum on Todor Samodumov Street. The restored building shows how a prosperous household used rooms at different levels, with daily spaces below and richly decorated reception rooms above.",
-      "observation": "At the top of the timber stair, compare the painted wall niches with the carved ceiling. The views of Vienna and Constantinople sit beside a niche, so look at the full wall before focusing on smaller details."
+      "observation": "At the top of the timber stair, compare the painted wall niches with the carved ceiling. The views of Vienna and Constantinople sit beside a niche, so look at the full wall before focusing on smaller details.",
+      "tagline": "An early Revival house with painted reception rooms",
+      "experience": "Compare the ground-floor covered courtyard with the lighter rooms upstairs. The timber stair takes you from the multi-purpose lower spaces to rooms where painted woodwork and wall niches frame the reception area.",
+      "routeStep": "Look for the upper rooms after the wooden stair.",
+      "visitorFaq": [
+        {
+          "question": "Can I visit without climbing stairs?",
+          "answer": "The principal painted rooms are upstairs. If stairs are a barrier, use the operator’s virtual tour to see their interiors."
+        },
+        {
+          "question": "Which route works with another museum visit?",
+          "answer": "Start at the Ancient Theatre and visit the house before its 13:00 lunch break, or reverse the order after 13:30."
+        },
+        {
+          "question": "Where can I find the entrance?",
+          "answer": "Use number 3A on Todor Samodumov Street. The final approach is uphill on the Old Town’s cobbled lanes."
+        }
+      ]
     },
     "zh": {
       "name": "克利安蒂宅邸",
@@ -1666,7 +1683,24 @@
       "history": "宅邸建于 18 世纪中叶，修复后于 2017 年作为博物馆开放。楼上的装饰壁龛旁可以看到维也纳和君士坦丁堡的彩绘景观。",
       "photoSpot": "在街巷取景，把向外挑出的二层收入画面。想拍室内彩绘天花板，先询问馆员。",
       "management": "克利安蒂宅邸由古普罗夫迪夫市立机构运营。这里保存了民族复兴时期住宅的分层布局，楼下可看日常起居空间，楼上则是装饰更讲究的会客厅。",
-      "observation": "走上木梯后，先看彩绘壁龛与木雕天花怎样呼应。维也纳和君士坦丁堡的彩绘就在壁龛两侧，先看整面墙，再找画里的细节。"
+      "observation": "走上木梯后，先看彩绘壁龛与木雕天花怎样呼应。维也纳和君士坦丁堡的彩绘就在壁龛两侧，先看整面墙，再找画里的细节。",
+      "tagline": "从有顶院落走到彩绘会客厅的民族复兴时期宅邸",
+      "experience": "对比楼下的有顶院落和楼上采光更好的房间。沿木梯上楼，留意彩绘木构和墙面壁龛如何围出会客空间。",
+      "routeStep": "沿木梯到上层，先看两间主要展室。",
+      "visitorFaq": [
+        {
+          "question": "不走楼梯能看到彩绘会客厅吗？",
+          "answer": "主要彩绘房间在楼上。同行者不便爬楼梯时，可以用馆方页面上的虚拟导览看室内。"
+        },
+        {
+          "question": "想再看一个景点，怎么排顺序？",
+          "answer": "先看古剧场，再赶在 13:00 午休前到宅邸，或在 13:30 后先看宅邸再去古剧场。"
+        },
+        {
+          "question": "从哪条街进馆？",
+          "answer": "找托多尔·萨莫杜莫夫街 3A 号。最后一段要走老城的石铺上坡街巷。"
+        }
+      ]
     },
     "bg": {
       "name": "Къща „Клианти“",
@@ -1680,10 +1714,30 @@
       "history": "Къщата е от средата на XVIII век и отваря като музей през 2017 г. след реставрация. На горния етаж потърсете декоративните ниши и изписаните изгледи от Виена и Цариград.",
       "photoSpot": "Снимайте издадения горен етаж от улицата. За снимки на изписаните тавани попитайте служителите.",
       "management": "Къщата музей се стопанисва от Общински институт „Старинен Пловдив“. Различните нива показват как всекидневните помещения долу се съчетават с богато украсените представителни стаи горе.",
-      "observation": "След дървеното стълбище сравнете изписаните ниши с резбования таван. Изгледите към Виена и Цариград са от двете страни на нишата, затова първо огледайте цялата стена."
+      "observation": "След дървеното стълбище сравнете изписаните ниши с резбования таван. Изгледите към Виена и Цариград са от двете страни на нишата, затова първо огледайте цялата стена.",
+      "tagline": "Ранна възрожденска къща с изписани приемни",
+      "experience": "Сравнете покрития двор долу с по-светлите помещения горе. По дървеното стълбище се стига до приемните, където изписаното дърво и стенните ниши оформят интериора.",
+      "routeStep": "Качете се по дървеното стълбище до двете основни стаи.",
+      "visitorFaq": [
+        {
+          "question": "Мога ли да видя изписаните стаи без стълби?",
+          "answer": "Основните изписани стаи са на горния етаж. Ако стълбите са пречка, използвайте виртуалната разходка на сайта на института."
+        },
+        {
+          "question": "Как да съчетая къщата с друг обект?",
+          "answer": "Започнете от Античния театър и посетете къщата преди 13:00 или обърнете реда след 13:30."
+        },
+        {
+          "question": "Къде е входът?",
+          "answer": "Потърсете № 3А на „Тодор Самодумов“. Последният участък е нагоре по калдъръм."
+        }
+      ]
     },
     "managementUrl": "https://oldplovdiv.bg/en/sights/12",
-    "photoSource": "https://oldplovdiv.bg/en/sights/12"
+    "photoSource": "https://oldplovdiv.bg/en/sights/12",
+    "ratingPlatform": "Visit Plovdiv",
+    "ratingDate": "2026-12-10",
+    "ratingUrl": "https://www.visitplovdiv.com/en/node/682"
   },
   {
     "slug": "small-basilica",
@@ -1715,7 +1769,24 @@
       "history": "The Ancient Plovdiv Municipal Institute operates the archaeological pavilion. It preserves a fifth- to sixth-century church whose nave, chapel and baptistery can be read through the surviving floor plan and mosaics.",
       "photoSpot": "Photograph the pavilion from the pavement or look for the baptistery mosaics from the designated viewing area.",
       "management": "The Ancient Plovdiv Municipal Institute operates the archaeological pavilion. It preserves a fifth- to sixth-century church whose nave, chapel and baptistery can be read through the surviving floor plan and mosaics.",
-      "observation": "Start with the three-aisled plan, then find the chapel on the south side and the baptistery on the north. Look for the deer and dove in the mosaic rather than treating every patch of surviving floor as part of the same room."
+      "observation": "Start with the three-aisled plan, then find the chapel on the south side and the baptistery on the north. Look for the deer and dove in the mosaic rather than treating every patch of surviving floor as part of the same room.",
+      "tagline": "Early Christian floor mosaics inside a protected archaeological pavilion",
+      "experience": "The layout preserves three aisles, a chapel on the south side and a baptistery on the north. Compare the geometric pavement with the animal figures in the baptistery to see how decoration changed with the use of the space.",
+      "routeStep": "Follow the nave first, then stop at the baptistery to look for the deer.",
+      "visitorFaq": [
+        {
+          "question": "Which complex should I choose if I have time for just one?",
+          "answer": "Choose the Small Basilica for a compact visit focused on its baptistery and floor plan. Choose the Bishop’s Basilica for a larger mosaic exhibition."
+        },
+        {
+          "question": "Can I visit during lunch?",
+          "answer": "The Small Basilica pauses admission from 12:30 to 13:00. Use the break to walk between the two basilicas."
+        },
+        {
+          "question": "What should I look for first?",
+          "answer": "Orient yourself along the three aisles before looking for the deer and dove in the baptistery."
+        }
+      ]
     },
     "zh": {
       "name": "菲利波波利斯小巴西利卡",
@@ -1729,7 +1800,24 @@
       "history": "小巴西利卡遗址展馆由古普罗夫迪夫市立机构运营。展馆保护五至六世纪的教堂遗迹，游客可从地面布局和马赛克辨认中殿、小礼拜堂与洗礼堂。",
       "photoSpot": "在街边拍展馆外观，入内从指定观览区取景，留意洗礼堂的马赛克。",
       "management": "小巴西利卡遗址展馆由古普罗夫迪夫市立机构运营。展馆保护五至六世纪的教堂遗迹，游客可从地面布局和马赛克辨认中殿、小礼拜堂与洗礼堂。",
-      "observation": "先找三廊式平面，再分辨南侧小礼拜堂和北侧洗礼堂。在洗礼堂找鹿和鸽子图案，顺着遗迹边界看清这些马赛克原来铺在哪个空间。"
+      "observation": "先找三廊式平面，再分辨南侧小礼拜堂和北侧洗礼堂。在洗礼堂找鹿和鸽子图案，顺着遗迹边界看清这些马赛克原来铺在哪个空间。",
+      "tagline": "走进保护展馆，看早期基督教地面马赛克",
+      "experience": "遗迹保留三道纵廊，南侧是小礼拜堂，北侧是洗礼堂。对比几何铺地图案与洗礼堂里的动物形象，可以看出不同空间如何使用装饰。",
+      "routeStep": "先沿中殿看布局，再停在洗礼堂旁找鹿的马赛克。",
+      "visitorFaq": [
+        {
+          "question": "只够看一座巴西利卡，怎么选？",
+          "answer": "想短程参观、重点看洗礼堂与教堂平面，选小巴西利卡。想看规模更大的马赛克展览，选主教大教堂。"
+        },
+        {
+          "question": "午休时能入馆吗？",
+          "answer": "小巴西利卡 12:30–13:00 暂停入场，可以用这段时间在两馆之间步行。"
+        },
+        {
+          "question": "进馆先看什么？",
+          "answer": "先用三道纵廊辨认教堂布局，再到洗礼堂找鹿和鸽子。"
+        }
+      ]
     },
     "bg": {
       "name": "Малка базилика на Филипопол",
@@ -1743,7 +1831,24 @@
       "history": "Археологическият павилион се стопанисва от Общински институт „Старинен Пловдив“. Той пази останки от църква от V–VI век, чийто план и мозайки очертават корабите, параклиса и баптистерия.",
       "photoSpot": "Снимайте павилиона от тротоара, а вътре потърсете мозайките от обозначената зона за оглед.",
       "management": "Археологическият павилион се стопанисва от Общински институт „Старинен Пловдив“. Той пази останки от църква от V–VI век, чийто план и мозайки очертават корабите, параклиса и баптистерия.",
-      "observation": "Проследете трите кораба, после потърсете параклиса на юг и баптистерия на север. Намерете елена и гълъба и вижте към кое помещение принадлежи всяка мозайка."
+      "observation": "Проследете трите кораба, после потърсете параклиса на юг и баптистерия на север. Намерете елена и гълъба и вижте към кое помещение принадлежи всяка мозайка.",
+      "tagline": "Раннохристиянски подови мозайки в защитен павилион",
+      "experience": "Планът пази три кораба, параклис на юг и баптистерий на север. Сравнете геометричните подове с животинските фигури в баптистерия и вижте как украсата се променя според предназначението.",
+      "routeStep": "Проследете първо кораба, после потърсете елена при баптистерия.",
+      "visitorFaq": [
+        {
+          "question": "Коя базилика да избера, ако имам време само за една?",
+          "answer": "Изберете Малката за кратко посещение с акцент върху баптистерия и плана. За по-голяма изложба на мозайки посетете Епископската."
+        },
+        {
+          "question": "Мога ли да вляза по обед?",
+          "answer": "Малката базилика затваря между 12:30 и 13:00. Използвайте почивката за преход между двете базилики."
+        },
+        {
+          "question": "Какво да погледна първо?",
+          "answer": "Ориентирайте се по трите кораба, преди да потърсите елена и гълъба в баптистерия."
+        }
+      ]
     },
     "managementUrl": "https://oldplovdiv.bg/en/sights/11",
     "additionalPhotoSource": "https://commons.wikimedia.org/wiki/File:Deermosaic.jpg"
@@ -1778,7 +1883,24 @@
       "history": "Plovdiv Municipality maintains this public garden, laid out by Lucien Chevallaz for the 1892 exhibition. The Demeter Fountain survives from that period and gives the walk a historical starting point before the lake.",
       "photoSpot": "From the path beside the Demeter Fountain, frame the sculpture against the trees.",
       "management": "Plovdiv Municipality maintains this public garden, laid out by Lucien Chevallaz for the 1892 exhibition. The Demeter Fountain survives from that period and gives the walk a historical starting point before the lake.",
-      "observation": "Compare the sculpted Demeter Fountain with the wider lake and the Singing Fountains. The shaded connecting paths are part of the visit and give you room to step away from the busiest lakeside spots."
+      "observation": "Compare the sculpted Demeter Fountain with the wider lake and the Singing Fountains. The shaded connecting paths are part of the visit and give you room to step away from the busiest lakeside spots.",
+      "tagline": "An exhibition-era garden with shaded paths and a fountain lake",
+      "experience": "The classical figure at the Demeter Fountain is best seen at close range. Continue to the lake to see how the wider shoreline opens a view across the water, a different experience from the small fountain and tree-lined paths.",
+      "routeStep": "Start at Demeter and follow the shaded paths to the lake.",
+      "visitorFaq": [
+        {
+          "question": "Where should I enter from the Roman Forum?",
+          "answer": "Use the garden entrance on Central Square beside the Central Post Office, then head toward the Demeter Fountain."
+        },
+        {
+          "question": "Do I pay to walk through the garden?",
+          "answer": "The garden is free to enter. Check the Singing Fountains programme separately if the evening show is part of your visit."
+        },
+        {
+          "question": "Which stop works after the garden?",
+          "answer": "Continue west for Youth Hill if there is still daylight, or return to Central Square for the Roman Forum."
+        }
+      ]
     },
     "zh": {
       "name": "沙皇西美昂花园",
@@ -1792,7 +1914,24 @@
       "history": "沙皇西美昂花园由普罗夫迪夫市政府维护。园林设计师吕西安·舍瓦拉斯为 1892 年博览会布置了这座花园，留存至今的德墨忒尔喷泉是散步时认识这段历史的起点。",
       "photoSpot": "站在德墨忒尔喷泉旁的步道上，以树木为背景拍雕塑。",
       "management": "沙皇西美昂花园由普罗夫迪夫市政府维护。园林设计师吕西安·舍瓦拉斯为 1892 年博览会布置了这座花园，留存至今的德墨忒尔喷泉是散步时认识这段历史的起点。",
-      "observation": "对照德墨忒尔喷泉近处的雕塑与湖边音乐喷泉的开阔水面。两处之间的林荫步道值得慢走，也能避开湖边最热闹的路段。"
+      "observation": "对照德墨忒尔喷泉近处的雕塑与湖边音乐喷泉的开阔水面。两处之间的林荫步道值得慢走，也能避开湖边最热闹的路段。",
+      "tagline": "从 1892 年博览会留下的林荫园林与喷泉湖",
+      "experience": "德墨忒尔喷泉的古典雕像适合走近细看。继续走到湖边，开阔水面与近处的小喷泉、树荫步道形成不同的观景体验。",
+      "routeStep": "先看德墨忒尔喷泉，再走林荫步道到湖边。",
+      "visitorFaq": [
+        {
+          "question": "从罗马广场走来，在哪入园？",
+          "answer": "从中央广场靠中央邮局的一侧进园，再往德墨忒尔喷泉走。"
+        },
+        {
+          "question": "穿过花园要买票吗？",
+          "answer": "花园免费开放。若特意来看晚间音乐喷泉，另外查看当日节目。"
+        },
+        {
+          "question": "逛完花园还能去哪里？",
+          "answer": "天色还亮就往西去青年山。想少走一点，可回中央广场看罗马广场遗址。"
+        }
+      ]
     },
     "bg": {
       "name": "Цар-Симеонова градина",
@@ -1806,7 +1945,24 @@
       "history": "Община Пловдив поддържа обществената градина, оформена от Люсиен Шевалас за изложението през 1892 г. Запазеният фонтан „Деметра“ е отправна точка за разходката към езерото.",
       "photoSpot": "Снимайте скулптурата на фона на дърветата от алеята край фонтана „Деметра“.",
       "management": "Община Пловдив поддържа обществената градина, оформена от Люсиен Шевалас за изложението през 1892 г. Запазеният фонтан „Деметра“ е отправна точка за разходката към езерото.",
-      "observation": "Сравнете скулптурния фонтан „Деметра“ с откритото пространство около езерото и Пеещите фонтани. Сенчестите алеи между тях ви отвеждат далеч от най-оживените места край водата."
+      "observation": "Сравнете скулптурния фонтан „Деметра“ с откритото пространство около езерото и Пеещите фонтани. Сенчестите алеи между тях ви отвеждат далеч от най-оживените места край водата.",
+      "tagline": "Градина от изложението през 1892 г. със сенчести алеи и езеро",
+      "experience": "Класическата фигура на фонтана „Деметра“ се разглежда отблизо. Продължете до езерото, където широкият бряг открива различна гледка от малкия фонтан и сенчестите алеи.",
+      "routeStep": "Започнете от „Деметра“ и продължете по сенчестите алеи към езерото.",
+      "visitorFaq": [
+        {
+          "question": "Откъде да вляза, ако идвам от Римския форум?",
+          "answer": "Влезте откъм площад „Централен“, до Централната поща, и се насочете към „Деметра“."
+        },
+        {
+          "question": "Плаща ли се за разходка в градината?",
+          "answer": "Входът е свободен. Ако идвате за вечерното шоу, проверете отделно програмата на Пеещите фонтани."
+        },
+        {
+          "question": "Къде да отида след градината?",
+          "answer": "Ако още е светло, продължете на запад към Младежкия хълм. За по-кратка разходка се върнете към Римския форум."
+        }
+      ]
     },
     "managementUrl": "https://www.plovdiv.bg/tsar-simeonovata-gradina-shte-se-mie-vsyaka-sedmitsa-tselogodishno/",
     "additionalPhotoSource": "https://old-news.bnr.bg/plovdiv/post/100545666/obnovenite-fontani-v-car-simeonovata-gradina-shte-zapeat-na-24-mai"
@@ -1839,7 +1995,24 @@
       "history": "Plovdiv Municipality maintains public areas on Youth Hill, including the paths used for the climb. The hill is also known as Dzhendem Tepe and combines a wooded lower slope with open views higher up.",
       "photoSpot": "Use a wide point on an upper path to frame the city, staying back from rocky edges.",
       "management": "Plovdiv Municipality maintains public areas on Youth Hill, including the paths used for the climb. The hill is also known as Dzhendem Tepe and combines a wooded lower slope with open views higher up.",
-      "observation": "Notice how the view opens as you leave the shade of the lower paths. From a broad section of the upper trail, compare the city roofs below with the outline of the other hills."
+      "observation": "Notice how the view opens as you leave the shade of the lower paths. From a broad section of the upper trail, compare the city roofs below with the outline of the other hills.",
+      "tagline": "Wooded paths and city views on Dzhendem Tepe",
+      "experience": "The lower paths make a short walk possible before the steeper climb. Higher up, pauses on wider sections let you pick out the other Plovdiv hills above the roofs without needing to stand on exposed rock.",
+      "routeStep": "Walk the lower paths first, then climb to a broad viewpoint while it is light.",
+      "visitorFaq": [
+        {
+          "question": "What’s a shorter outing with children?",
+          "answer": "Stay on the lower shaded paths, or visit the children’s railway when it is running. The summit climb can be a separate outing."
+        },
+        {
+          "question": "Is the railway covered by park admission?",
+          "answer": "The park is free to enter. The children’s railway uses its own tickets and schedule."
+        },
+        {
+          "question": "Where can I stop for photos on the climb?",
+          "answer": "Use a broad area on the upper path and aim across the roofs toward the other hills. Leave the narrow stretches clear for walkers."
+        }
+      ]
     },
     "zh": {
       "name": "青年山",
@@ -1853,7 +2026,24 @@
       "history": "青年山的公共步道和游览空间由普罗夫迪夫市政府维护。当地也称它为坚德姆山，低处有林荫，上段视野渐开，可看到普罗夫迪夫的城区和其他山丘。",
       "photoSpot": "在上段步道较宽处拍城市全景，取景时远离岩石边缘。",
       "management": "青年山的公共步道和游览空间由普罗夫迪夫市政府维护。当地也称它为坚德姆山，低处有林荫，上段视野渐开，可看到普罗夫迪夫的城区和其他山丘。",
-      "observation": "留意从树荫走到上段时视野的变化。找一处较宽的步道停下，先辨认脚下的街区，再看远处几座山丘的轮廓。"
+      "observation": "留意从树荫走到上段时视野的变化。找一处较宽的步道停下，先辨认脚下的街区，再看远处几座山丘的轮廓。",
+      "tagline": "沿坚德姆山林荫步道，登高看普罗夫迪夫",
+      "experience": "低处步道适合短走，继续上山才会遇到较陡的路段。上段选宽处停下，站在步道上就能越过屋顶辨认其他山丘。",
+      "routeStep": "先走低处步道，再趁天亮走到上段较宽的观景处。",
+      "visitorFaq": [
+        {
+          "question": "带小孩只想短走，怎么安排？",
+          "answer": "沿山脚林荫路走一段，儿童铁路有班次时也可安排乘坐。登顶可以留到另一次。"
+        },
+        {
+          "question": "入园费用包含儿童铁路吗？",
+          "answer": "公园免费进入，儿童铁路有单独的班次和车票。"
+        },
+        {
+          "question": "上山在哪里停下来拍照？",
+          "answer": "到上段较宽的步道再停，越过屋顶对准其他山丘。窄路段留给往来的行人。"
+        }
+      ]
     },
     "bg": {
       "name": "Младежки хълм",
@@ -1867,7 +2057,24 @@
       "history": "Община Пловдив поддържа обществените пространства на Младежкия хълм, включително алеите за изкачване. Хълмът е познат и като Джендем тепе и съчетава залесено подножие с открити гледки нагоре.",
       "photoSpot": "Снимайте града от широко място по горната алея и стойте далеч от скалните ръбове.",
       "management": "Община Пловдив поддържа обществените пространства на Младежкия хълм, включително алеите за изкачване. Хълмът е познат и като Джендем тепе и съчетава залесено подножие с открити гледки нагоре.",
-      "observation": "Проследете как гледката се разширява след сенчестите долни алеи. От широко място по горната пътека сравнете покривите долу с очертанията на другите хълмове."
+      "observation": "Проследете как гледката се разширява след сенчестите долни алеи. От широко място по горната пътека сравнете покривите долу с очертанията на другите хълмове.",
+      "tagline": "Залесени алеи и гледки към града от Джендем тепе",
+      "experience": "Долните алеи са подходящи за кратка разходка преди по-стръмното изкачване. По-горе от широките места се виждат другите пловдивски хълмове над покривите, без да се стъпва по откритите скали.",
+      "routeStep": "Минете първо по долните алеи и се качете до широка площадка, докато е светло.",
+      "visitorFaq": [
+        {
+          "question": "Как да направя по-кратка разходка с деца?",
+          "answer": "Останете по долните сенчести алеи или посетете детската железница, когато работи. Оставете върха за отделна разходка."
+        },
+        {
+          "question": "Влиза ли железницата във входа за парка?",
+          "answer": "Входът в парка е свободен. Детската железница има отделни билети и разписание."
+        },
+        {
+          "question": "Къде да спра за снимки при изкачването?",
+          "answer": "Изберете широко място по горната алея и снимайте към другите хълмове над покривите. Оставете тесните участъци свободни."
+        }
+      ]
     },
     "managementUrl": "https://www.plovdiv.bg/чистота-заличи-драсканици-на-млад/"
   }
