@@ -66,6 +66,7 @@ export default async function AttractionPage({ params }: Props) {
     [copy.operator, content.operator],
     [copy.hours, hours],
     [copy.admission, fee],
+    [copy.reviews, place.votes > 0 ? `${place.rating.toLocaleString(locale)} / 5 · ${place.votes.toLocaleString(locale)} ${copy.votes} · ${place.ratingPlatform || copy.source}` : ''],
   ].filter(([, value]) => value);
   const ratingDate = place.ratingDate
     ? new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(place.ratingDate))
@@ -91,6 +92,7 @@ export default async function AttractionPage({ params }: Props) {
           <div className="mx-auto w-full max-w-5xl px-4 py-10">
             <a className="underline" href={`/${locale}/nearby`}>{copy.nearby} →</a>
             <h1 className="font-display mt-3 text-4xl font-bold sm:text-5xl">{content.name}</h1>
+            {content.tagline && <p className="mt-3 max-w-2xl text-lg">{content.tagline}</p>}
             <p className="my-4 max-w-2xl">{labels.types[guide.terrain]} · {content.address}</p>
             {place.votes > 0 && <p className="mb-3">★ {place.rating.toLocaleString(locale)} / 5 · {place.votes.toLocaleString(locale)} {copy.votes} · {ratingSource} · {ratingDate}</p>}
             {content.hours && <p className="mb-3">{content.hours}</p>}
@@ -151,14 +153,15 @@ export default async function AttractionPage({ params }: Props) {
           </section>
           <section>
             <h2 className="mb-3 text-2xl font-bold">{labels.discover}</h2>
-            <p>{content.management && content.history === content.management ? content.observation : content.history}</p>
-            {content.observation && content.history !== content.management && <p className="mt-3">{content.observation}</p>}
+            <p>{content.experience || (content.management && content.history === content.management ? content.observation : content.history)}</p>
+            {content.experience && content.history !== content.management && <p className="mt-3">{content.history}</p>}
+            {content.observation && (content.experience || content.history !== content.management) && <p className="mt-3">{content.observation}</p>}
           </section>
           <section>
             <h2 className="mb-3 text-2xl font-bold">{copy.route}</h2>
             <ol className="list-decimal space-y-2 pl-6">
               <li>{content.access}</li>
-              <li><strong>{content.name}</strong> · {content.address}. {note.answer}</li>
+              <li><strong>{content.name}</strong> · {content.address}. {content.routeStep || note.answer}</li>
               {routeNext && themed && <li>{themed.legs[themedIndex][1][locale]}</li>}
               <li>
                 {copy.more} · <a className="underline" href={`/${locale}/nearby/${nextStop.slug}`}>{nextStop[locale].name}</a>
@@ -227,6 +230,12 @@ export default async function AttractionPage({ params }: Props) {
               <summary className="cursor-pointer font-medium">{note.question}</summary>
               <p className="mt-2">{note.answer}</p>
             </details>
+            {content.visitorFaq?.map(({ question, answer }) => (
+              <details key={question} className="border-b py-3" style={{ borderColor: 'var(--border-color)' }}>
+                <summary className="cursor-pointer font-medium">{question}</summary>
+                <p className="mt-2">{answer}</p>
+              </details>
+            ))}
             {copy.q.map((question, index) => (
               <details key={question} className="border-b py-3" style={{ borderColor: 'var(--border-color)' }}>
                 <summary className="cursor-pointer font-medium">{question}</summary>
