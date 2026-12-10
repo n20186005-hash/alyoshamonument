@@ -644,5 +644,62 @@
       "question": "Мога ли да съчетая къщата с Античния театър?",
       "answer": "Да. Започнете от театъра и продължете по ул. „Тодор Самодумов“, като съобразите посещението с обедната почивка от 13:00."
     }
+  },
+  "small-basilica": {
+    "terrain": "museum",
+    "area": "south",
+    "en": {
+      "highlight": "Photograph the pavilion from the pavement or look for the baptistery mosaics from the designated viewing area.",
+      "question": "Can I see both basilicas on one walk?",
+      "answer": "Yes. Allow time for both mosaic displays and avoid the Small Basilica’s midday break."
+    },
+    "zh": {
+      "highlight": "在街边拍展馆外观，入内从指定观览区取景，留意洗礼堂的马赛克。",
+      "question": "两座巴西利卡可以一起逛吗？",
+      "answer": "可以。两座展馆都值得留时间细看马赛克，记得避开小巴西利卡的午休。"
+    },
+    "bg": {
+      "highlight": "Снимайте павилиона от тротоара, а вътре потърсете мозайките от обозначената зона за оглед.",
+      "question": "Мога ли да посетя двете базилики пеша?",
+      "answer": "Да. Отделете време за мозайките и съобразете обедната почивка на Малката базилика."
+    }
+  },
+  "tsar-simeon-garden": {
+    "terrain": "outdoor",
+    "area": "south",
+    "en": {
+      "highlight": "From the path beside the Demeter Fountain, frame the sculpture against the trees.",
+      "question": "Is the fountain show needed to enjoy the park?",
+      "answer": "No. Visit in daylight for the Demeter Fountain and the tree-lined paths around the lake."
+    },
+    "zh": {
+      "highlight": "站在德墨忒尔喷泉旁的步道上，以树木为背景拍雕塑。",
+      "question": "白天没有喷泉表演也值得去吗？",
+      "answer": "值得。白天适合看德墨忒尔喷泉雕塑，沿湖边树荫散步。"
+    },
+    "bg": {
+      "highlight": "Снимайте скулптурата на фона на дърветата от алеята край фонтана „Деметра“.",
+      "question": "Струва ли си посещение без шоуто на фонтаните?",
+      "answer": "Да. По светло разгледайте фонтана „Деметра“ и сенчестите алеи край езерото."
+    }
+  },
+  "youth-hill": {
+    "terrain": "hill",
+    "area": "west",
+    "en": {
+      "highlight": "Use a wide point on an upper path to frame the city, staying back from rocky edges.",
+      "question": "Do I have to climb to the summit?",
+      "answer": "No. Take a short walk on the lower paths if the climb is too steep, especially with small children."
+    },
+    "zh": {
+      "highlight": "在上段步道较宽处拍城市全景，取景时远离岩石边缘。",
+      "question": "一定要登顶吗？",
+      "answer": "不用。带小孩或觉得坡陡，可以只走山脚较低的步道。"
+    },
+    "bg": {
+      "highlight": "Снимайте града от широко място по горната алея и стойте далеч от скалните ръбове.",
+      "question": "Трябва ли да стигна до върха?",
+      "answer": "Не. С малки деца или при труден наклон изберете кратка разходка по долните алеи."
+    }
   }
 }
