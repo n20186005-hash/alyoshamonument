@@ -701,5 +701,499 @@
       "question": "Трябва ли да стигна до върха?",
       "answer": "Не. С малки деца или при труден наклон изберете кратка разходка по долните алеи."
     }
+  },
+  "kapana": {
+    "terrain": "outdoor",
+    "area": "center",
+    "zh": {
+      "highlight": "街名留着手工业街区的记忆，今天可沿店面、画廊和壁画找回街巷尺度。",
+      "question": "从哪里开始参观？",
+      "answer": "从清真寺旁转入热列扎尔斯卡街，顺狭窄街巷找昔日手工业街区的店面。"
+    },
+    "en": {
+      "highlight": "The street names recall the craft district. Shopfronts, galleries and murals reveal its scale today.",
+      "question": "Where should I start?",
+      "answer": "Turn into Zhelezarska beside the mosque and follow the narrow lanes of the former craft quarter."
+    },
+    "bg": {
+      "highlight": "Имената на улиците напомнят за занаятчийския квартал. Витрините, галериите и стенописите показват неговия мащаб.",
+      "question": "Откъде да започна?",
+      "answer": "От джамията влезте по „Железарска“ и проследете тесните улици на стария занаятчийски квартал."
+    }
+  },
+  "dondukov-garden": {
+    "terrain": "outdoor",
+    "area": "west",
+    "zh": {
+      "highlight": "这座公共花园与东杜科夫-科尔萨科夫亲王有关，是普罗夫迪夫早期市政园林的代表。",
+      "question": "从哪里开始参观？",
+      "answer": "从博物馆侧进入市内第一座公共花园，对比中央喷泉和树荫步道。"
+    },
+    "en": {
+      "highlight": "Associated with Prince Dondukov-Korsakov, the garden is an early example of municipal landscaping in Plovdiv.",
+      "question": "Where should I start?",
+      "answer": "Enter by the museum to compare the central fountain and shaded paths in Plovdiv’s first municipal garden."
+    },
+    "bg": {
+      "highlight": "Свързана с княз Дондуков-Корсаков, градината е ранен пример за градско озеленяване в Пловдив.",
+      "question": "Откъде да започна?",
+      "answer": "Влезте откъм музея и сравнете централния фонтан и сенчестите алеи в първата градска градина на Пловдив."
+    }
+  },
+  "lauta-park": {
+    "terrain": "outdoor",
+    "area": "south",
+    "zh": {
+      "highlight": "沿步道观察林地怎样与特拉基亚区的社区运动和游乐空间相接。",
+      "question": "从哪里开始参观？",
+      "answer": "从大道侧走主步道，先到林下活动区，再走树荫较密的支路。"
+    },
+    "en": {
+      "highlight": "Follow the transition from woodland to the recreation and play areas of the Trakia district.",
+      "question": "Where should I start?",
+      "answer": "Start on the main avenue from the boulevard, then explore the shaded paths beyond the activity area."
+    },
+    "bg": {
+      "highlight": "Проследете прехода от гората към зоните за спорт и игра в район „Тракия“.",
+      "question": "Откъде да започна?",
+      "answer": "Започнете по главната алея откъм булеварда и продължете по сенчестите пътеки след зоната за занимания."
+    }
+  },
+  "rowing-canal": {
+    "terrain": "outdoor",
+    "area": "west",
+    "zh": {
+      "highlight": "赛道长 2.2 公里，终点塔和看台集中在东端，沿岸步道可远看笔直水面。",
+      "question": "从哪里开始参观？",
+      "answer": "从终点塔一侧接入岸边步道，沿人工赛道看划船水面和终点设施。"
+    },
+    "en": {
+      "highlight": "The course is 2.2 kilometres long. The finish tower and stands are gathered at the east end, where the bank path opens onto the straight course.",
+      "question": "Where should I start?",
+      "answer": "Join the bank path by the finish tower for views of the artificial course and finish infrastructure."
+    },
+    "bg": {
+      "highlight": "Трасето е дълго 2,2 км. Финалната кула и трибуните са в източния край, откъдето алеята открива гледка по правия канал.",
+      "question": "Откъде да започна?",
+      "answer": "Влезте по крайбрежната алея при финалната кула и проследете изкуствения канал и съоръженията на финала."
+    }
+  },
+  "lamartine-house": {
+    "terrain": "closed",
+    "area": "old",
+    "zh": {
+      "highlight": "格奥尔基·马夫里迪于 1829–1830 年建造宅邸，外挑的上层把不规则的街角地块收成较规整的室内平面。",
+      "question": "从哪里开始参观？",
+      "answer": "从采列捷列夫王子街找院门，绕到肖邦街看坡地怎样改变宅邸的层数观感。"
+    },
+    "en": {
+      "highlight": "Georgi Mavridi built the house in 1829–1830. Projecting upper floors reconcile a roughly symmetrical plan with the irregular corner plot.",
+      "question": "Where should I start?",
+      "answer": "Find the gate on Knyaz Tseretelev Street, then round the corner to see how the slope changes the apparent height."
+    },
+    "bg": {
+      "highlight": "Георги Мавриди построява къщата през 1829–1830 г. Еркерите позволяват правилно разпределение на етажите върху неправилния ъглов терен.",
+      "question": "Откъде да започна?",
+      "answer": "Потърсете портата на „Княз Церетелев“ и заобиколете към „Шопен“, за да видите как наклонът променя височината на фасадата."
+    }
+  },
+  "bakalova-craft-house": {
+    "terrain": "museum",
+    "area": "old",
+    "zh": {
+      "highlight": "这座早期民族复兴时期宅邸自 2012 年设手工艺中心，住宅如今用作工坊与展售空间。",
+      "question": "从哪里开始参观？",
+      "answer": "沿乔马科夫医生街向内贝特山走，在北段找手工艺中心，按开放工作室看织物、刺绣和陶艺。"
+    },
+    "en": {
+      "highlight": "The early Revival house has hosted a craft centre since 2012, turning domestic rooms into workshops and display spaces.",
+      "question": "Where should I start?",
+      "answer": "Follow Dr Chomakov Street toward Nebet Tepe and look for textiles, embroidery and ceramics in the open studios."
+    },
+    "bg": {
+      "highlight": "В ранновъзрожденската къща от 2012 г. има занаятчийски център с ателиета и изложбени пространства.",
+      "question": "Откъде да започна?",
+      "answer": "По „Д-р Чомаков“ към Небет тепе разгледайте тъканите, бродериите и керамиката в отворените ателиета."
+    }
+  },
+  "krumovo-aviation-museum": {
+    "terrain": "museum",
+    "area": "south",
+    "zh": {
+      "highlight": "在露天展区对比固定翼飞机和直升机的结构，再用室内展件了解航空仪器与技术。",
+      "question": "从哪里开始参观？",
+      "answer": "从普罗夫迪夫往克鲁莫沃，按航空博物馆标识找入口。先看露天飞机，再到室内展厅。"
+    },
+    "en": {
+      "highlight": "Compare fixed-wing aircraft and helicopters outside, then use the indoor collections to explore instruments and aviation technology.",
+      "question": "Where should I start?",
+      "answer": "Follow signs for the Aviation Museum from Krumovo rather than the terminal. Start outdoors, then visit the indoor displays."
+    },
+    "bg": {
+      "highlight": "Сравнете самолетите и вертолетите отвън, а в залите разгледайте приборите и авиационната техника.",
+      "question": "Откъде да започна?",
+      "answer": "Следвайте табелите за Музея на авиацията от Крумово. Започнете с откритата експозиция, после влезте в залите."
+    }
+  },
+  "unification-museum": {
+    "terrain": "museum",
+    "area": "west",
+    "zh": {
+      "highlight": "馆舍曾为东鲁米利亚议会建筑，展陈把历史建筑本身与 1885 年统一事件放在一起讲述。",
+      "question": "从哪里开始参观？",
+      "answer": "从统一广场入馆，先看东鲁米利亚时期的背景，再看 1885 年统一事件。"
+    },
+    "en": {
+      "highlight": "The former Eastern Rumelian assembly building links the architecture of the period to the story of the 1885 Unification.",
+      "question": "Where should I start?",
+      "answer": "Enter from Saedinenie Square, start with Eastern Rumelia and then follow the events of the 1885 Unification."
+    },
+    "bg": {
+      "highlight": "Бившата сграда на Областното събрание свързва архитектурата на Източна Румелия със Съединението от 1885 г.",
+      "question": "Откъде да започна?",
+      "answer": "Влезте откъм площад „Съединение“, започнете с Източна Румелия и проследете събитията от 1885 г."
+    }
+  },
+  "surp-kevork": {
+    "terrain": "worship",
+    "area": "old",
+    "zh": {
+      "highlight": "庭院把老城街巷与亚美尼亚宗教活动空间隔开，也给教堂主体留下可从侧面观察的距离。",
+      "question": "从哪里开始参观？",
+      "answer": "从老城北侧转进图里斯特街，找到庭院入口后再看教堂与亚美尼亚社区的联系。"
+    },
+    "en": {
+      "highlight": "The courtyard separates the Old Town lane from the Armenian place of worship and gives a little room to take in the church from the side.",
+      "question": "Where should I start?",
+      "answer": "Turn onto Tourist Street on the north side of the Old Town and enter the courtyard to see the Armenian community’s church."
+    },
+    "bg": {
+      "highlight": "Дворът отделя улицата от арменския храм и оставя място сградата да се разгледа отстрани.",
+      "question": "Откъде да започна?",
+      "answer": "В северната част на Стария град влезте по „Турист“ към двора на църквата на арменската общност."
+    }
+  },
+  "zion-synagogue": {
+    "terrain": "closed",
+    "area": "west",
+    "zh": {
+      "highlight": "会堂仍服务本地犹太社群，街道上的院门是了解这一城市文化地标的起点。",
+      "question": "从哪里开始参观？",
+      "answer": "沿沙皇卡洛扬街找 13A 号，将仍在举行宗教活动的会堂安排为街边外观一站。"
+    },
+    "en": {
+      "highlight": "The synagogue still serves the local Jewish community. The street gate is the starting point for understanding this cultural landmark.",
+      "question": "Where should I start?",
+      "answer": "Find number 13A on Tsar Kaloyan Street and treat the active synagogue as an exterior stop."
+    },
+    "bg": {
+      "highlight": "Синагогата продължава да обслужва местната еврейска общност. Портата към улицата е отправна точка за огледа.",
+      "question": "Откъде да започна?",
+      "answer": "Потърсете № 13А на „Цар Калоян“ и планирайте оглед отвън на действащата синагога."
+    }
+  },
+  "sveta-petka-nova": {
+    "terrain": "worship",
+    "area": "south",
+    "zh": {
+      "highlight": "新圣佩特卡教堂在大道边，和位于老城坡地的旧圣佩特卡是两处独立礼拜场所。",
+      "question": "从哪里开始参观？",
+      "answer": "沿大道找 10 号的教堂门，先在院内看正面，再按礼拜秩序入内。"
+    },
+    "en": {
+      "highlight": "New Saint Petka stands on the boulevard, separate from Old Saint Petka on the Old Town hillside.",
+      "question": "Where should I start?",
+      "answer": "Find the gate at number 10 and look back at the façade from the yard before entering around services."
+    },
+    "bg": {
+      "highlight": "„Света Петка Нова“ е на булеварда и е отделен храм от „Света Петка Стара“ по склона на Стария град.",
+      "question": "Откъде да започна?",
+      "answer": "Потърсете входа на № 10 и разгледайте фасадата от двора, преди да влезете според реда на службите."
+    }
+  },
+  "saint-nedelya-church": {
+    "terrain": "worship",
+    "area": "old",
+    "zh": {
+      "highlight": "钟楼建于 1905 年，从院外可以看出塔身如何高出较早的教堂。",
+      "question": "从哪里开始参观？",
+      "answer": "沿老城东侧的斯拉韦伊科夫街找院门。教堂建于 1832 年，钟楼比主体建筑更晚。"
+    },
+    "en": {
+      "highlight": "The bell tower was built in 1905. From the street you can see how it rises above the earlier church.",
+      "question": "Where should I start?",
+      "answer": "Find the gate on Slaveykov Street on the east side of the Old Town. The 1832 church predates the later bell tower."
+    },
+    "bg": {
+      "highlight": "Камбанарията е от 1905 г. От улицата се вижда как се издига над по-ранния храм.",
+      "question": "Откъде да започна?",
+      "answer": "Потърсете портата на „Славейков“ в източната част на Стария град. Храмът от 1832 г. е по-стар от камбанарията."
+    }
+  },
+  "roman-aqueduct-kyuchuk-paris": {
+    "terrain": "outdoor",
+    "area": "south",
+    "zh": {
+      "highlight": "遗存标出罗马时期水渠的走向，可与市中心的广场、剧场对照理解古城的日常运转。",
+      "question": "从哪里开始参观？",
+      "answer": "沿道路旁的公共人行空间找渡槽遗迹，观察石墩的位置怎样标出输水线路。"
+    },
+    "en": {
+      "highlight": "The remains mark the route of Roman water infrastructure, a counterpart to the forum and theatre in the centre.",
+      "question": "Where should I start?",
+      "answer": "Use public pavements near the remains and trace the line of the old water supply through the surviving piers."
+    },
+    "bg": {
+      "highlight": "Останките отбелязват римското водоснабдяване и допълват представата за древния град от форума и театъра.",
+      "question": "Откъде да започна?",
+      "answer": "От обществения тротоар проследете трасето на водоснабдяването по запазените стълбове."
+    }
+  },
+  "alexander-ii-monument-plovdiv": {
+    "terrain": "hill",
+    "area": "west",
+    "zh": {
+      "highlight": "先从步道辨认较小的尖碑，再对照阿廖沙雕像，观察两座不同时代的纪念物如何分布在山上。",
+      "question": "从哪里开始参观？",
+      "answer": "从上山步道寻找 1881 年纪念碑的石质尖顶，这座碑与山顶的阿廖沙雕像是两个地点。"
+    },
+    "en": {
+      "highlight": "Find the smaller obelisk first and then compare it with Alyosha to see how monuments from different periods occupy the hill.",
+      "question": "Where should I start?",
+      "answer": "Look for the stone obelisk of 1881 along the upper paths. It is a separate landmark from the Alyosha statue."
+    },
+    "bg": {
+      "highlight": "Първо открийте по-малкия обелиск, после го сравнете с „Альоша“, за да видите паметници от различни епохи на един хълм.",
+      "question": "Откъде да започна?",
+      "answer": "Потърсете каменния обелиск от 1881 г. по горните алеи. Това е отделен паметник от „Альоша“."
+    }
+  },
+  "central-railway-station": {
+    "terrain": "outdoor",
+    "area": "south",
+    "zh": {
+      "highlight": "历史站房把进城的交通节点和城市街景相连，前广场可看主要入口与整排立面。",
+      "question": "从哪里开始参观？",
+      "answer": "从博特夫大道进站前广场，先看历史站房的挑高入口，再按车次显示找站台。"
+    },
+    "en": {
+      "highlight": "The historic station building connects the rail arrival point to the city’s streets. The forecourt gives a view of the entrance and façade.",
+      "question": "Where should I start?",
+      "answer": "Approach the forecourt from Hristo Botev Boulevard, look at the tall entrance of the historic station and use the boards for platforms."
+    },
+    "bg": {
+      "highlight": "Историческата гара свързва железопътния вход на града с улиците. От площада се виждат входът и цялата фасада.",
+      "question": "Откъде да започна?",
+      "answer": "Влезте на площада откъм „Христо Ботев“, разгледайте високия вход на старата гара и проверете коловоза на таблото."
+    }
+  },
+  "maritsa-pedestrian-bridge": {
+    "terrain": "outdoor",
+    "area": "center",
+    "zh": {
+      "highlight": "有顶步行通道兼有沿线店面，走到两岸开阔处才更容易看清桥与河的关系。",
+      "question": "从哪里开始参观？",
+      "answer": "从拉伊科·达斯卡洛夫街向北直走到有顶步行桥，跨河后可衔接北岸。"
+    },
+    "en": {
+      "highlight": "The covered walkway incorporates shops. The open banks make it easier to see how the structure crosses the river.",
+      "question": "Where should I start?",
+      "answer": "Follow Rayko Daskalov Street north onto the covered footbridge and continue to the north bank."
+    },
+    "bg": {
+      "highlight": "Покритият пешеходен проход има магазини. От откритите брегове най-добре се вижда как мостът пресича реката.",
+      "question": "Откъде да започна?",
+      "answer": "Вървете на север по „Райко Даскалов“ до покрития пешеходен мост и продължете към северния бряг."
+    }
+  },
+  "rozarium-park": {
+    "terrain": "outdoor",
+    "area": "west",
+    "zh": {
+      "highlight": "玫瑰园更适合走短环线，和赛艇运河沿笔直水面走长距离的体验不同。",
+      "question": "从哪里开始参观？",
+      "answer": "从赛艇基地一带转入玫瑰园步道，在草坪、林荫和游乐区之间走短环线。"
+    },
+    "en": {
+      "highlight": "The Rozarium is suited to a short loop, distinct from the long straight walk along the rowing course.",
+      "question": "Where should I start?",
+      "answer": "Leave the rowing-base area for the Rozarium paths and loop through lawns, shade and play areas."
+    },
+    "bg": {
+      "highlight": "Розариумът е подходящ за кратък кръг и се различава от дългата права разходка край Гребния канал.",
+      "question": "Откъде да започна?",
+      "answer": "От зоната на Гребната база влезте в Розариума за кратък кръг покрай тревните площи, сянката и площадките."
+    }
+  },
+  "kamenitsa-park": {
+    "terrain": "outdoor",
+    "area": "south",
+    "zh": {
+      "highlight": "公园服务卡梅尼察居民，街区步道和成排长椅适合在东区行程中停下来休息。",
+      "question": "从哪里开始参观？",
+      "answer": "从泽菲尔街一侧进公园，沿社区步道找长椅和树荫休息。"
+    },
+    "en": {
+      "highlight": "The park serves the Kamenitsa neighbourhood, with paths and benches for a break on an eastern district walk.",
+      "question": "Where should I start?",
+      "answer": "Enter from Zefir Street and follow the neighbourhood paths to benches and shade."
+    },
+    "bg": {
+      "highlight": "Паркът обслужва квартала, а алеите и пейките са удобни за почивка при разходка в източната част на града.",
+      "question": "Откъде да започна?",
+      "answer": "Влезте откъм „Зефир“ и потърсете пейки и сянка по кварталните алеи."
+    }
+  },
+  "mall-of-plovdiv": {
+    "terrain": "outdoor",
+    "area": "west",
+    "zh": {
+      "highlight": "这座商场位于西区，适合把社区商业空间与附近运河、玫瑰园安排成一趟行程。",
+      "question": "从哪里开始参观？",
+      "answer": "从佩鲁什蒂察街进商场，先看楼层指引，再安排餐饮或影院。"
+    },
+    "en": {
+      "highlight": "This western district mall makes an indoor counterpart to a visit to the nearby canal and Rozarium.",
+      "question": "Where should I start?",
+      "answer": "Enter from Perushtitsa Street, read the floor directory and plan a meal or cinema visit."
+    },
+    "bg": {
+      "highlight": "Този мол в западната част е спирка на закрито, която се съчетава с Гребния канал и Розариума.",
+      "question": "Откъде да започна?",
+      "answer": "Влезте откъм „Перущица“, вижте схемата на етажите и изберете място за храна или кино."
+    }
+  },
+  "stefan-stambolov-square": {
+    "terrain": "outdoor",
+    "area": "center",
+    "zh": {
+      "highlight": "市政厅、喷泉和步行街在这里形成一处完整的城市公共空间。",
+      "question": "从哪里开始参观？",
+      "answer": "从主步行街进入市政厅前广场，辨认喷泉与市政厅立面的关系。"
+    },
+    "en": {
+      "highlight": "City Hall, the fountain and the pedestrian street form a single civic space here.",
+      "question": "Where should I start?",
+      "answer": "Step off the main pedestrian street into the square and compare the fountain with the City Hall façade."
+    },
+    "bg": {
+      "highlight": "Общината, фонтанът и пешеходната улица оформят общо градско пространство.",
+      "question": "Откъде да започна?",
+      "answer": "От Главната влезте на площада и съпоставете фонтана с фасадата на Общината."
+    }
+  },
+  "plovdiv-drama-theatre": {
+    "terrain": "museum",
+    "area": "center",
+    "zh": {
+      "highlight": "剧院面向城市主步行街，入口把街上的步行人群引入内侧候场空间。",
+      "question": "从哪里开始参观？",
+      "answer": "从主步行街 38 号进剧院入口，持票按场次标示找演出厅。"
+    },
+    "en": {
+      "highlight": "The theatre opens onto the main pedestrian street, leading visitors from the street front toward the interior waiting area.",
+      "question": "Where should I start?",
+      "answer": "Use the theatre entrance at number 38 on the pedestrian street and follow the performance signs to your hall."
+    },
+    "bg": {
+      "highlight": "Театърът е на Главната и входът отвежда посетителите от улицата към вътрешното пространство за изчакване.",
+      "question": "Откъде да започна?",
+      "answer": "Влезте на № 38 на Главната и следвайте указанията за залата на вашето представление."
+    }
+  },
+  "plovdiv-puppet-theatre": {
+    "terrain": "museum",
+    "area": "center",
+    "zh": {
+      "highlight": "木偶剧院为家庭与学校团体提供舞台演出，按年龄提示选择剧目比只看场次更实用。",
+      "question": "从哪里开始参观？",
+      "answer": "从达诺夫街正门进入，带孩子先看剧目年龄建议和开场时间。"
+    },
+    "en": {
+      "highlight": "The puppet theatre serves families and school groups. Use the age guidance as well as the performance time when choosing a show.",
+      "question": "Where should I start?",
+      "answer": "Enter from Danov Street and check the recommended age and start time before choosing a show for children."
+    },
+    "bg": {
+      "highlight": "Кукленият театър приема семейства и ученически групи. При избор гледайте препоръчителната възраст наред с началния час.",
+      "question": "Откъде да започна?",
+      "answer": "Влезте откъм „Данов“ и проверете препоръчителната възраст и началния час на детското представление."
+    }
+  },
+  "boris-hristov-house-of-culture": {
+    "terrain": "museum",
+    "area": "south",
+    "zh": {
+      "highlight": "文化宫以保加利亚歌唱家鲍里斯·赫里斯托夫命名，是市中心举办音乐与舞台演出的场馆。",
+      "question": "从哪里开始参观？",
+      "answer": "沿格拉德斯通街找 15 号文化宫正门，按当日节目选择音乐会或舞台演出。"
+    },
+    "en": {
+      "highlight": "Named for Bulgarian singer Boris Hristov, the venue hosts music and stage performances in the city centre.",
+      "question": "Where should I start?",
+      "answer": "Find number 15 on Gladstone Street and use the published programme to choose a concert or stage performance."
+    },
+    "bg": {
+      "highlight": "Домът носи името на българския певец Борис Христов и е сцена за музика и спектакли в центъра.",
+      "question": "Откъде да започна?",
+      "answer": "Потърсете № 15 на „Гладстон“ и изберете концерт или спектакъл по афиша."
+    }
+  },
+  "markovo-tepe-mall": {
+    "terrain": "outdoor",
+    "area": "west",
+    "zh": {
+      "highlight": "商场位于山脚南侧的城市街区，与阿廖沙纪念碑的户外山坡行程容易衔接。",
+      "question": "从哪里开始参观？",
+      "answer": "从鲁斯基大道一侧进商场。适合放在布纳尔吉卡山登山前后作室内休息点。"
+    },
+    "en": {
+      "highlight": "The mall sits in the urban blocks south of the hill and makes an easy indoor stop on an Alyosha outing.",
+      "question": "Where should I start?",
+      "answer": "Enter on the Ruski Boulevard side and use the mall as an indoor break before or after climbing Bunardzhika."
+    },
+    "bg": {
+      "highlight": "Молът е в градската зона южно от хълма и е удобна спирка на закрито при разходка до „Альоша“.",
+      "question": "Откъде да започна?",
+      "answer": "Влезте откъм бул. „Руски“ и използвайте мола за почивка на закрито преди или след Бунарджика."
+    }
+  },
+  "saint-nicholas-mirlikiyski": {
+    "terrain": "worship",
+    "area": "west",
+    "zh": {
+      "highlight": "教堂是斯米尔嫩斯基街区的现代正教会建筑，圆顶和庭院使它从周边街景中辨认出来。",
+      "question": "从哪里开始参观？",
+      "answer": "在斯米尔嫩斯基街区按教堂名称找庭院门，进院后看中央圆顶与两侧建筑。"
+    },
+    "en": {
+      "highlight": "A modern Orthodox church in Smirnenski, the dome and courtyard make it distinctive in the neighbourhood streetscape.",
+      "question": "Where should I start?",
+      "answer": "Use the church name to find its gate in Smirnenski and look at the central dome and flanking volumes from the yard."
+    },
+    "bg": {
+      "highlight": "Модерен православен храм в „Смирненски“, отличим сред кварталните улици по купола и двора.",
+      "question": "Откъде да започна?",
+      "answer": "Потърсете входа в „Смирненски“ по името на храма и разгледайте централния купол и страничните обеми от двора."
+    }
+  },
+  "sveta-petka-stara": {
+    "terrain": "worship",
+    "area": "old",
+    "zh": {
+      "highlight": "老城坡地上的教堂于 1836 年建成并祝圣，2026 年的堂区庆典纪念这段历史满 190 年。",
+      "question": "从哪里开始参观？",
+      "answer": "从老城向东南下坡，按旧圣佩特卡的名称找院门，留意教堂较低的体量与坡地关系。"
+    },
+    "en": {
+      "highlight": "The Old Town hillside church was built and consecrated in 1836, with the parish marking its 190th anniversary in 2026.",
+      "question": "Where should I start?",
+      "answer": "Head downhill on the southeast side of the Old Town to the gate of Old Saint Petka and notice the low church against the hillside."
+    },
+    "bg": {
+      "highlight": "Храмът по склона на Стария град е построен и осветен през 1836 г. През 2026 г. енорията отбелязва 190 години.",
+      "question": "Откъде да започна?",
+      "answer": "Слезте по югоизточния склон на Стария град до портата на „Света Петка Стара“ и вижте ниския силует спрямо терена."
+    }
   }
 }
