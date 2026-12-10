@@ -1627,5 +1627,54 @@
     "extraImages": [
       "https://www.visitplovdiv.com/sites/default/files/dj03_01_2014_2.jpg"
     ]
+  },
+  {
+    "slug": "klianti-house",
+    "source": "https://www.visitplovdiv.com/en/node/682",
+    "visitorUrl": "https://oldplovdiv.bg/en/sights/12",
+    "feeUrl": "https://oldplovdiv.bg/en/tickets",
+    "ticketUrl": "https://oldplovdiv.urboapp.com/en/p4403-Klianti-House",
+    "image": "https://oldplovdiv.bg/storage/7/0/12/thumb_c121ce3025149b9f30232847ba874495.jpg",
+    "extraImages": [],
+    "latitude": 42.14752,
+    "longitude": 24.75235,
+    "rating": 0,
+    "votes": 0,
+    "en": {
+      "name": "Klianti House",
+      "intro": "Look up at painted ceilings and step into the asymmetrical rooms of an early Bulgarian National Revival home.",
+      "tip": "Visit before lunch or after 13:30, and leave time to look closely at the upstairs wall paintings.",
+      "address": "3A Todor Samodumov Street",
+      "access": "From Dzhumaya Square walk uphill on Saborna Street, then follow Todor Samodumov Street to number 3A. The Old Town approach is cobbled and the principal rooms are reached by a wooden stair.",
+      "operator": "Ancient Plovdiv Municipal Institute",
+      "hours": "Daily. Nov–Mar 09:00–17:30, Apr–Oct 09:30–18:00. Lunch break 13:00–13:30.",
+      "fee": "Adult €3.58, pupils and students €1.53. See the institute’s ticket page for discounts and combined admission.",
+      "history": "The house dates to the mid-18th century and reopened as a museum in 2017 following restoration. In the upstairs rooms look for decorative wall niches and painted views of Vienna and Constantinople.",
+      "photoSpot": "From the lane, frame the projecting upper floor. Inside, ask the staff before photographing the painted ceilings."
+    },
+    "zh": {
+      "name": "克利安蒂宅邸",
+      "intro": "走进保加利亚民族复兴时期的早期住宅，抬头看彩绘天花板，再留意不对称的房间布局。",
+      "tip": "把参观安排在午休前或 13:30 之后，给楼上的壁画多留一点时间。",
+      "address": "托多尔·萨莫杜莫夫街 3A 号",
+      "access": "从朱马亚广场沿萨博尔纳街上坡，再沿托多尔·萨莫杜莫夫街找到 3A 号。老城沿途有石铺路，主要展室需走木楼梯。",
+      "operator": "古普罗夫迪夫市立机构",
+      "hours": "每日开放。11 月至次年 3 月 09:00–17:30，4–10 月 09:30–18:00，13:00–13:30 午休。",
+      "fee": "成人 €3.58，中小学生和大学生 €1.53。优惠和联票见管理方票价页。",
+      "history": "宅邸建于 18 世纪中叶，修复后于 2017 年作为博物馆开放。楼上的装饰壁龛旁可以看到维也纳和君士坦丁堡的彩绘景观。",
+      "photoSpot": "在街巷取景，把向外挑出的二层收入画面。想拍室内彩绘天花板，先询问馆员。"
+    },
+    "bg": {
+      "name": "Къща „Клианти“",
+      "intro": "Влезте в ранна възрожденска къща с асиметричен план и погледнете изписаните тавани.",
+      "tip": "Посетете къщата преди обедната почивка или след 13:30 и отделете време за стенописите на горния етаж.",
+      "address": "ул. „Тодор Самодумов“ № 3А",
+      "access": "От Джумаята се изкачете по ул. „Съборна“ и продължете до № 3А на ул. „Тодор Самодумов“. Подходът е по калдъръм, а до основните стаи се стига по дървено стълбище.",
+      "operator": "Общински институт „Старинен Пловдив“",
+      "hours": "Всеки ден. Ноември–март 09:00–17:30, април–октомври 09:30–18:00. Почивка 13:00–13:30.",
+      "fee": "Възрастни €3,58, ученици и студенти €1,53. За намаления и комбинирани билети вижте цените на института.",
+      "history": "Къщата е от средата на XVIII век и отваря като музей през 2017 г. след реставрация. На горния етаж потърсете декоративните ниши и изписаните изгледи от Виена и Цариград.",
+      "photoSpot": "Снимайте издадения горен етаж от улицата. За снимки на изписаните тавани попитайте служителите."
+    }
   }
 ]
