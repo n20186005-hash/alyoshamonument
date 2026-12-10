@@ -67,6 +67,12 @@ export default async function AttractionPage({ params }: Props) {
     [copy.hours, hours],
     [copy.admission, fee],
   ].filter(([, value]) => value);
+  const ratingDate = place.ratingDate
+    ? new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(place.ratingDate))
+    : copy.ratingDate;
+  const ratingSource = place.ratingPlatform
+    ? <a className="underline" href={place.ratingUrl}>{place.ratingPlatform}</a>
+    : copy.source;
   const answers = [content.access, hours, fee, content.tip, copy.ratingPrompt];
   const schema = {
     '@context': 'https://schema.org', '@type': 'TouristAttraction', name: content.name,
@@ -86,7 +92,7 @@ export default async function AttractionPage({ params }: Props) {
             <a className="underline" href={`/${locale}/nearby`}>{copy.nearby} →</a>
             <h1 className="font-display mt-3 text-4xl font-bold sm:text-5xl">{content.name}</h1>
             <p className="my-4 max-w-2xl">{labels.types[guide.terrain]} · {content.address}</p>
-            {place.votes > 0 && <p className="mb-3">★ {place.rating.toLocaleString(locale)} / 5 · {place.votes.toLocaleString(locale)} {copy.votes} · {copy.source}</p>}
+            {place.votes > 0 && <p className="mb-3">★ {place.rating.toLocaleString(locale)} / 5 · {place.votes.toLocaleString(locale)} {copy.votes} · {ratingSource} · {ratingDate}</p>}
             {content.hours && <p className="mb-3">{content.hours}</p>}
             <a className="inline-block rounded-md bg-white px-4 py-2 font-semibold text-black" href={maps}>{copy.map}</a>
           </div>
@@ -182,11 +188,11 @@ export default async function AttractionPage({ params }: Props) {
           <section>
             <h2 className="mb-3 text-2xl font-bold">{copy.photoSpots}</h2>
             <p>{content.photoSpot}</p>
-            <p className="mt-2 text-sm">{copy.photo} · <a className="underline" href={place.source}>{copy.source}</a></p>
+            <p className="mt-2 text-sm">{copy.photo} · <a className="underline" href={place.photoSource || place.source}>{place.photoSource ? new URL(place.photoSource).hostname : copy.source}</a></p>
             {place.extraImages.map((src) => (
               <figure key={src} className="mt-4">
                 <img className="max-h-[32rem] w-full rounded-xl object-contain" src={src} loading="lazy" alt={content.name} />
-                <figcaption className="mt-2 text-sm">{content.name} · <a className="underline" href={place.source}>{copy.source}</a></figcaption>
+                <figcaption className="mt-2 text-sm">{content.name} · <a className="underline" href={place.photoSource || place.source}>{place.photoSource ? copy.photo : copy.source}</a></figcaption>
               </figure>
             ))}
           </section>
@@ -197,7 +203,7 @@ export default async function AttractionPage({ params }: Props) {
           <section>
             <h2 className="mb-3 text-2xl font-bold">{copy.reviews}</h2>
             {place.votes > 0 && (
-              <p className="mb-2">{place.rating.toLocaleString(locale)} / 5 · {place.votes.toLocaleString(locale)} {copy.votes} · {copy.source} · {copy.ratingDate}</p>
+              <p className="mb-2">{place.rating.toLocaleString(locale)} / 5 · {place.votes.toLocaleString(locale)} {copy.votes} · {ratingSource} · {ratingDate}</p>
             )}
             <a className="underline" href={maps}>{copy.ratingPrompt}</a>
           </section>
