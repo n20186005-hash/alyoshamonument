@@ -279,11 +279,11 @@
         "hint": "Ring road"
       }
     ],
-    "note": "This is a non-profit educational website. We do not recommend specific businesses — the list above only describes the types of facilities you can expect nearby."
+    "note": "We do not recommend specific businesses — the list above only describes the types of facilities you can expect nearby."
   },
   "weather": {
-    "title": "Live Weather & 7-Day Forecast",
-    "subtitle": "Current conditions at Bunardzhika Hill in Plovdiv, refreshed automatically.",
+    "title": "Weather Forecast for Plovdiv",
+    "subtitle": "Before climbing Bunardzhika Hill, check the forecast and warnings from Bulgaria’s National Institute of Meteorology and Hydrology (NIMH).",
     "current": "Now",
     "feelsLike": "Feels like",
     "humidity": "Humidity",
@@ -295,7 +295,8 @@
     "today": "Today",
     "updated": "Updated",
     "source": "Data source",
-    "sourceLink": "Open-Meteo.com",
+    "forecastLink": "NIMH forecast for Plovdiv",
+    "warningsLink": "NIMH warnings for Plovdiv Province (Bulgarian)",
     "sourceNote": "Conditions can change quickly — always check local forecasts before your visit.",
     "unavailable": "Weather data is temporarily unavailable. Please check a local forecast before planning your climb.",
     "advice": {
@@ -563,7 +564,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: September 1, 2026",
+    "lastUpdated": "Last updated: December 30, 2026",
     "sections": [
       {
         "heading": "Information Collection",
@@ -576,6 +577,10 @@
       {
         "heading": "Data Security and Protection",
         "content": "We are committed to protecting the security of your privacy data and will not sell, rent, or trade your browsing data to third-party commercial organizations."
+      },
+      {
+        "heading": "External Weather Links and AdSense Verification",
+        "content": "The forecast and weather warnings are links to the NIMH website. Your browser connects to that website when you follow a link, and its privacy practices then apply. The static Google AdSense verification markup does not load an advertising script or set advertising cookies."
       }
     ]
   },

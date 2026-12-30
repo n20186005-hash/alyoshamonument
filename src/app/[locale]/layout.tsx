@@ -150,6 +150,13 @@ export default async function LocaleLayout({
       suppressHydrationWarning
     >
       <head>
+        <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+        {/* Keep the verification script in the native template's inert contents. */}
+        <template
+          dangerouslySetInnerHTML={{
+            __html: '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634" crossorigin="anonymous"></script>',
+          }}
+        />
         <link
           rel="preload"
           as="image"
